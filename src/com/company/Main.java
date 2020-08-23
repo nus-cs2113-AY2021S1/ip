@@ -17,23 +17,29 @@ public class Main {
         System.out.println("    ____________________________________________________________");
     }
 
-    public static  void echo(String message){
+    public static void echo(String message){
         System.out.println("     " + message);
     }
 
-    public static void handlesCommand(String command){
+    public static void handlesCommand(String command, TaskList list){
+
         System.out.println("    ____________________________________________________________");
-        echo(command);
+        if (command.equals("list")) {
+            list.printTaskList();
+        } else {
+            list.addTask(command);
+        }
         System.out.println("    ____________________________________________________________");
     }
 
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
+        TaskList list = new TaskList();
 
         start();
         String command = in.nextLine();
         while (command.equals("bye")==false) {
-            handlesCommand(command);
+            handlesCommand(command,list);
             command = in.nextLine();
         }
 
