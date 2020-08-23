@@ -17,9 +17,13 @@ public class Main {
         System.out.println("    ____________________________________________________________");
     }
 
+    public static  void echo(String message){
+        System.out.println("     " + message);
+    }
+
     public static void handlesCommand(String command){
         System.out.println("    ____________________________________________________________");
-        System.out.println("     " + command);
+        echo(command);
         System.out.println("    ____________________________________________________________");
     }
 
