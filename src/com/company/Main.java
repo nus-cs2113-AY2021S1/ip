@@ -17,15 +17,13 @@ public class Main {
         System.out.println("    ____________________________________________________________");
     }
 
-    public static void echo(String message){
-        System.out.println("     " + message);
-    }
-
     public static void handlesCommand(String command, TaskList list){
 
         System.out.println("    ____________________________________________________________");
         if (command.equals("list")) {
             list.printTaskList();
+        } else if (command.contains("done")) {
+            list.markAsDone(command);
         } else {
             list.addTask(command);
         }
