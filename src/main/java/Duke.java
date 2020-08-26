@@ -66,11 +66,9 @@ public class Duke {
         while (!line.equals("bye")) {
             if (line.equals("list")) {
                 displayList(Arrays.copyOf(items,numberOfTasks));
-            }
-            else if (line.contains("done")) {
+            } else if (line.contains("done")) {
                 markAsDone(items, line);
-            }
-            else {
+            } else {
                 addList(items,line,numberOfTasks);
                 numberOfTasks++;
             }
