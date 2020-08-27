@@ -1,7 +1,10 @@
 import java.lang.System;
 import java.util.Scanner;
+
 public class Duke {
     private static String separator = "____________________________________________________________";
+    private static String[] inputHistory = new String[100];  // maximum number of stored input history = 100
+    private static int inputStoredIndex = 0;
     public static void main(String[] args) {
         printLogo();
         greet();
@@ -23,14 +26,19 @@ public class Duke {
     }
     public static void echo(){
         String terminationSignal = "bye";
+        String listPrintCommand = "list";
         Scanner scanner = new Scanner(System.in);
         String userInputSentence;
         while (true) {
             userInputSentence = scanner.nextLine();
             if (userInputSentence.toLowerCase().equals(terminationSignal)){
                 exit();
+            } else if (userInputSentence.toLowerCase().equals(listPrintCommand)) {
+                printInputHistory();
             } else {
-                System.out.printf(String.format("%s\n%s\n%s\n", separator, userInputSentence, separator));
+                inputHistory[inputStoredIndex] = userInputSentence;
+                inputStoredIndex++;
+                System.out.printf(String.format("%s\nadded: %s\n%s\n", separator, userInputSentence, separator));
             }
         }
     }
@@ -40,8 +48,21 @@ public class Duke {
         System.out.println(goodbyeWords);
         System.out.println(separator);
     }
-    public static void exit(){
+    public static void exit() {
         sayGoodbye();
         System.exit(0);
+    }
+    public static void printInputHistory() {
+        int historyId = 1;
+        System.out.println(separator);
+        for (String record: inputHistory) {
+            if (record==null) {
+                break;
+            } else {
+                System.out.printf(String.format("%d. %s\n", historyId, record));
+                historyId++;
+            }
+        }
+        System.out.println(separator);
     }
 }
