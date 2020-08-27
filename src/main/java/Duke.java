@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class Duke {
     private static String separator = "____________________________________________________________";
-    private static String[] inputHistory = new String[100];  // maximum number of stored input history = 100
+    private static Task[] tasks = new Task[100];  // maximum number of stored tasks = 100
     private static int inputStoredIndex = 0;
     public static void main(String[] args) {
         printLogo();
@@ -27,6 +27,7 @@ public class Duke {
     public static void echo(){
         String terminationSignal = "bye";
         String listPrintCommand = "list";
+        String setTaskDoneCommand = "done";
         Scanner scanner = new Scanner(System.in);
         String userInputSentence;
         while (true) {
@@ -34,9 +35,23 @@ public class Duke {
             if (userInputSentence.toLowerCase().equals(terminationSignal)){
                 exit();
             } else if (userInputSentence.toLowerCase().equals(listPrintCommand)) {
-                printInputHistory();
+                printTaskList();
+            } else if (userInputSentence.length()>=4 && userInputSentence.substring(0,4).equals(setTaskDoneCommand)) {
+                String[] splitCommand = userInputSentence.split(" ");
+                Integer setTaskId = Integer.valueOf(splitCommand[1]);
+                try {
+                    Task targetTask = tasks[setTaskId-1];
+                    targetTask.setDone();
+                    System.out.println(separator);
+                    System.out.printf("Nice! I've marked this task as done: \n[%s] %s\n",
+                            targetTask.getStatusIcon(),targetTask.description);
+                    System.out.println(separator);
+                }
+                catch (NullPointerException e) {
+                    System.out.printf("Task %d does not exist.\n",setTaskId);
+                }
             } else {
-                inputHistory[inputStoredIndex] = userInputSentence;
+                tasks[inputStoredIndex] = new Task(userInputSentence);
                 inputStoredIndex++;
                 System.out.printf(String.format("%s\nadded: %s\n%s\n", separator, userInputSentence, separator));
             }
@@ -52,15 +67,15 @@ public class Duke {
         sayGoodbye();
         System.exit(0);
     }
-    public static void printInputHistory() {
-        int historyId = 1;
+    public static void printTaskList() {
+        int taskId = 1;
         System.out.println(separator);
-        for (String record: inputHistory) {
-            if (record==null) {
+        for (Task task: tasks) {
+            if (task==null) {
                 break;
             } else {
-                System.out.printf(String.format("%d. %s\n", historyId, record));
-                historyId++;
+                System.out.printf(String.format("%d.[%s] %s\n", taskId, task.getStatusIcon(),task.description));
+                taskId++;
             }
         }
         System.out.println(separator);
