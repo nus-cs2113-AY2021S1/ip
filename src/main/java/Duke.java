@@ -5,11 +5,13 @@ public class Duke {
     private static String separator = "____________________________________________________________";
     private static Task[] tasks = new Task[100];  // maximum number of stored tasks = 100
     private static int inputStoredIndex = 0;
+
     public static void main(String[] args) {
         printLogo();
         greet();
         echo();
     }
+
     public static void printLogo(){
         String logo = " ____        _        \n"
                 + "|  _ \\ _   _| | _____ \n"
@@ -18,18 +20,22 @@ public class Duke {
                 + "|____/ \\__,_|_|\\_\\___|\n";
         System.out.println("Hello from\n" + logo);
     }
+
     public static void greet(){
         String greeting = "Hello! I'm Duke\nWhat can I do for you?";
+
         System.out.println(separator);
         System.out.println(greeting);
         System.out.println(separator);
     }
+
     public static void echo(){
         String terminationSignal = "bye";
         String listPrintCommand = "list";
         String setTaskDoneCommand = "done";
         Scanner scanner = new Scanner(System.in);
         String userInputSentence;
+
         while (true) {
             userInputSentence = scanner.nextLine();
             if (userInputSentence.toLowerCase().equals(terminationSignal)){
@@ -57,18 +63,23 @@ public class Duke {
             }
         }
     }
+
     public static void sayGoodbye(){
         String goodbyeWords = "Bye. Hope to see you again soon!";
+
         System.out.println(separator);
         System.out.println(goodbyeWords);
         System.out.println(separator);
     }
+
     public static void exit() {
         sayGoodbye();
         System.exit(0);
     }
+
     public static void printTaskList() {
         int taskId = 1;
+
         System.out.println(separator);
         for (Task task: tasks) {
             if (task==null) {
