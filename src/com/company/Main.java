@@ -5,21 +5,25 @@ import java.util.Scanner;
 public class Main {
 
     public static void start(){
-        System.out.println("    ____________________________________________________________");
+        printDashedLine();
         System.out.println("    Hello! I'm Duke");
         System.out.println("    What can I do for you?");
+        printDashedLine();
+    }
+
+    private static void printDashedLine() {
         System.out.println("    ____________________________________________________________");
     }
 
     public static void exit(){
-        System.out.println("    ____________________________________________________________");
+        printDashedLine();
         System.out.println("    Bye. Hope to see you again soon!");
-        System.out.println("    ____________________________________________________________");
+        printDashedLine();
     }
 
     public static void handlesCommand(String command, TaskList list){
 
-        System.out.println("    ____________________________________________________________");
+        printDashedLine();
         if (command.equals("list")) {
             list.printTaskList();
         } else if (command.contains("done")) {
@@ -27,7 +31,7 @@ public class Main {
         } else {
             list.addTask(command);
         }
-        System.out.println("    ____________________________________________________________");
+        printDashedLine();
     }
 
     public static void main(String[] args) {
@@ -36,7 +40,7 @@ public class Main {
 
         start();
         String command = in.nextLine();
-        while (command.equals("bye")==false) {
+        while (!command.equals("bye")) {
             handlesCommand(command,list);
             command = in.nextLine();
         }
