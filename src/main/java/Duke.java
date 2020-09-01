@@ -45,26 +45,21 @@ public class Duke {
 
     private static void executeCommand(String userInputSentence) {
         boolean isEqualToTERMIATION_SIGNAL = userInputSentence.toLowerCase().equals(Commands.TERMINATION_SIGNAL);
-        
+        boolean isEqualToLIST_PRINT_COMMAND = userInputSentence.toLowerCase().equals(Commands.LIST_PRINT_COMMAND);
+        boolean isEqualToSET_TASK_DONE_COMMAND = userInputSentence.length() >= Commands.SET_TASK_DONE_COMMAND.length() &&
+                    userInputSentence.substring(0, Commands.SET_TASK_DONE_COMMAND.length()).equals(Commands.SET_TASK_DONE_COMMAND);
+
         if (isEqualToTERMIATION_SIGNAL){
             exit();
-        } else {
-            boolean isEqualToLIST_PRINT_COMMAND = userInputSentence.toLowerCase().equals(Commands.LIST_PRINT_COMMAND);
-            
-            if (isEqualToLIST_PRINT_COMMAND) {
-                printTaskList();
-            } else {
-                boolean isEqualToSET_TASK_DONE_COMMAND = userInputSentence.length() >= Commands.SET_TASK_DONE_COMMAND.length() &&
-                        userInputSentence.substring(0, Commands.SET_TASK_DONE_COMMAND.length()).equals(Commands.SET_TASK_DONE_COMMAND);
+        } else if (isEqualToLIST_PRINT_COMMAND) {
+            printTaskList();
+        } else if (isEqualToSET_TASK_DONE_COMMAND) {
+            String[] splitCommand = userInputSentence.split(" ");
+            Integer setTaskId = Integer.valueOf(splitCommand[1]);
 
-                if (isEqualToSET_TASK_DONE_COMMAND) {
-                    String[] splitCommand = userInputSentence.split(" ");
-                    Integer setTaskId = Integer.valueOf(splitCommand[1]);
-                    setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
-                } else {
-                    executeTaskAddingCommand(userInputSentence);
-                }
-            }
+            setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
+        } else {
+            executeTaskAddingCommand(userInputSentence);
         }
     }
 
@@ -77,7 +72,6 @@ public class Duke {
                 userInputSentence.substring(0, Commands.ADD_EVENT_COMMAND.length()).equals(Commands.ADD_EVENT_COMMAND);
 
         TaskType taskTypeToAdd = TaskType.TASK;
-
         if (isAddTodo) {
             taskTypeToAdd = TaskType.TODO;
         } else if (isAddDeadline) {
@@ -87,32 +81,32 @@ public class Duke {
         }
 
         switch (taskTypeToAdd) {
-            case TODO: {
-                String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
-                tasks[inputStoredIndex] = new Todo(description);
-                printSuccessfulAddedMessage();
-                inputStoredIndex++;
-                break;
-            }
-            case DEADLINE: {
-                String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
-                tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
-                printSuccessfulAddedMessage();
-                inputStoredIndex++;
-                break;
-            }
-            case EVENT: {
-                String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
-                tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
-                printSuccessfulAddedMessage();
-                inputStoredIndex++;
-                break;
-            }
-            default: {
-                tasks[inputStoredIndex] = new Task(userInputSentence);
-                inputStoredIndex++;
-                System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
-            }
+        case TODO: {
+            String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
+            tasks[inputStoredIndex] = new Todo(description);
+            printSuccessfulAddedMessage();
+            inputStoredIndex++;
+            break;
+        }
+        case DEADLINE: {
+            String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
+            tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
+            printSuccessfulAddedMessage();
+            inputStoredIndex++;
+            break;
+        }
+        case EVENT: {
+            String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
+            tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
+            printSuccessfulAddedMessage();
+            inputStoredIndex++;
+            break;
+        }
+        default: {
+            tasks[inputStoredIndex] = new Task(userInputSentence);
+            inputStoredIndex++;
+            System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
+        }
         }
     }
 
@@ -120,6 +114,7 @@ public class Duke {
         try {
             Task targetTask = tasks[setTaskId];
             targetTask.setDone();
+
             System.out.println(SEPARATOR);
             System.out.printf("Nice! I've marked this task as done: \n[%s] %s\n",
                     targetTask.getStatusIcon(),targetTask.description);
