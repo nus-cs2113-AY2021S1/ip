@@ -103,9 +103,10 @@ public class Duke {
             break;
         }
         default: {
-            tasks[inputStoredIndex] = new Task(userInputSentence);
-            inputStoredIndex++;
-            System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
+            /* If the user doesn't specify the task type to add, the reminder will be given. */
+            System.out.println(SEPARATOR);
+            System.out.println("Please specify the task type.");
+            System.out.println(SEPARATOR);
         }
         }
     }
