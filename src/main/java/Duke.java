@@ -14,6 +14,7 @@ public class Duke {
         System.out.println(intro);
         System.out.println(dashes);
         String[] List = new String[100];
+        String[] List2 = new String[100];
         int TN=0;
         int Count=0;
         while(true){
@@ -25,8 +26,14 @@ public class Duke {
             }
             if (line.equals("list")){
                 for (int i = 0; i<Count; i++){
-                    System.out.println((i+1) + "." + " " + List[i]);
+                    System.out.println((i+1) + "." + List2[i] + " " + List[i]);
                 }
+            }
+            else if (line.split(" ")[0].equals("done")){
+                int c = Integer.parseInt(line.split(" ")[1]);
+                List2[c-1] = "[✓]";
+                System.out.println("Nice! I've marked this task as done: ");
+                System.out.println((c) + "." + List2[c-1] + " " + List[c-1]);
             }
             else{
                 System.out.println(dashes);
@@ -34,6 +41,7 @@ public class Duke {
                 System.out.println(dashes);
 
                 List[Count] = line;
+                List2[Count] = "[✗]";
                 Count += 1;
             }
             }
