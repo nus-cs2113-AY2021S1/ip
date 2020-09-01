@@ -10,25 +10,31 @@ public class Duke {
         System.out.println("Hello from\n" + logo);
         String dashes = "____________________________________________________________";
 
-        String intro = "Hello! I'm Duke\n
-     What can I do for you?";
+        String intro = "Hello! I'm Duke\nWhat can I do for you?";
         System.out.println(intro);
         System.out.println(dashes);
-        task tasks[] = new task[100];
+        String[] List = new String[100];
         int TN=0;
-
+        int Count=0;
         while(true){
             String line;
             Scanner in = new Scanner(System.in);
-            inp = in.nextLine();
+            line = in.nextLine();
             if(line.equals("bye")){
                 break;
             }
+            if (line.equals("list")){
+                for (int i = 0; i<Count; i++){
+                    System.out.println((i+1) + "." + " " + List[i]);
+                }
+            }
             else{
                 System.out.println(dashes);
-                System.out.println(inp);
+                System.out.println("added: " + line);
                 System.out.println(dashes);
-                TN++;
+
+                List[Count] = line;
+                Count += 1;
             }
             }
 
