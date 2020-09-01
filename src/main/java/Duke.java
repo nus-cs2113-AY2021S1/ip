@@ -6,6 +6,9 @@ public class Duke {
     protected static final int MAX_NUM_TASKS_STORED = 100;  // maximum number of stored tasks = 100
     private static Task[] tasks = new Task[MAX_NUM_TASKS_STORED];
     private static int inputStoredIndex = 0;
+    enum TaskType {
+        TODO, DEADLINE, EVENT, TASK;
+    }
 
     public static void main(String[] args) {
         printLogo();
@@ -66,43 +69,49 @@ public class Duke {
     }
 
     private static void executeTaskAddingCommand(String userInputSentence) {
-
         boolean isAddTodo = userInputSentence.length() >= Commands.ADD_TODO_COMMAND.length() &&
                 userInputSentence.substring(0, Commands.ADD_TODO_COMMAND.length()).equals(Commands.ADD_TODO_COMMAND);
+        boolean isAddDeadline = userInputSentence.length() >= Commands.ADD_DEADLINE_COMMAND.length() &&
+                userInputSentence.substring(0, Commands.ADD_DEADLINE_COMMAND.length()).equals(Commands.ADD_DEADLINE_COMMAND);
+        boolean isAddEvent = userInputSentence.length() >= Commands.ADD_EVENT_COMMAND.length() &&
+                userInputSentence.substring(0, Commands.ADD_EVENT_COMMAND.length()).equals(Commands.ADD_EVENT_COMMAND);
+
+        TaskType taskTypeToAdd = TaskType.TASK;
+
         if (isAddTodo) {
-            String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
-            tasks[inputStoredIndex] = new Todo(description);
+            taskTypeToAdd = TaskType.TODO;
+        } else if (isAddDeadline) {
+            taskTypeToAdd = TaskType.DEADLINE;
+        } else if (isAddEvent) {
+            taskTypeToAdd = TaskType.EVENT;
+        }
 
-            printSuccessfulAddedMessage();
-
-            inputStoredIndex++;
-        } else {
-            boolean isAddDeadline = userInputSentence.length() >= Commands.ADD_DEADLINE_COMMAND.length() &&
-                    userInputSentence.substring(0, Commands.ADD_DEADLINE_COMMAND.length()).equals(Commands.ADD_DEADLINE_COMMAND);
-
-            if (isAddDeadline) {
-                String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
-                tasks[inputStoredIndex] = new Deadline(splitCommands[0],splitCommands[1]);
-
+        switch (taskTypeToAdd) {
+            case TODO: {
+                String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
+                tasks[inputStoredIndex] = new Todo(description);
                 printSuccessfulAddedMessage();
-
                 inputStoredIndex++;
-            } else {
-                boolean isAddEvent = userInputSentence.length() >= Commands.ADD_EVENT_COMMAND.length() &&
-                        userInputSentence.substring(0, Commands.ADD_EVENT_COMMAND.length()).equals(Commands.ADD_EVENT_COMMAND);
-
-                if (isAddEvent) {
-                    String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
-                    tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
-
-                    printSuccessfulAddedMessage();
-
-                    inputStoredIndex++;
-                } else {
-                    tasks[inputStoredIndex] = new Task(userInputSentence);
-                    inputStoredIndex++;
-                    System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
-                }
+                break;
+            }
+            case DEADLINE: {
+                String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
+                tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
+                printSuccessfulAddedMessage();
+                inputStoredIndex++;
+                break;
+            }
+            case EVENT: {
+                String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
+                tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
+                printSuccessfulAddedMessage();
+                inputStoredIndex++;
+                break;
+            }
+            default: {
+                tasks[inputStoredIndex] = new Task(userInputSentence);
+                inputStoredIndex++;
+                System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
             }
         }
     }
