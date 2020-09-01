@@ -13,5 +13,11 @@ public class Task {
 
     public void markAsDone() {
         isDone = true;
+        System.out.println("  " + getStatusIcon() + " " + description);
+    }
+
+    @Override
+    public String toString() {
+        return getStatusIcon() + " " + description;
     }
 }

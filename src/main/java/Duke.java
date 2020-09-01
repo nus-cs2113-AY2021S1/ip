@@ -29,8 +29,6 @@ public class Duke {
         System.out.println("Nice! I've marked this task as done: ");
         int itemIndex = Integer.parseInt(line.substring(line.length()-1)) ;
         items[itemIndex-1].markAsDone();
-        Task t = items[itemIndex-1];
-        System.out.println("  " + t.getStatusIcon() + " " + t.description);
 
         System.out.println(indentLine);
     }
@@ -41,24 +39,13 @@ public class Duke {
         System.out.println("Here are the tasks in your list:");
         int itemIndex = 1;
         for (Task item: items) {
-            System.out.println(itemIndex + ". " + item.getStatusIcon() + " " + item.description);
+            System.out.println(itemIndex + ". " + item);
             itemIndex++;
         }
         System.out.println(indentLine);
     }
 
-    public static void main(String[] args) {
-        String logo = " ____        _        \n"
-                + "|  _ \\ _   _| | _____ \n"
-                + "| | | | | | | |/ / _ \\\n"
-                + "| |_| | |_| |   <  __/\n"
-                + "|____/ \\__,_|_|\\_\\___|\n";
-        System.out.println("Hello from\n" + logo);
-
-        //Level-0
-        enterGreet();
-
-        //Level-3
+    public static void executeCommand() {
         Scanner in = new Scanner(System.in);
         Task[] items = new Task[100];
         String line = in.nextLine();
@@ -75,7 +62,23 @@ public class Duke {
             line = in.nextLine();
         }
         System.out.println(indentLine);
+    }
 
+    public static void main(String[] args) {
+        String logo = " ____        _        \n"
+                + "|  _ \\ _   _| | _____ \n"
+                + "| | | | | | | |/ / _ \\\n"
+                + "| |_| | |_| |   <  __/\n"
+                + "|____/ \\__,_|_|\\_\\___|\n";
+        System.out.println("Hello from\n" + logo);
+
+        //Greets the user upon entering
+        enterGreet();
+
+        //Level-3
+        executeCommand();
+
+        //Displays exit message
         farewellGreet();
     }
 }
