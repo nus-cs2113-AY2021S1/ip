@@ -16,10 +16,11 @@ public class Duke {
         Task[] List = new Task[100];
         String[] List2 = new String[100];
         int Count = 0;
-        while (true) {
+        Scanner sc = new Scanner(System.in);
+        while (sc.hasNextLine()) {
             String line;
-            Scanner in = new Scanner(System.in);
-            line = in.nextLine();
+
+            line = sc.nextLine();
             if (line.equals("bye")) {
                 break;
             }
