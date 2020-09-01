@@ -44,17 +44,17 @@ public class Duke {
                     case "todo":
                         List[Count] = new Todo(desc);
                         break;
-                        case "deadline":
+                    case "deadline":
 
-                            List[Count] = new Deadline(desc.split("/by")[0],desc.split("/by")[1]);
-                            break;
+                        List[Count] = new Deadline(desc.split("/by")[0], desc.split("/by")[1]);
+                        break;
                     case "event":
-                        List[Count] = new Event(desc.split("/at")[0],desc.split("/at")[1]);
+                        List[Count] = new Event(desc.split("/at")[0], desc.split("/at")[1]);
                         break;
                 }
 
-                System.out.println("  "+List[Count].getDescription());
-                System.out.println("Now you have "+String.valueOf(Count+1)+" tasks in the list.");
+                System.out.println("  " + List[Count].getDescription());
+                System.out.println("Now you have " + (Count + 1) + " tasks in the list.");
 
                 System.out.println(dashes);
 

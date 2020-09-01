@@ -1,10 +1,7 @@
-import java.util.Arrays;
-
 public class Task {
+    private static int totalTask = 0;
     protected String description;
     protected boolean isDone;
-
-    private static int totalTask = 0;
 
     public Task(String description) {
         this.description = description;
@@ -12,12 +9,12 @@ public class Task {
         totalTask++;
     }
 
-    public String getStatusIcon() {
-        return (isDone ? "[\u2713]" : "[\u2718]");
-    }
-
     public static int getTotalTask() {
         return totalTask;
+    }
+
+    public String getStatusIcon() {
+        return (isDone ? "[\u2713]" : "[\u2718]");
     }
 
     public String getDescription() {
