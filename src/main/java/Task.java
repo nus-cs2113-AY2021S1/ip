@@ -3,7 +3,7 @@ public class Task {
     protected boolean isDone;
     protected static int numTotalTasks = 0;
 
-    public Task(String description) {
+    protected Task(String description) {
         this.description = description;
         this.isDone = false;
         numTotalTasks++;
