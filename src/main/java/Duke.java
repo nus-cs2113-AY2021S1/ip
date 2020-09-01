@@ -3,7 +3,8 @@ import java.util.Scanner;
 
 public class Duke {
     private static final String SEPARATOR = "____________________________________________________________";
-    private static Task[] tasks = new Task[100];  // maximum number of stored tasks = 100
+    protected static final int MAX_NUM_TASKS_STORED = 100;  // maximum number of stored tasks = 100
+    private static Task[] tasks = new Task[MAX_NUM_TASKS_STORED];
     private static int inputStoredIndex = 0;
 
     public static void main(String[] args) {
@@ -30,66 +31,93 @@ public class Duke {
     }
 
     public static void echo(){
-        final String TERMINATION_SIGNAL = "bye";
-        final String LIST_PRINT_COMMAND = "list";
-        final String SET_TASK_DONE_COMMAND = "done";
-        final String ADD_TODO_COMMAND = "todo";
-        final String ADD_DEADLINE_COMMAND = "deadline";
-        final String ADD_EVENT_COMMAND = "event";
-
         Scanner scanner = new Scanner(System.in);
         String userInputSentence;
 
         while (true) {
             userInputSentence = scanner.nextLine();
-            if (userInputSentence.toLowerCase().equals(TERMINATION_SIGNAL)){
-                exit();
-            } else if (userInputSentence.toLowerCase().equals(LIST_PRINT_COMMAND)) {
+            executeCommand(userInputSentence);
+        }
+    }
+
+    private static void executeCommand(String userInputSentence) {
+        boolean isEqualToTERMIATION_SIGNAL = userInputSentence.toLowerCase().equals(Commands.TERMINATION_SIGNAL);
+        
+        if (isEqualToTERMIATION_SIGNAL){
+            exit();
+        } else {
+            boolean isEqualToLIST_PRINT_COMMAND = userInputSentence.toLowerCase().equals(Commands.LIST_PRINT_COMMAND);
+            
+            if (isEqualToLIST_PRINT_COMMAND) {
                 printTaskList();
-            } else if (userInputSentence.length()>=SET_TASK_DONE_COMMAND.length() &&
-                    userInputSentence.substring(0,SET_TASK_DONE_COMMAND.length()).equals(SET_TASK_DONE_COMMAND)) {
-                String[] splitCommand = userInputSentence.split(" ");
-                Integer setTaskId = Integer.valueOf(splitCommand[1]);
-                try {
-                    Task targetTask = tasks[setTaskId-1];
-                    targetTask.setDone();
-                    System.out.println(SEPARATOR);
-                    System.out.printf("Nice! I've marked this task as done: \n[%s] %s\n",
-                            targetTask.getStatusIcon(),targetTask.description);
-                    System.out.println(SEPARATOR);
-                }
-                catch (NullPointerException e) {
-                    System.out.printf("Task %d does not exist.\n",setTaskId);
-                }
-            } else if (userInputSentence.length()>=ADD_TODO_COMMAND.length() &&
-                    userInputSentence.substring(0,ADD_TODO_COMMAND.length()).equals(ADD_TODO_COMMAND)) {
-                String description = userInputSentence.substring(ADD_TODO_COMMAND.length());
-                tasks[inputStoredIndex] = new Todo(description);
+            } else {
+                boolean isEqualToSET_TASK_DONE_COMMAND = userInputSentence.length() >= Commands.SET_TASK_DONE_COMMAND.length() &&
+                        userInputSentence.substring(0, Commands.SET_TASK_DONE_COMMAND.length()).equals(Commands.SET_TASK_DONE_COMMAND);
 
-                printSuccessfulAddedMessage();
+                if (isEqualToSET_TASK_DONE_COMMAND) {
+                    String[] splitCommand = userInputSentence.split(" ");
+                    Integer setTaskId = Integer.valueOf(splitCommand[1]);
+                    setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
+                } else {
+                    executeTaskAddingCommand(userInputSentence);
+                }
+            }
+        }
+    }
 
-                inputStoredIndex++;
-            } else if (userInputSentence.length()>=ADD_DEADLINE_COMMAND.length() &&
-                    userInputSentence.substring(0,ADD_DEADLINE_COMMAND.length()).equals(ADD_DEADLINE_COMMAND)) {
-                String[] splitCommands = userInputSentence.substring(ADD_DEADLINE_COMMAND.length()).split("/by ");
+    private static void executeTaskAddingCommand(String userInputSentence) {
+
+        boolean isAddTodo = userInputSentence.length() >= Commands.ADD_TODO_COMMAND.length() &&
+                userInputSentence.substring(0, Commands.ADD_TODO_COMMAND.length()).equals(Commands.ADD_TODO_COMMAND);
+        if (isAddTodo) {
+            String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
+            tasks[inputStoredIndex] = new Todo(description);
+
+            printSuccessfulAddedMessage();
+
+            inputStoredIndex++;
+        } else {
+            boolean isAddDeadline = userInputSentence.length() >= Commands.ADD_DEADLINE_COMMAND.length() &&
+                    userInputSentence.substring(0, Commands.ADD_DEADLINE_COMMAND.length()).equals(Commands.ADD_DEADLINE_COMMAND);
+
+            if (isAddDeadline) {
+                String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
                 tasks[inputStoredIndex] = new Deadline(splitCommands[0],splitCommands[1]);
 
                 printSuccessfulAddedMessage();
 
                 inputStoredIndex++;
-            } else if (userInputSentence.length()>=ADD_EVENT_COMMAND.length() &&
-                    userInputSentence.substring(0,ADD_EVENT_COMMAND.length()).equals(ADD_EVENT_COMMAND)) {
-                String[] splitCommands = userInputSentence.substring(ADD_EVENT_COMMAND.length()).split("/at ");
-                tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
-
-                printSuccessfulAddedMessage();
-
-                inputStoredIndex++;
             } else {
-                tasks[inputStoredIndex] = new Task(userInputSentence);
-                inputStoredIndex++;
-                System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
+                boolean isAddEvent = userInputSentence.length() >= Commands.ADD_EVENT_COMMAND.length() &&
+                        userInputSentence.substring(0, Commands.ADD_EVENT_COMMAND.length()).equals(Commands.ADD_EVENT_COMMAND);
+
+                if (isAddEvent) {
+                    String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
+                    tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
+
+                    printSuccessfulAddedMessage();
+
+                    inputStoredIndex++;
+                } else {
+                    tasks[inputStoredIndex] = new Task(userInputSentence);
+                    inputStoredIndex++;
+                    System.out.println(String.format("%s\nadded: %s\n%s", SEPARATOR, userInputSentence, SEPARATOR));
+                }
             }
+        }
+    }
+
+    private static void setTaskDone(Integer setTaskId) {
+        try {
+            Task targetTask = tasks[setTaskId];
+            targetTask.setDone();
+            System.out.println(SEPARATOR);
+            System.out.printf("Nice! I've marked this task as done: \n[%s] %s\n",
+                    targetTask.getStatusIcon(),targetTask.description);
+            System.out.println(SEPARATOR);
+        }
+        catch (NullPointerException e) {
+            System.out.printf("Task %d does not exist.\n", setTaskId);
         }
     }
 
@@ -109,12 +137,12 @@ public class Duke {
         System.out.println(SEPARATOR);
     }
 
-    public static void exit() {
+    protected static void exit() {
         sayGoodbye();
         System.exit(0);
     }
 
-    public static void printTaskList() {
+    protected static void printTaskList() {
         int taskId = 1;
 
         System.out.println(SEPARATOR);
