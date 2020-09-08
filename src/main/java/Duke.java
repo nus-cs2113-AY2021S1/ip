@@ -91,38 +91,43 @@ public class Duke {
         } else {
             throw new UnknownCommandException();
         }
-
-        switch (taskTypeToAdd) {
-        case TODO: {
-            String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
-            if (description != null || description.equals("")) {
-                throw new EmptyContentForTodoCommandException();
+        try {
+            switch (taskTypeToAdd) {
+                case TODO: {
+                    String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
+                    if (description != null || description.equals("")) {
+                        throw new EmptyContentForTodoCommandException();
+                    }
+                    tasks[inputStoredIndex] = new Todo(description);
+                    printSuccessfulAddedMessage();
+                    inputStoredIndex++;
+                    break;
+                }
+                case DEADLINE: {
+                    String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
+                    tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
+                    printSuccessfulAddedMessage();
+                    inputStoredIndex++;
+                    break;
+                }
+                case EVENT: {
+                    String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
+                    tasks[inputStoredIndex] = new Event(splitCommands[0], splitCommands[1]);
+                    printSuccessfulAddedMessage();
+                    inputStoredIndex++;
+                    break;
+                }
+                default: {
+                    /* If the user doesn't specify the task type to add, the reminder will be given. */
+                    System.out.println(SEPARATOR);
+                    System.out.println("Please specify the task type.");
+                    System.out.println(SEPARATOR);
+                }
             }
-            tasks[inputStoredIndex] = new Todo(description);
-            printSuccessfulAddedMessage();
-            inputStoredIndex++;
-            break;
-        }
-        case DEADLINE: {
-            String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
-            tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
-            printSuccessfulAddedMessage();
-            inputStoredIndex++;
-            break;
-        }
-        case EVENT: {
-            String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
-            tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
-            printSuccessfulAddedMessage();
-            inputStoredIndex++;
-            break;
-        }
-        default: {
-            /* If the user doesn't specify the task type to add, the reminder will be given. */
+        } catch (IndexOutOfBoundsException e) {
             System.out.println(SEPARATOR);
-            System.out.println("Please specify the task type.");
+            System.out.println("Wrong syntax for commands.");
             System.out.println(SEPARATOR);
-        }
         }
     }
 
