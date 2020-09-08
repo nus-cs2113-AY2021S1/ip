@@ -59,11 +59,21 @@ public class Duke {
 
             setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
         } else {
-            executeTaskAddingCommand(userInputSentence);
+            try {
+                executeTaskAddingCommand(userInputSentence);
+            } catch (EmptyContentForTodoCommandException e) {
+                System.out.println(SEPARATOR);
+                System.out.println("☹ OOPS!!! The description of a todo cannot be empty.");
+                System.out.println(SEPARATOR);
+            } catch (UnknownCommandException e) {
+                System.out.println(SEPARATOR);
+                System.out.println("☹ OOPS!!! I'm sorry, but I don't know what that means :-(");
+                System.out.println(SEPARATOR);
+            }
         }
     }
 
-    private static void executeTaskAddingCommand(String userInputSentence) {
+    private static void executeTaskAddingCommand(String userInputSentence) throws EmptyContentForTodoCommandException, UnknownCommandException{
         boolean isAddTodo = userInputSentence.length() >= Commands.ADD_TODO_COMMAND.length() &&
                 userInputSentence.substring(0, Commands.ADD_TODO_COMMAND.length()).equals(Commands.ADD_TODO_COMMAND);
         boolean isAddDeadline = userInputSentence.length() >= Commands.ADD_DEADLINE_COMMAND.length() &&
@@ -78,11 +88,16 @@ public class Duke {
             taskTypeToAdd = TaskType.DEADLINE;
         } else if (isAddEvent) {
             taskTypeToAdd = TaskType.EVENT;
+        } else {
+            throw new UnknownCommandException();
         }
 
         switch (taskTypeToAdd) {
         case TODO: {
             String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
+            if (description != null || description.equals("")) {
+                throw new EmptyContentForTodoCommandException();
+            }
             tasks[inputStoredIndex] = new Todo(description);
             printSuccessfulAddedMessage();
             inputStoredIndex++;
