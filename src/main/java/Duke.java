@@ -59,11 +59,17 @@ public class Duke {
 
             setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
         } else {
-            executeTaskAddingCommand(userInputSentence);
+            try {
+                executeTaskAddingCommand(userInputSentence);
+            } catch (EmptyContentForCommandException e) {
+                System.out.println(SEPARATOR);
+                System.out.println("☹ OOPS!!! The description of a todo cannot be empty.");
+                System.out.println(SEPARATOR);
+            }
         }
     }
 
-    private static void executeTaskAddingCommand(String userInputSentence) {
+    private static void executeTaskAddingCommand(String userInputSentence) throws EmptyContentForCommandException{
         boolean isAddTodo = userInputSentence.length() >= Commands.ADD_TODO_COMMAND.length() &&
                 userInputSentence.substring(0, Commands.ADD_TODO_COMMAND.length()).equals(Commands.ADD_TODO_COMMAND);
         boolean isAddDeadline = userInputSentence.length() >= Commands.ADD_DEADLINE_COMMAND.length() &&
@@ -83,6 +89,9 @@ public class Duke {
         switch (taskTypeToAdd) {
         case TODO: {
             String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
+            if (description == null) {
+                throw new EmptyContentForCommandException();
+            }
             tasks[inputStoredIndex] = new Todo(description);
             printSuccessfulAddedMessage();
             inputStoredIndex++;
@@ -90,6 +99,9 @@ public class Duke {
         }
         case DEADLINE: {
             String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
+            if (splitCommands == null) {
+                throw new EmptyContentForCommandException();
+            }
             tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
             printSuccessfulAddedMessage();
             inputStoredIndex++;
@@ -97,6 +109,9 @@ public class Duke {
         }
         case EVENT: {
             String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
+            if (splitCommands == null) {
+                throw new EmptyContentForCommandException();
+            }
             tasks[inputStoredIndex] = new Event(splitCommands[0],splitCommands[1]);
             printSuccessfulAddedMessage();
             inputStoredIndex++;
