@@ -1,3 +1,5 @@
+package duke;
+
 public class Commands {
 	final static String TERMINATION_SIGNAL = "bye";
 	final static String LIST_PRINT_COMMAND = "list";

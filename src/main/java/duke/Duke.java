@@ -1,3 +1,7 @@
+package duke;
+
+import duke.exceptions.*;
+import duke.tasks.*;
 import java.lang.System;
 import java.util.Scanner;
 
@@ -95,7 +99,7 @@ public class Duke {
             switch (taskTypeToAdd) {
                 case TODO: {
                     String description = userInputSentence.substring(Commands.ADD_TODO_COMMAND.length());
-                    if (description != null || description.equals("")) {
+                    if (description == null || description.equals("")) {
                         throw new EmptyContentForTodoCommandException();
                     }
                     tasks[inputStoredIndex] = new Todo(description);
@@ -138,11 +142,11 @@ public class Duke {
 
             System.out.println(SEPARATOR);
             System.out.printf("Nice! I've marked this task as done: \n[%s] %s\n",
-                    targetTask.getStatusIcon(),targetTask.description);
+                    targetTask.getStatusIcon(),targetTask.getDescription());
             System.out.println(SEPARATOR);
         }
         catch (NullPointerException e) {
-            System.out.printf("Task %d does not exist.\n", setTaskId);
+            System.out.printf("duke.tasks.Task %d does not exist.\n", setTaskId);
         }
     }
 
@@ -150,7 +154,7 @@ public class Duke {
         System.out.println(SEPARATOR);
         System.out.println("Got it. I've added this task: ");
         System.out.println(tasks[inputStoredIndex]);
-        System.out.printf("Now you have %d tasks in the list.\n",Task.getNumTotalTasks());
+        System.out.printf("Now you have %d tasks in the list.\n", Task.getNumTotalTasks());
         System.out.println(SEPARATOR);
     }
 
