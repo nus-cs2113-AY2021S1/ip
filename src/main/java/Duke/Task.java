@@ -1,3 +1,5 @@
+package Duke;
+
 public class Task {
     private static int totalTask = 0;
     protected String description;

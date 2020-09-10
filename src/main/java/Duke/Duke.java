@@ -1,3 +1,5 @@
+package Duke;
+
 import java.util.Scanner;
 
 public class Duke {
@@ -10,7 +12,7 @@ public class Duke {
         System.out.println("Hello from\n" + logo);
         String dashes = "____________________________________________________________";
 
-        String intro = "Hello! I'm Duke\nWhat can I do for you?";
+        String intro = "Hello! I'm Duke.Duke\nWhat can I do for you?";
         System.out.println(intro);
         System.out.println(dashes);
         Task[] List = new Task[100];
