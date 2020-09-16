@@ -8,81 +8,77 @@ import java.io.FileNotFoundException;
 import java.io.FileWriter;
 import java.io.IOException;
 
-
 public class Duke {
-
     public static ArrayList<Task> tasks = new ArrayList<>();
 
 
-public class Duke {
     public static void loadTaskFile() {
         try {
-            loadFileContents("data/duke.txt");
+            readFile("data/duke.txt");
         } catch (FileNotFoundException e) {
             System.out.println("Not found");
-        } catch (DukeException e) {
-            System.out.println("Invalid File");
         }
     }
-    ;
-    private static void addFileTask(String line) throws DukeException{
+
+    private static void addTaskFromFile(String line){
         String desc;
-        if(line.startsWith("Deadline")){
+        if(line.startsWith("[D]")){
 
-            desc = line.split("Deadline", 2)[1];
+            desc = line.split("[D]", 2)[1].substring(7);
             tasks.add( new Event(desc.split("///")[0], desc.split("///")[1]));
-        } else if(line.startsWith("Todo")){
-            desc = line.split("Todo", 2)[1];
+        } else if(line.startsWith("[T]")){
+            desc = line.split("[T]", 2)[1].substring(7);
             tasks.add(new Todo(desc));
-        } else if (line.startsWith("Event")){
+        } else if (line.startsWith("[E]")){
 
-            desc = line.split("Event", 2)[1];
+            desc = line.split("[E]", 2)[1].substring(7);
             tasks.add( new Event(desc.split("///")[0], desc.split("///")[1]));
         }
     }
 
-    private static void loadFileContents(String filePath) throws FileNotFoundException, DukeException{
+    private static void readFile(String filePath) throws FileNotFoundException{
         File f = new File(filePath);
         Scanner s = new Scanner(f);
         while (s.hasNext()) {
             String line  = s.nextLine();
-            if(line.startsWith("|1|")){
-                addFileTask(line.substring(4));
-                tasks.get(tasks.size()).markAsDone();
-            } else if (line.startsWith("|0|")){
-                addFileTask(line.substring(4));
+            if(line.startsWith("1")){
+                addTaskFromFile(line.substring(2));
+                tasks.get(tasks.size()-1).markAsDone();
+            } else if (line.startsWith("0")){
+                addTaskFromFile(line.substring(2));
             }
         }
 
     }
 
-    private static void saveTaskToFile(String filepath, Task t, boolean isAppend){
+    private static void saveTasksToFile(String filepath){
         try {
-            writeToFile(filepath,t,isAppend);
+            saveFile(filepath);
         } catch (IOException e) {
-            System.out.println("Something went wrong: " + e.getMessage());
+            System.out.println(e.getMessage());
         }
     }
 
-    private static void writeToFile(String filePath, Task taskToAdd,boolean isAppend) throws IOException {
-        FileWriter fw = new FileWriter(filePath,isAppend);
-        String done;
-        if (taskToAdd.GetisDone()){
-            done = "|1| ";
-        } else {
-            done = "|0| ";
+    private static void saveFile(String filePath) throws IOException {
+        FileWriter fw = new FileWriter(filePath);
+        for (int i = 0; i < tasks.size(); i++) {
+            Task taskToAdd = tasks.get(i);
+            String done;
+            if (taskToAdd.GetisDone()){
+                done = "1 ";
+            } else {
+                done = "0 ";
+            }
+            String taskType = taskToAdd.getTaskType();
+            switch (taskType) {
+                case "[D]", "[E]" -> fw.write(done + taskToAdd.getTaskType() + taskToAdd.getDescription() + "///"
+                        + taskToAdd.getBy() + System.lineSeparator());
+                case "[T]" -> fw.write(done + taskToAdd.getTaskType() + taskToAdd.getDescription()
+                        + System.lineSeparator());
+            }
+
         }
-        String taskType = taskToAdd.getTaskType();
-        if (taskType.equals("Deadline")){
-            fw.write(done + taskToAdd.getTaskType() + taskToAdd.getDescription() + "///"
-                    + taskToAdd.getBy() + System.lineSeparator());
-        } else if (taskType.equals("Event")){
-            fw.write(done + taskToAdd.getTaskType() + taskToAdd.getDescription() + "///"
-                    + taskToAdd.getBy() + System.lineSeparator());
-        } else if (taskType.equals("Todo")){
-            fw.write(done + taskToAdd.getTaskType() + taskToAdd.getDescription()
-                    + System.lineSeparator());
-        }
+
         fw.close();
     }
 
@@ -100,9 +96,6 @@ public class Duke {
         System.out.println(intro);
         System.out.println(dashes);
 
-
-        String[] List2 = new String[100];
-        int Count = 0;
         Scanner sc = new Scanner(System.in);
 
         while (sc.hasNextLine()) {
@@ -194,6 +187,7 @@ public class Duke {
 
 
         String outro = "Bye. Hope to see you again soon!";
+        saveTasksToFile("data/duke.txt");
         System.out.println(outro);
         System.out.println(dashes);
     }
