@@ -1,18 +1,21 @@
 package duke;
 
+import duke.ImportExportFileHandler;
 import duke.exceptions.*;
 import duke.tasks.*;
 import java.lang.System;
+import java.util.ArrayList;
 import java.util.Scanner;
+import java.io.File;
 
 public class Duke {
     private static final String SEPARATOR = "____________________________________________________________";
-    protected static final int MAX_NUM_TASKS_STORED = 100;  // maximum number of stored tasks = 100
-    private static Task[] tasks = new Task[MAX_NUM_TASKS_STORED];
+    private static ArrayList<Task> tasks = new ArrayList<>();
     private static int inputStoredIndex = 0;
     enum TaskType {
         TODO, DEADLINE, EVENT, TASK;
     }
+    private static ImportExportFileHandler fileHandler = new ImportExportFileHandler(tasks);
 
     public static void main(String[] args) {
         printLogo();
@@ -102,21 +105,21 @@ public class Duke {
                     if (description == null || description.equals("")) {
                         throw new EmptyContentForTodoCommandException();
                     }
-                    tasks[inputStoredIndex] = new Todo(description);
+                    tasks.add(new Todo(description));
                     printSuccessfulAddedMessage();
                     inputStoredIndex++;
                     break;
                 }
                 case DEADLINE: {
                     String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
-                    tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
+                    tasks.add(new Deadline(splitCommands[0], splitCommands[1]));
                     printSuccessfulAddedMessage();
                     inputStoredIndex++;
                     break;
                 }
                 case EVENT: {
                     String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
-                    tasks[inputStoredIndex] = new Event(splitCommands[0], splitCommands[1]);
+                    tasks.add(new Event(splitCommands[0], splitCommands[1]));
                     printSuccessfulAddedMessage();
                     inputStoredIndex++;
                     break;
@@ -133,11 +136,13 @@ public class Duke {
             System.out.println("Wrong syntax for commands.");
             System.out.println(SEPARATOR);
         }
+
+        fileHandler.UpdateFile(tasks);
     }
 
     private static void setTaskDone(Integer setTaskId) {
         try {
-            Task targetTask = tasks[setTaskId];
+            Task targetTask = tasks.get(setTaskId);
             targetTask.setDone();
 
             System.out.println(SEPARATOR);
@@ -148,12 +153,14 @@ public class Duke {
         catch (NullPointerException e) {
             System.out.printf("duke.tasks.Task %d does not exist.\n", setTaskId);
         }
+
+        fileHandler.UpdateFile(tasks);
     }
 
     private static void printSuccessfulAddedMessage() {
         System.out.println(SEPARATOR);
         System.out.println("Got it. I've added this task: ");
-        System.out.println(tasks[inputStoredIndex]);
+        System.out.println(tasks.get(inputStoredIndex));
         System.out.printf("Now you have %d tasks in the list.\n", Task.getNumTotalTasks());
         System.out.println(SEPARATOR);
     }
