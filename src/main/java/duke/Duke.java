@@ -4,11 +4,11 @@ import duke.exceptions.*;
 import duke.tasks.*;
 import java.lang.System;
 import java.util.Scanner;
+import java.util.ArrayList;
 
 public class Duke {
     private static final String SEPARATOR = "____________________________________________________________";
-    protected static final int MAX_NUM_TASKS_STORED = 100;  // maximum number of stored tasks = 100
-    private static Task[] tasks = new Task[MAX_NUM_TASKS_STORED];
+    private static ArrayList<Task> tasks = new ArrayList<>();
     private static int inputStoredIndex = 0;
     enum TaskType {
         TODO, DEADLINE, EVENT, TASK;
@@ -52,6 +52,7 @@ public class Duke {
         boolean isEqualToLIST_PRINT_COMMAND = userInputSentence.toLowerCase().equals(Commands.LIST_PRINT_COMMAND);
         boolean isEqualToSET_TASK_DONE_COMMAND = userInputSentence.length() >= Commands.SET_TASK_DONE_COMMAND.length() &&
                     userInputSentence.substring(0, Commands.SET_TASK_DONE_COMMAND.length()).equals(Commands.SET_TASK_DONE_COMMAND);
+        boolean isEqualToDELETE_COMMAND = userInputSentence.startsWith(Commands.DELETE_COMMAND);
 
         if (isEqualToTERMIATION_SIGNAL){
             exit();
@@ -62,6 +63,8 @@ public class Duke {
             Integer setTaskId = Integer.valueOf(splitCommand[1]);
 
             setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
+        } if (isEqualToDELETE_COMMAND) {
+
         } else {
             try {
                 executeTaskAddingCommand(userInputSentence);
@@ -102,21 +105,21 @@ public class Duke {
                     if (description == null || description.equals("")) {
                         throw new EmptyContentForTodoCommandException();
                     }
-                    tasks[inputStoredIndex] = new Todo(description);
+                    tasks.add(new Todo(description));
                     printSuccessfulAddedMessage();
                     inputStoredIndex++;
                     break;
                 }
                 case DEADLINE: {
                     String[] splitCommands = userInputSentence.substring(Commands.ADD_DEADLINE_COMMAND.length()).split("/by ");
-                    tasks[inputStoredIndex] = new Deadline(splitCommands[0], splitCommands[1]);
+                    tasks.add(new Deadline(splitCommands[0], splitCommands[1]));
                     printSuccessfulAddedMessage();
                     inputStoredIndex++;
                     break;
                 }
                 case EVENT: {
                     String[] splitCommands = userInputSentence.substring(Commands.ADD_EVENT_COMMAND.length()).split("/at ");
-                    tasks[inputStoredIndex] = new Event(splitCommands[0], splitCommands[1]);
+                    tasks.add(new Event(splitCommands[0], splitCommands[1]));
                     printSuccessfulAddedMessage();
                     inputStoredIndex++;
                     break;
@@ -137,7 +140,7 @@ public class Duke {
 
     private static void setTaskDone(Integer setTaskId) {
         try {
-            Task targetTask = tasks[setTaskId];
+            Task targetTask = tasks.get(setTaskId);
             targetTask.setDone();
 
             System.out.println(SEPARATOR);
@@ -153,7 +156,7 @@ public class Duke {
     private static void printSuccessfulAddedMessage() {
         System.out.println(SEPARATOR);
         System.out.println("Got it. I've added this task: ");
-        System.out.println(tasks[inputStoredIndex]);
+        System.out.println(tasks.get(inputStoredIndex));
         System.out.printf("Now you have %d tasks in the list.\n", Task.getNumTotalTasks());
         System.out.println(SEPARATOR);
     }
