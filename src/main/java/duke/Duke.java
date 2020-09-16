@@ -63,8 +63,8 @@ public class Duke {
             Integer setTaskId = Integer.valueOf(splitCommand[1]);
 
             setTaskDone(setTaskId - 1); // -1 because array's index starts from 0
-        } if (isEqualToDELETE_COMMAND) {
-
+        } else if (isEqualToDELETE_COMMAND) {
+            DeleteTask(userInputSentence);
         } else {
             try {
                 executeTaskAddingCommand(userInputSentence);
@@ -77,6 +77,22 @@ public class Duke {
                 System.out.println("☹ OOPS!!! I'm sorry, but I don't know what that means :-(");
                 System.out.println(SEPARATOR);
             }
+        }
+    }
+
+    private static void DeleteTask(String userInputSentence) {
+        int taskId = Integer.parseInt(userInputSentence.split(" ")[1]);
+        try {
+            Task task = tasks.get(taskId-1);
+            tasks.remove(taskId - 1);
+
+            System.out.println(SEPARATOR);
+            System.out.println("Noted. I've removed this task: ");
+            System.out.println(task);
+            System.out.printf("Now you have %d tasks in the list.\n", tasks.size());
+            System.out.println(SEPARATOR);
+        } catch (IndexOutOfBoundsException e) {
+            System.out.printf("There is no task with the index %d", taskId);
         }
     }
 

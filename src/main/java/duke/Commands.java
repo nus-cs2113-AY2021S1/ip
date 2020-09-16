@@ -7,4 +7,5 @@ public class Commands {
 	final static String ADD_TODO_COMMAND = "todo";
 	final static String ADD_DEADLINE_COMMAND = "deadline";
 	final static String ADD_EVENT_COMMAND = "event";
+	final static String DELETE_COMMAND = "delete";
 }
