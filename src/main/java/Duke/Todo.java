@@ -8,6 +8,10 @@ public class Todo extends Task {
         super(description);
     }
 
+    public String getTaskType() {
+        return "[T]";
+    }
+
     @Override
     public String getDescription() {
         return "[T]" + super.getDescription();

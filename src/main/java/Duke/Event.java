@@ -8,7 +8,13 @@ public class Event extends Task {
         super(description);
         this.by = by;
     }
+    public String getTaskType() {
+        return "[E]";
+    }
 
+    public String getBy() {
+        return by;
+    }
     @Override
     public String getDescription() {
         return "[E]" + super.getDescription() + " (by: " + by + ")";

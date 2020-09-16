@@ -8,6 +8,12 @@ public class Deadline extends Task {
         super(description);
         this.by = by;
     }
+    public String getTaskType() {
+        return "[D]";
+    }
+    public String getBy() {
+        return by;
+    }
 
     @Override
     public String getDescription() {

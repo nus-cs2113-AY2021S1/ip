@@ -10,6 +10,9 @@ public class Task {
         this.isDone = false;
         totalTask++;
     }
+    public String getTaskType() {
+        return "[ ]";
+    }
 
     public static int getTotalTask() {
         return totalTask;
@@ -18,6 +21,14 @@ public class Task {
     public String getStatusIcon() {
         return (isDone ? "[✓]" : "[✘]");
     }
+    public boolean GetisDone() {
+        return (isDone);
+    }
+
+    public String getBy() {
+        return "";
+    }
+
 
     public String getDescription() {
         return getStatusIcon() + " " + description;
