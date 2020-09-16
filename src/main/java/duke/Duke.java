@@ -1,10 +1,11 @@
 package duke;
 
+import duke.ImportExportFileHandler;
 import duke.exceptions.*;
 import duke.tasks.*;
 import java.lang.System;
-import java.util.Scanner;
 import java.util.ArrayList;
+import java.util.Scanner;
 
 public class Duke {
     private static final String SEPARATOR = "____________________________________________________________";
@@ -13,6 +14,7 @@ public class Duke {
     enum TaskType {
         TODO, DEADLINE, EVENT, TASK;
     }
+    private static ImportExportFileHandler fileHandler = new ImportExportFileHandler(tasks);
 
     public static void main(String[] args) {
         printLogo();
@@ -152,6 +154,8 @@ public class Duke {
             System.out.println("Wrong syntax for commands.");
             System.out.println(SEPARATOR);
         }
+
+        fileHandler.UpdateFile(tasks);
     }
 
     private static void setTaskDone(Integer setTaskId) {
@@ -167,6 +171,8 @@ public class Duke {
         catch (NullPointerException e) {
             System.out.printf("duke.tasks.Task %d does not exist.\n", setTaskId);
         }
+
+        fileHandler.UpdateFile(tasks);
     }
 
     private static void printSuccessfulAddedMessage() {
