@@ -96,6 +96,8 @@ public class Duke {
         } catch (IndexOutOfBoundsException e) {
             System.out.printf("There is no task with the index %d", taskId);
         }
+
+        fileHandler.UpdateFile(tasks);
     }
 
     private static void executeTaskAddingCommand(String userInputSentence) throws EmptyContentForTodoCommandException, UnknownCommandException{
