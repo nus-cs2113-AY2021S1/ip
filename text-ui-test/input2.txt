@@ -1,0 +1,48 @@
+eat 20 plates of chicken rice
+sleep
+go shopping
+todo buy groceries
+todobuy groceries
+toDobuYg; roceries! /by 2pm
+list
+todo buy groceries /by Sunday 2pm
+done 5
+done 7
+todo buy groceries /by Sunday 2pm ///
+todo buy groceries /at Sunday 2pm
+todo buy groceries /at Sunday 2pm ///
+list
+done 10
+todo buy groceries /atSunday 2pm/ /at/
+deadline buy groceries                      ## ERROR!!!
+deadlinebuy groceries
+deAdLinebuYg; roceries! /by 2pm
+deadline buy groceries /by Sunday 2pm
+deadline buy groceries /by Sunday 2pm ///
+deadline buy groceries /at Sunday 2pm ///   ## ERROR!!!
+deadline buy groceries /atSunday 2pm/ /at/  ## ERROR!!!
+event buy groceries                         ## ERROR!!!
+eventbuy groceries
+eVenTbuYg; roceries! /by 2pm
+event buy groceries /by Sunday 2pm          ## ERROR!!!
+event buy groceries /by Sunday 2pm ///      ## ERROR!!!
+event buy groceries /at Sunday 2pm ///
+event buy groceries /atSunday 2pm/ /at/
+todo
+todo
+todo
+tododjadslkdfjsad
+list
+event
+event
+event
+eventsjlkfjsadfdasdf
+list
+deadline
+deadline
+deadline
+deadlinedajldkfjasl;kdffdsa
+list
+blah
+bye!
+bye
