@@ -6,13 +6,13 @@ import java.io.FileWriter;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-public class ImportExportFileHandler {
+public class Storage {
 //	static Path filePath = java.nio.file.Paths.get("data","duke.txt");
 	FileWriter fileWriter;
 	boolean isExistBefore;
 	File file;
 
-	public ImportExportFileHandler(ArrayList<Task> tasks) {
+	public Storage(String filePath) {
 		try {
 			this.file = new File("data/duke.txt");
 
