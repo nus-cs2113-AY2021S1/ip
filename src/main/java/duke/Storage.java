@@ -1,68 +1,74 @@
 package duke;
+
 import duke.tasks.*;
 import java.io.IOException;
 import java.io.File;
 import java.io.FileWriter;
-import java.util.ArrayList;
 import java.util.Scanner;
 
+
+/** The class handles read and write operations for the file that stores task list.
+ */
 public class Storage {
 //	static Path filePath = java.nio.file.Paths.get("data","duke.txt");
 	FileWriter fileWriter;
-	boolean isExistBefore;
 	File file;
+	TaskList readTaskList;
 
+	/**
+ 	 * @param filePath, String contains the path of the file. If null, data/duke.txt will be used.
+	 */
 	public Storage(String filePath) {
-		try {
+		if (filePath == null) {
 			this.file = new File("data/duke.txt");
-
-			if (this.file.exists()) {
-				this.isExistBefore = true;
-				this.ImportFile(tasks);
-			} else {
-				this.isExistBefore = false;
-				this.file.getParentFile().mkdirs();
-				this.file.createNewFile();
-			}
-		} catch (IOException e) {
-			System.out.println("Failure: the file cannot be initialized.");
+		} else {
+			this.file = new File(filePath);
 		}
 
+		if (this.file.exists()) {
+			this.readTaskList = this.ImportFile();
+		} else {
+			this.file.getParentFile().mkdirs();  // Java cannot mkdirs automatically.
+			try {
+				this.file.createNewFile();
+			} catch (IOException e) {
+				System.out.println("Failure: the new file cannot be created.");
+			}
+		}
 	}
 
-	public void ImportFile(ArrayList<Task> tasks) {
+	/** Get the task list from the existent file, if any.
+	 * @return TaskList read from the file.
+	 */
+	private TaskList ImportFile() {
+		String buffer;
+		TaskList temporaryTaskList = new TaskList();
+
 		try {
 			Scanner scanner = new Scanner(this.file);
-			String buffer;
 			while (scanner.hasNext()) {
 				buffer = scanner.nextLine();
-				Task.parseTask(buffer, tasks);
+				Task.parseTask(buffer, temporaryTaskList);
 			}
 		} catch (IOException e) {
-			System.out.println("Failure: the file cannot be read.");
+			System.out.println("Failure: the file cannot be imported.");
 		}
-
+		return temporaryTaskList;
 	}
 
-	public void UpdateFile(ArrayList<Task> tasks) {
+	/**
+	 *
+	 * @param tasks, TaskList to write to the specified file.
+	 */
+	public void WriteTaskListToFile(TaskList tasks) {
 		try {
 			this.fileWriter = new FileWriter(this.file, false);
-		} catch (IOException e) {
-			System.out.println("Failure: The file cannot be written.");
-		}
-		for (Task task: tasks) {
-			try {
+			for (Task task : tasks.getTasks()) {
 				this.fileWriter.write(task.toString() + '\n');
-
-			} catch (IOException e) {
-				System.out.println("Failure: the file cannot be written.");
 			}
-		}
-		try {
 			this.fileWriter.close();
 		} catch (IOException e) {
 			System.out.println("Failure: the file cannot be updated.");
 		}
-
 	}
 }
