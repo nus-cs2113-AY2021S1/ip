@@ -5,3 +5,56 @@ Hello from
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+_____________________________________________
+Hello! I'm Duke
+How can I help you?
+_____________________________________________
+_____________________________________________
+One more thing you got to do. Press on!
+[T][✘] borrow book
+Now you have 1 tasks in the list.
+_____________________________________________
+_____________________________________________
+Here are the tasks in your list:
+1.[T][✘] borrow book
+_____________________________________________
+_____________________________________________
+One more thing you got to do. Press on!
+[D][✘] return book (by: Sunday)
+Now you have 2 tasks in the list.
+_____________________________________________
+_____________________________________________
+One more thing you got to do. Press on!
+[E][✘] project meeting (at: Mon 2-4pm)
+Now you have 3 tasks in the list.
+_____________________________________________
+_____________________________________________
+One more thing you got to do. Press on!
+[D][✘] do homework (by: no idea :-p)
+Now you have 4 tasks in the list.
+_____________________________________________
+_____________________________________________
+Here are the tasks in your list:
+1.[T][✘] borrow book
+2.[D][✘] return book (by: Sunday)
+3.[E][✘] project meeting (at: Mon 2-4pm)
+4.[D][✘] do homework (by: no idea :-p)
+_____________________________________________
+_____________________________________________
+Nice. One more down!
+[D][✓] return book (by: Sunday)
+_____________________________________________
+_____________________________________________
+Nice. One more down!
+[D][✓] do homework (by: no idea :-p)
+_____________________________________________
+_____________________________________________
+Here are the tasks in your list:
+1.[T][✘] borrow book
+2.[D][✓] return book (by: Sunday)
+3.[E][✘] project meeting (at: Mon 2-4pm)
+4.[D][✓] do homework (by: no idea :-p)
+_____________________________________________
+_____________________________________________
+Bye. See you soon!
+_____________________________________________
