@@ -1,0 +1,6 @@
+T | false | read book
+D | false | return book | 31/12/2020 0900
+E | false | project meeting | Zoom 2-4pm
+T | false | join sports club
+D | false | finish homework | no idea :/
+D | false | cook dinner for family | 23/09/2020 1700
