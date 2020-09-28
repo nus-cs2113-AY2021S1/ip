@@ -2,19 +2,21 @@
 
 ## Features 
 
-### Feature 1 
-Description of feature.
+### Duke is a CLI app for keeping track of tasks
+
 
 ## Usage
 
-### `Keyword` - Describe action
+### `todo` - Adds the todo task into the list
 
-Describe action and its outcome.
+The todo part of the part can be interchange with deadline or event to add a deadline or an event respectively
 
 Example of usage: 
 
-`keyword (optional arguments)`
+`todo 💦💦💦 poggers 💦💦💦`
 
 Expected outcome:
 
-`outcome`
+>Got it. I've added this task: \
+>	[T][✘] 💦💦💦 poggers 💦💦💦\
+>Now you have 1 tasks in the list.
