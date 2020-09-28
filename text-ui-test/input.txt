@@ -1,0 +1,33 @@
+test
+todo wah
+deadline yee /by 14/06/2020 02:34
+event haw /at 13/10/2020 06:54
+todo yeet
+list
+done 1
+list
+done 2
+list
+done 3
+list
+find yee
+find nope
+save test
+delete 3
+list
+delete 1
+list
+delete 2
+list
+delete 1
+delete 1
+event wowzer /at 13/10/2020 06:54
+debug
+load test
+load test /overwrite
+debug
+list
+todo can't save /done
+bye
+save test
+bye
