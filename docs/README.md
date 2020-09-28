@@ -9,7 +9,7 @@
 
 ### `todo` - Adds the todo task into the list
 
-The todo part of the part can be interchange with deadline or event to add a deadline or an event respectively
+The todo part of the part can be swapped with [deadline, event] to add a deadline or event respectively
 
 Example of usage: 
 
