@@ -1,7 +1,62 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+Hello! I'm Duke
+What can I do for you?
+	Here are your tasks:
+	Description cannot be empty!
+	Added: [T][N] Homework 1
+	You now have 1 task in your list!
+	Here are your tasks:
+	1. [T][N] Homework 1
+	Description or deadline cannot be empty!
+	Added: [D][N] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	You now have 2 tasks in your list!
+	Here are your tasks:
+	1. [T][N] Homework 1
+	2. [D][N] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	Description or event date/time cannot be empty!
+	Added: [E][N] Meeting (at: 1 Oct 2020 12:00 PM)
+	You now have 3 tasks in your list!
+	Added: [T][N] read book
+	You now have 4 tasks in your list!
+	Added: [D][N] return book (by: 25 Oct 2020 11:59 PM)
+	You now have 5 tasks in your list!
+	Here are the matching tasks in your list:
+		1. [T][N] read book
+		2. [D][N] return book (by: 25 Oct 2020 11:59 PM)
+	Here are your tasks:
+	1. [T][N] Homework 1
+	2. [D][N] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	3. [E][N] Meeting (at: 1 Oct 2020 12:00 PM)
+	4. [T][N] read book
+	5. [D][N] return book (by: 25 Oct 2020 11:59 PM)
+	I have marked the following task as done:
+		[T][Y] Homework 1
+	Here are your tasks:
+	1. [T][Y] Homework 1
+	2. [D][N] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	3. [E][N] Meeting (at: 1 Oct 2020 12:00 PM)
+	4. [T][N] read book
+	5. [D][N] return book (by: 25 Oct 2020 11:59 PM)
+	I have marked the following task as done:
+		[D][Y] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	I have marked the following task as done:
+		[E][Y] Meeting (at: 1 Oct 2020 12:00 PM)
+	I have marked the following task as done:
+		[T][Y] read book
+	Here are your tasks:
+	1. [T][Y] Homework 1
+	2. [D][Y] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	3. [E][Y] Meeting (at: 1 Oct 2020 12:00 PM)
+	4. [T][Y] read book
+	5. [D][N] return book (by: 25 Oct 2020 11:59 PM)
+	Ok, I have removed this task:
+		[T][Y] Homework 1
+	You now have 4 tasks in your list!
+	Ok, I have removed this task:
+		[E][Y] Meeting (at: 1 Oct 2020 12:00 PM)
+	You now have 3 tasks in your list!
+	Here are your tasks:
+	1. [D][Y] Assignment 1 (by: 30 Sep 2020 11:59 PM)
+	2. [T][Y] read book
+	3. [D][N] return book (by: 25 Oct 2020 11:59 PM)
+	Task does not exist!
+Bye. Hope to see you again soon!
