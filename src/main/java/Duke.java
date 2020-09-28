@@ -1,10 +1,34 @@
 public class Duke {
+
+    public static TaskList tasks;
+    public static Storage file;
+    private static Ui ui;
+
     public static void main(String[] args) {
-        String logo = " ____        _        \n"
-                + "|  _ \\ _   _| | _____ \n"
-                + "| | | | | | | |/ / _ \\\n"
-                + "| |_| | |_| |   <  __/\n"
-                + "|____/ \\__,_|_|\\_\\___|\n";
-        System.out.println("Hello from\n" + logo);
+        tasks = new TaskList();
+        file = new Storage("tasks.txt");
+        ui = new Ui();
+        Ui.printGreeting();
+        run();
+        Ui.printBye();
+
     }
+
+    public static void run(){
+        boolean isExit = false;
+        while (!isExit){
+            isExit = ui.readCommand();
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
 }
