@@ -9,4 +9,5 @@ public class CommandWords {
     public final static String ADD_EVENT_COMMAND = "event";
     public final static String DELETE_COMMAND = "delete";
     public final static String SEARCH_COMMAND = "find";
+    public final static String SEARCH_TASK_ON_DATE_COMMAND = "date";
 }
