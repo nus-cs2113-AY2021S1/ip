@@ -1,8 +1,6 @@
 package duke.tasks;
 
-import duke.Commands;
-
-import java.util.ArrayList;
+import duke.exceptions.EmptyContentForAddTaskCommandException;
 
 public class Task {
     protected String description;
@@ -36,7 +34,7 @@ public class Task {
         return "[" + this.getStatusIcon() + "]" + this.getDescription();
     }
 
-    public static boolean parseTask(String taskInString, ArrayList<Task> tasks) {
+    public static boolean parseTask(String taskInString, TaskList tasks) {
         char type = taskInString.charAt(1);
         char status = taskInString.charAt(4);
         taskInString = taskInString.substring(6);

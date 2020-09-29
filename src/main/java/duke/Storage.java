@@ -37,6 +37,10 @@ public class Storage {
 		}
 	}
 
+	public TaskList getReadTaskList() {
+		return readTaskList;
+	}
+
 	/** Get the task list from the existent file, if any.
 	 * @return TaskList read from the file.
 	 */

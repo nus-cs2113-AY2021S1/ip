@@ -1,0 +1,63 @@
+package duke;
+
+import duke.commands.*;
+import duke.exceptions.UnknownCommandException;
+import duke.tasks.*;
+
+
+/**
+ * The class parses the command from the user input string.
+ */
+public class Parser {
+    TaskList tasks;
+
+    public Parser(TaskList tasks) {
+        this.tasks = tasks;
+    }
+
+    public Command parseCommand(String userInput) throws UnknownCommandException {
+        String commandWord = userInput.split(" ")[0];  // All command words are 1st word.
+        int taskId;
+        Task newTask;
+        String[] commandArguments;
+        // dummy initialization below, because Java requires return value to be initialized in this case.
+        Command returnCommand = new ExitCommand();
+        try {
+            switch (commandWord) {
+                case CommandWords.TERMINATION_SIGNAL:
+                    returnCommand = new ExitCommand();
+                    break;
+                case CommandWords.LIST_PRINT_COMMAND:
+                    returnCommand = new PrintTaskListCommand(this.tasks);
+                    break;
+                case CommandWords.SET_TASK_DONE_COMMAND:
+                    taskId = Integer.parseInt(userInput.split(" ")[1]); // e.g. done 5
+                    returnCommand = new SetTaskDoneCommand(this.tasks, taskId);
+                    break;
+                case CommandWords.DELETE_COMMAND:
+                    taskId = Integer.parseInt(userInput.split(" ")[1]);  // e.g. delete 5
+                    returnCommand = new DeleteTaskCommand(this.tasks, taskId);
+                    break;
+                case CommandWords.ADD_TODO_COMMAND:
+                    newTask = new Todo(userInput.substring(5));  // e.g. todo do homework
+                    returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.ADD_DEADLINE_COMMAND:
+                    commandArguments = userInput.substring(9).split("/by");   // e.g. deadline do assignment /by tmr
+                    newTask = new Deadline(commandArguments[0].strip(), commandArguments[1].strip());
+                    returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.ADD_EVENT_COMMAND:
+                    commandArguments = userInput.substring(6).split("/at");   // e.g. event do assignment /at tmr
+                    newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
+                    returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                default:
+                    throw new UnknownCommandException();
+            }
+        } catch (Exception e) {
+            Ui.printWrongCommandErrorMessage();
+        }
+        return returnCommand;
+    }
+}
