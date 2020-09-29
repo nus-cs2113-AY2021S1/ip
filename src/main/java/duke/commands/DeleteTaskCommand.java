@@ -5,10 +5,18 @@ import duke.exceptions.NoSuchTaskException;
 import duke.tasks.Task;
 import duke.tasks.TaskList;
 
+
+/**
+ * The command object to delete task.
+ */
 public class DeleteTaskCommand extends Command{
     int taskId;
     TaskList tasks;
 
+    /**
+     * @param tasks task list
+     * @param taskId index of the element to remove
+     */
     public DeleteTaskCommand(TaskList tasks, int taskId) {
         this.taskId = taskId;
         this.tasks = tasks;

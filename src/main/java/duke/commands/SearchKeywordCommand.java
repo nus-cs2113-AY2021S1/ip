@@ -7,16 +7,27 @@ import duke.tasks.TaskList;
 import java.util.Map;
 
 
+/**
+ * The class represents command dealing with search function.
+ */
 public class SearchKeywordCommand extends Command {
 	private String keyword;
 	private TaskList tasks;
 
+	/**
+	 *
+	 * @param keyword the keyword to search
+	 * @param tasks task list
+	 */
 	public SearchKeywordCommand(String keyword, TaskList tasks) {
 		super();
 		this.keyword = keyword;
 		this.tasks = tasks;
 	}
 
+	/**
+	 * Prints all results line-by-line. The index matches with the one in original task list of duke.
+	 */
 	@Override
 	public void execute() {
 		Finder finder = new Finder(this.tasks);

@@ -7,16 +7,15 @@ import java.io.FileWriter;
 import java.util.Scanner;
 
 
-/** The class handles read and write operations for the file that stores task list.
+/** The class that handles read and write operations of the file that stores task list.
  */
 public class Storage {
-//	static Path filePath = java.nio.file.Paths.get("data","duke.txt");
 	FileWriter fileWriter;
 	File file;
 	TaskList readTaskList;
 
 	/**
- 	 * @param filePath, String contains the path of the file. If null, data/duke.txt will be used.
+ 	 * @param filePath the path of the file. If null, data/duke.txt will be used.
 	 */
 	public Storage(String filePath) {
 		if (filePath == null) {
@@ -37,12 +36,14 @@ public class Storage {
 		}
 	}
 
+
 	public TaskList getReadTaskList() {
 		return readTaskList;
 	}
 
-	/** Get the task list from the existent file, if any.
-	 * @return TaskList read from the file.
+	/**
+	 * Imports the task list from the existent file, if any.
+	 * @return temporaryTaskList TaskList read from the file.
 	 */
 	private TaskList ImportFile() {
 		String buffer;
@@ -61,8 +62,8 @@ public class Storage {
 	}
 
 	/**
-	 *
-	 * @param tasks, TaskList to write to the specified file.
+	 * Writes the current Duke task list to the file.
+	 * @param tasks TaskList to write to the specified file.
 	 */
 	public void WriteTaskListToFile(TaskList tasks) {
 		try {

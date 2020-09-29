@@ -1,22 +1,20 @@
 package duke;
 
-import duke.tasks.TaskList;
 
-
-/** The command-line based chat-bot.
- *  The command-line argument specifies the file path, where the task file is stored. The default path is
- *  data/duke.txt.
+/** Executes command-line based chat-bot.
+ *  The command-line argument specifies the file path, where the task file is stored.
+ *  The default path is <code>data/duke.txt</code>.
  */
 public class Duke {
     private Ui ui;
 
-    public Duke(String arg) {
+    private Duke(String arg) {
         ui = new Ui(arg);
     }
 
-    public void run() {
+    private void run() {
         ui.printLogo();
-        ui.greet();
+        ui.printGreetMessage();
         ui.takeInput();
     }
 
@@ -28,6 +26,5 @@ public class Duke {
             Duke app = new Duke("data/duke.txt");
             app.run();
         }
-
     }
 }

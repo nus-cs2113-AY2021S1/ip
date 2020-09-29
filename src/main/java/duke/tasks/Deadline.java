@@ -1,8 +1,16 @@
 package duke.tasks;
 
+/**
+ * Represents the deadline, which has due.
+ */
 public class Deadline extends Task{
 	protected String by;
 
+	/**
+	 *
+	 * @param description
+	 * @param by the due time of the task
+	 */
 	public Deadline(String description, String by) {
 		super(description);
 		this.by = by;
@@ -12,9 +20,6 @@ public class Deadline extends Task{
 		return by;
 	}
 
-	public void setBy(String by) {
-		this.by = by;
-	}
 
 	@Override
 	public String toString() {
