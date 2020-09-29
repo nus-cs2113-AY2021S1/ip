@@ -1,13 +1,20 @@
 package duke.tasks;
 
-
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 
 
+/**
+ * Represents the deadline, which has due.
+ */
 public class Deadline extends Task{
 	private String by;
 
+	/**
+	 *
+	 * @param description
+	 * @param by the due time of the task
+	 */
 	public Deadline(String description, String by) {
 		super(description);
 		this.by = by;
@@ -23,6 +30,7 @@ public class Deadline extends Task{
 		}
 	}
 
+  
 	public String getBy() {
 		return by;
 	}

@@ -1,7 +1,8 @@
 package duke.commands;
 
 /**
- * A class representing all commands of Duke.
+ * Abstract class represents command.
+ * <code>this.execute()</code> performs the execution function.
  */
 public abstract class Command {
 	public abstract void execute();

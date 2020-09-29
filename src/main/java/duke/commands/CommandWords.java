@@ -1,5 +1,9 @@
 package duke.commands;
 
+
+/**
+ * Represents the key word of each command.
+ */
 public class CommandWords {
     public final static String TERMINATION_SIGNAL = "bye";
     public final static String LIST_PRINT_COMMAND = "list";

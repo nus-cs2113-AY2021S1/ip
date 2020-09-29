@@ -24,7 +24,6 @@ public class TaskList {
 	}
 
 	/**
-	 *
 	 * @param taskId, integer index of the task to delete, starting from 1.
 	 * @throws NoSuchTaskException, when the task with taskId not in the list.
 	 * @return deletedTask.
@@ -41,8 +40,9 @@ public class TaskList {
 		return deletedTask;
 	}
 
-	/** Print all elements in this.tasks (an array list).
-	 *  Return nothing.
+	/**
+	 * Prints all elements in this.tasks (an array list).
+	 * Return nothing.
 	 */
 	public void printTaskList() {
 		int taskId = 1;
@@ -62,6 +62,10 @@ public class TaskList {
 		System.out.println(Ui.SEPARATOR);
 	}
 
+	/**
+	 * Sets the task to "done" status.
+	 * @param setTaskId the id of task to set
+	 */
 	public void setTaskDone(Integer setTaskId) {
 		try {
 			Task targetTask = this.tasks.get(setTaskId);
@@ -77,6 +81,10 @@ public class TaskList {
 		}
 	}
 
+	/**
+	 * Appends the task at the end of array list
+	 * @param task new task to append
+	 */
 	public void add(Task task) {
 		this.tasks.add(task);
 		this.tasksArrayLength += 1;

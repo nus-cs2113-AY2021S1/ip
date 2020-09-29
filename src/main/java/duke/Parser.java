@@ -6,15 +6,24 @@ import duke.tasks.*;
 
 
 /**
- * The class parses the command from the user input string.
+ * Object to parse out the command according to userInput.
  */
 public class Parser {
     TaskList tasks;
 
+    /**
+     * @param tasks the task list of Duke
+     */
     public Parser(TaskList tasks) {
         this.tasks = tasks;
     }
 
+    /**
+     * Parses out the command based on userInput.
+     * @param userInput the user's input
+     * @return returnCommand the target command
+     * @throws UnknownCommandException When the command word is undefined,
+     */
     public Command parseCommand(String userInput) throws UnknownCommandException {
         String commandWord = userInput.split(" ")[0];  // All command words are 1st word.
         String commandArgument;
@@ -23,6 +32,7 @@ public class Parser {
         String[] commandArguments;
         String commandArgument;  // for single argument
         // dummy initialization below, because Java requires return value to be initialized in this case.
+
         Command returnCommand = new ExitCommand();
         try {
             switch (commandWord) {

@@ -10,7 +10,7 @@ import java.util.Scanner;
 
 
 /**
- * The class dealing with user-interface, such as print messages.
+ * The class dealing with user-interface.
  */
 public class Ui {
 	public static final String SEPARATOR = "____________________________________________________________";
@@ -29,12 +29,15 @@ public class Ui {
 		System.out.println("Hello from\n" + logo);
 	}
 
+	/**
+	 * @param filePath the path of storage file
+	 */
 	public Ui(String filePath) {
 		this.storage = new Storage(filePath);
 		this.tasks = this.storage.getReadTaskList();
 	}
 
-	public static void greet(){
+	protected static void printGreetMessage(){
 		String greeting = "Hello! I'm Duke\nWhat can I do for you?";
 
 		System.out.println(SEPARATOR);
@@ -42,6 +45,9 @@ public class Ui {
 		System.out.println(SEPARATOR);
 	}
 
+	/**
+	 * takes the user input from command-line continuously until the exit command.
+	 */
 	protected void takeInput(){
 		Scanner scanner = new Scanner(System.in);
 		String userInputSentence;
@@ -55,17 +61,11 @@ public class Ui {
 			} catch (UnknownCommandException e) {
 				printWrongCommandErrorMessage();
 			}
+			this.storage.WriteTaskListToFile(this.tasks);
 		}
 	}
 
 
-	private  void printSuccessfulAddedMessage() {
-		System.out.println(SEPARATOR);
-		System.out.println("Got it. I've added this task: ");
-		System.out.println(tasks.getTasksArrayLength());
-		System.out.printf("Now you have %d tasks in the list.\n", Task.getNumTotalTasks());
-		System.out.println(SEPARATOR);
-	}
 	public static void sayGoodbye(){
 		String goodbyeWords = "Bye. Hope to see you again soon!";
 
@@ -73,6 +73,16 @@ public class Ui {
 		System.out.println(goodbyeWords);
 		System.out.println(SEPARATOR);
 	}
+
+
+	public static void printSuccessfulAddedMessage(Task task) {
+		System.out.println(SEPARATOR);
+		System.out.println("Got it. I've added this task: ");
+		System.out.println(task);
+		System.out.printf("Now you have %d tasks in the list.\n", Task.getNumTotalTasks());
+		System.out.println(SEPARATOR);
+	}
+
 
 	public static void printSuccessDeleteMessage(Task task, int newSize) {
 		System.out.println(Ui.SEPARATOR);
