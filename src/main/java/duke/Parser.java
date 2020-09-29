@@ -21,6 +21,7 @@ public class Parser {
         int taskId;
         Task newTask;
         String[] commandArguments;
+        String commandArgument;  // for single argument
         // dummy initialization below, because Java requires return value to be initialized in this case.
         Command returnCommand = new ExitCommand();
         try {
@@ -53,6 +54,9 @@ public class Parser {
                     newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
                     returnCommand = new AddTaskCommand(newTask, this.tasks);
                     break;
+                case CommandWords.SEARCH_COMMAND:
+                    commandArgument = userInput.substring(5);  // e.g. find homework
+                    returnCommand = new SearchKeywordCommand(commandArgument, this.tasks);
                 case CommandWords.SEARCH_TASK_ON_DATE_COMMAND:  // e.g. date 2020-10-3
                     commandArgument = userInput.substring(5);
                     returnCommand = new FindTaskOnDateCommand(commandArgument, this.tasks);

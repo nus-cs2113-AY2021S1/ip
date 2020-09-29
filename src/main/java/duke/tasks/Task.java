@@ -1,6 +1,5 @@
 package duke.tasks;
 
-import duke.exceptions.EmptyContentForAddTaskCommandException;
 
 import java.time.LocalDate;
 
