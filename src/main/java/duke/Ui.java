@@ -58,60 +58,6 @@ public class Ui {
 		}
 	}
 
-	private void executeTaskAddingCommand(String userInputSentence) throws EmptyContentForAddTaskCommandException, UnknownCommandException{
-		boolean isAddTodo = userInputSentence.length() >= CommandWords.ADD_TODO_COMMAND.length() &&
-				userInputSentence.substring(0, CommandWords.ADD_TODO_COMMAND.length()).equals(CommandWords.ADD_TODO_COMMAND);
-		boolean isAddDeadline = userInputSentence.length() >= CommandWords.ADD_DEADLINE_COMMAND.length() &&
-				userInputSentence.substring(0, CommandWords.ADD_DEADLINE_COMMAND.length()).equals(CommandWords.ADD_DEADLINE_COMMAND);
-		boolean isAddEvent = userInputSentence.length() >= CommandWords.ADD_EVENT_COMMAND.length() &&
-				userInputSentence.substring(0, CommandWords.ADD_EVENT_COMMAND.length()).equals(CommandWords.ADD_EVENT_COMMAND);
-
-		TaskType taskTypeToAdd = TaskType.TASK;
-		if (isAddTodo) {
-			taskTypeToAdd = TaskType.TODO;
-		} else if (isAddDeadline) {
-			taskTypeToAdd = TaskType.DEADLINE;
-		} else if (isAddEvent) {
-			taskTypeToAdd = TaskType.EVENT;
-		} else {
-			throw new UnknownCommandException();
-		}
-		try {
-			switch (taskTypeToAdd) {
-				case TODO: {
-					String description = userInputSentence.substring(CommandWords.ADD_TODO_COMMAND.length());
-					if (description == null || description.equals("")) {
-						throw new EmptyContentForAddTaskCommandException();
-					}
-					this.tasks.add(new Todo(description));
-					printSuccessfulAddedMessage();
-					break;
-				}
-				case DEADLINE: {
-					String[] splitCommands = userInputSentence.substring(CommandWords.ADD_DEADLINE_COMMAND.length()).split("/by ");
-					tasks.add(new Deadline(splitCommands[0], splitCommands[1]));
-					printSuccessfulAddedMessage();
-					break;
-				}
-				case EVENT: {
-					String[] splitCommands = userInputSentence.substring(CommandWords.ADD_EVENT_COMMAND.length()).split("/at ");
-					tasks.add(new Event(splitCommands[0], splitCommands[1]));
-					printSuccessfulAddedMessage();
-					break;
-				}
-				default: {
-					/* If the user doesn't specify the task type to add, the reminder will be given. */
-					System.out.println(SEPARATOR);
-					System.out.println("Please specify the task type.");
-					System.out.println(SEPARATOR);
-				}
-			}
-		} catch (IndexOutOfBoundsException e) {
-			System.out.println(SEPARATOR);
-			System.out.println("Wrong syntax for commands.");
-			System.out.println(SEPARATOR);
-		}
-	}
 
 	private  void printSuccessfulAddedMessage() {
 		System.out.println(SEPARATOR);
