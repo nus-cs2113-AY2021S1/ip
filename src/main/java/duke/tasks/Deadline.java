@@ -7,7 +7,6 @@ import java.time.format.DateTimeFormatter;
 
 public class Deadline extends Task{
 	private String by;
-	private LocalDate datetime = null;
 
 	public Deadline(String description, String by) {
 		super(description);
@@ -16,8 +15,9 @@ public class Deadline extends Task{
 	}
 
 	private void parseDate() {
+		DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");
 		try {
-			this.datetime = LocalDate.parse(this.by);
+			this.datetime = LocalDate.parse(this.by, formatter);
 		} catch (Exception e) {
 			this.datetime = null;
 		}
@@ -26,7 +26,6 @@ public class Deadline extends Task{
 	public String getBy() {
 		return by;
 	}
-
 
 	@Override
 	public String toString() {

@@ -2,10 +2,13 @@ package duke.tasks;
 
 import duke.exceptions.EmptyContentForAddTaskCommandException;
 
+import java.time.LocalDate;
+
 public class Task {
     protected String description;
     protected boolean isDone;
     protected static int numTotalTasks = 0;
+    protected LocalDate datetime = null;
 
     protected Task(String description) {
         this.description = description;
@@ -68,5 +71,9 @@ public class Task {
         }
         tasks.add(buffer);
         return true;
+    }
+
+    public LocalDate getDatetime() {
+        return datetime;
     }
 }

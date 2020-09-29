@@ -17,6 +17,7 @@ public class Parser {
 
     public Command parseCommand(String userInput) throws UnknownCommandException {
         String commandWord = userInput.split(" ")[0];  // All command words are 1st word.
+        String commandArgument;
         int taskId;
         Task newTask;
         String[] commandArguments;
@@ -51,6 +52,10 @@ public class Parser {
                     commandArguments = userInput.substring(6).split("/at");   // e.g. event do assignment /at tmr
                     newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
                     returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.SEARCH_TASK_ON_DATE_COMMAND:  // e.g. date 2020-10-3
+                    commandArgument = userInput.substring(5);
+                    returnCommand = new FindTaskOnDateCommand(commandArgument, this.tasks);
                     break;
                 default:
                     throw new UnknownCommandException();

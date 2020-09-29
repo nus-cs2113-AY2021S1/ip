@@ -5,7 +5,6 @@ import java.time.format.DateTimeFormatter;
 
 public class Event extends Task{
 	private String period;
-	private LocalDate datetime = null;
 
 	public Event(String description, String period) {
 		super(description);
@@ -17,10 +16,10 @@ public class Event extends Task{
 		return period;
 	}
 
-
 	private void parseDate() {
+		DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");
 		try {
-			this.datetime = LocalDate.parse(this.period);
+			this.datetime = LocalDate.parse(this.period, formatter);
 		} catch (Exception e) {
 			this.datetime = null;
 		}
@@ -29,7 +28,7 @@ public class Event extends Task{
 
 	@Override
 	public String toString() {
-		String at = (this.datetime != null) ? this.datetime.format(DateTimeFormatter.ofPattern("MMM d yyyy")) : this.getPeriod();
+		String at = (this.datetime != null) ? this.datetime.format(DateTimeFormatter.ofPattern("MMM-d-yyyy")) : this.getPeriod();
 		return "[E]" + super.toString() + String.format(" (at: %s)", at);
 	}
 }
