@@ -1,6 +1,5 @@
 package duke.tasks;
 
-import duke.exceptions.EmptyContentForAddTaskCommandException;
 
 public class Task {
     protected String description;

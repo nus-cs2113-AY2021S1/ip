@@ -20,6 +20,7 @@ public class Parser {
         int taskId;
         Task newTask;
         String[] commandArguments;
+        String commandArgument;  // for single argument
         // dummy initialization below, because Java requires return value to be initialized in this case.
         Command returnCommand = new ExitCommand();
         try {
@@ -51,6 +52,10 @@ public class Parser {
                     commandArguments = userInput.substring(6).split("/at");   // e.g. event do assignment /at tmr
                     newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
                     returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.SEARCH_COMMAND:
+                    commandArgument = userInput.substring(5);  // e.g. find homework
+                    returnCommand = new SearchKeywordCommand(commandArgument, this.tasks);
                     break;
                 default:
                     throw new UnknownCommandException();

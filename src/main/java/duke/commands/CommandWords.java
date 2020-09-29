@@ -8,4 +8,5 @@ public class CommandWords {
     public final static String ADD_DEADLINE_COMMAND = "deadline";
     public final static String ADD_EVENT_COMMAND = "event";
     public final static String DELETE_COMMAND = "delete";
+    public final static String SEARCH_COMMAND = "find";
 }
