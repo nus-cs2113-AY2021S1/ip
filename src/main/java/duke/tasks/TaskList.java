@@ -1,8 +1,11 @@
 package duke.tasks;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
 import duke.Ui;
 import duke.exceptions.NoSuchTaskException;
+import java.util.Map;
+import java.util.HashMap;
 
 /**
  * The class handles the list of Tasks.
@@ -89,5 +92,24 @@ public class TaskList {
 
 	public int getTasksArrayLength() {
 		return this.tasksArrayLength;
+	}
+
+	/**
+	 * Finds all tasks with the same specified date
+	 * @param date LocalDate
+	 * @return results in map form <code>Integer, Task</code>
+	 */
+	public Map<Integer, Task> findTasksOnDate(LocalDate date) {
+		Map<Integer, Task> results = new HashMap<>();
+		Task buffer;
+		for (int i = 0; i < this.getTasksArrayLength(); i++) {
+			buffer = this.tasks.get(i);
+			if (buffer.getDatetime() == null) {
+				continue;
+			} else if (buffer.getDatetime().equals(date)) {
+				results.put(i+1, this.tasks.get(i));
+			}
+		}
+		return results;
 	}
 }

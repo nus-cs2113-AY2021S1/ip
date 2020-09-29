@@ -61,7 +61,6 @@ public class Ui {
 			} catch (UnknownCommandException e) {
 				printWrongCommandErrorMessage();
 			}
-
 			this.storage.WriteTaskListToFile(this.tasks);
 		}
 	}
