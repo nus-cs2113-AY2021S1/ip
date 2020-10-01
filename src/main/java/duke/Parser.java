@@ -10,6 +10,7 @@ import duke.commands.PrintTaskListCommand;
 import duke.commands.SearchKeywordCommand;
 import duke.commands.SetTaskDoneCommand;
 import duke.exceptions.UnknownCommandException;
+import duke.exceptions.EmptyContentForAddTaskCommandException;
 import duke.tasks.Deadline;
 import duke.tasks.Event;
 import duke.tasks.Task;
@@ -36,7 +37,7 @@ public class Parser {
      * @return returnCommand the target command
      * @throws UnknownCommandException if the command is undefined
      */
-    public Command parseCommand(String userInput) throws UnknownCommandException {
+    public Command parseCommand(String userInput) throws UnknownCommandException, EmptyContentForAddTaskCommandException {
         String commandWord = userInput.split(" ")[0].toLowerCase();  // All command words are 1st word.
         int taskId;
         Task newTask;
@@ -45,45 +46,49 @@ public class Parser {
         // dummy initialization below, because Java requires return value to be initialized in this case.
 
         Command returnCommand = null;
-        switch (commandWord) {
-        case CommandWords.TERMINATION_SIGNAL:
-            returnCommand = new ExitCommand();
-            break;
-        case CommandWords.LIST_PRINT_COMMAND:
-            returnCommand = new PrintTaskListCommand(this.tasks);
-            break;
-        case CommandWords.SET_TASK_DONE_COMMAND:
-            taskId = Integer.parseInt(userInput.split(" ")[1]); // e.g. done 5
-            returnCommand = new SetTaskDoneCommand(this.tasks, taskId);
-            break;
-        case CommandWords.DELETE_COMMAND:
-            taskId = Integer.parseInt(userInput.split(" ")[1]);  // e.g. delete 5
-            returnCommand = new DeleteTaskCommand(this.tasks, taskId);
-            break;
-        case CommandWords.ADD_TODO_COMMAND:
-            newTask = new Todo(userInput.substring(5));  // e.g. todo do homework
-            returnCommand = new AddTaskCommand(newTask, this.tasks);
-            break;
-        case CommandWords.ADD_DEADLINE_COMMAND:
-            commandArguments = userInput.substring(9).split("/by");   // e.g. deadline do assignment /by tmr
-            newTask = new Deadline(commandArguments[0].strip(), commandArguments[1].strip());
-            returnCommand = new AddTaskCommand(newTask, this.tasks);
-            break;
-        case CommandWords.ADD_EVENT_COMMAND:
-            commandArguments = userInput.substring(6).split("/at");   // e.g. event do assignment /at tmr
-            newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
-            returnCommand = new AddTaskCommand(newTask, this.tasks);
-            break;
-        case CommandWords.SEARCH_COMMAND:
-            commandArgument = userInput.substring(5);  // e.g. find homework
-            returnCommand = new SearchKeywordCommand(commandArgument, this.tasks);
-            break;
-        case CommandWords.SEARCH_TASK_ON_DATE_COMMAND:  // e.g. date 2020-10-3
-            commandArgument = userInput.substring(5);
-            returnCommand = new FindTaskOnDateCommand(commandArgument, this.tasks);
-            break;
-        default:
-            throw new UnknownCommandException();
+        try {
+            switch (commandWord) {
+                case CommandWords.TERMINATION_SIGNAL:
+                    returnCommand = new ExitCommand();
+                    break;
+                case CommandWords.LIST_PRINT_COMMAND:
+                    returnCommand = new PrintTaskListCommand(this.tasks);
+                    break;
+                case CommandWords.SET_TASK_DONE_COMMAND:
+                    taskId = Integer.parseInt(userInput.split(" ")[1]); // e.g. done 5
+                    returnCommand = new SetTaskDoneCommand(this.tasks, taskId);
+                    break;
+                case CommandWords.DELETE_COMMAND:
+                    taskId = Integer.parseInt(userInput.split(" ")[1]);  // e.g. delete 5
+                    returnCommand = new DeleteTaskCommand(this.tasks, taskId);
+                    break;
+                case CommandWords.ADD_TODO_COMMAND:
+                    newTask = new Todo(userInput.substring(5));  // e.g. todo do homework
+                    returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.ADD_DEADLINE_COMMAND:
+                    commandArguments = userInput.substring(9).split("/by");   // e.g. deadline do assignment /by tmr
+                    newTask = new Deadline(commandArguments[0].strip(), commandArguments[1].strip());
+                    returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.ADD_EVENT_COMMAND:
+                    commandArguments = userInput.substring(6).split("/at");   // e.g. event do assignment /at tmr
+                    newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
+                    returnCommand = new AddTaskCommand(newTask, this.tasks);
+                    break;
+                case CommandWords.SEARCH_COMMAND:
+                    commandArgument = userInput.substring(5);  // e.g. find homework
+                    returnCommand = new SearchKeywordCommand(commandArgument, this.tasks);
+                    break;
+                case CommandWords.SEARCH_TASK_ON_DATE_COMMAND:  // e.g. date 2020-10-3
+                    commandArgument = userInput.substring(5);
+                    returnCommand = new FindTaskOnDateCommand(commandArgument, this.tasks);
+                    break;
+                default:
+                    throw new UnknownCommandException();
+            }
+        } catch (StringIndexOutOfBoundsException e) {
+            throw new EmptyContentForAddTaskCommandException();
         }
         return returnCommand;
     }

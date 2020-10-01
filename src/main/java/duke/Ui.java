@@ -1,6 +1,7 @@
 package duke;
 
 import duke.commands.Command;
+import duke.exceptions.EmptyContentForAddTaskCommandException;
 import duke.exceptions.UnknownCommandException;
 import duke.tasks.Task;
 import duke.tasks.TaskList;
@@ -58,6 +59,8 @@ public class Ui {
 				parsedCommand.execute();
 			} catch (UnknownCommandException e) {
 				printWrongCommandErrorMessage();
+			} catch (EmptyContentForAddTaskCommandException e) {
+				printEmptyContentErrorMessage();
 			}
 			this.storage.WriteTaskListToFile(this.tasks);
 		}
@@ -93,6 +96,12 @@ public class Ui {
 	static void printWrongCommandErrorMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("☹ OOPS!!! I'm sorry, but I don't know what that means :-(");
+		System.out.println(SEPARATOR);
+	}
+
+	static void printEmptyContentErrorMessage() {
+		System.out.println(SEPARATOR);
+		System.out.println("oops, the content seems empty.");
 		System.out.println(SEPARATOR);
 	}
 }
