@@ -1,4 +1,7 @@
-[T][✘]read book
-[D][✘]return book    (by: tmr)))
+[T][✓]read book
+[D][✘]return book         (by: tmr))))))))
 [E][✓]project meeting (at: wednesday, 11:30)
 [T][✓]join club
+[T][✘]RETURN BOOK
+[T][✘]ADD LIST
+[T][✘]ADD LIST
