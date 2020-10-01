@@ -1,8 +1,11 @@
 package duke.tasks;
 
-
 import java.time.LocalDate;
 
+
+/**
+ * The class of task. Some important attributes are description, isDone, datetime, and numTotalTasks (class-level).
+ */
 public class Task {
     protected String description;
     protected boolean isDone;
@@ -15,27 +18,52 @@ public class Task {
         numTotalTasks++;
     }
 
+    /**
+     * Returns the icon that represents the status.
+     * @return statusIcon ✓ if done, ✘ if not done
+     */
     public String getStatusIcon() {
         return (isDone ? "\u2713" : "\u2718"); //return tick or X symbols
     }
 
+    /**
+     * Sets the object to done status.
+     */
     public void setDone() {
         isDone = true;
     }
 
+    /**
+     * Returns description.
+     * @return this.description
+     */
     public String getDescription() {
         return description;
     }
 
+    /**
+     * Returns the number of tasks in the Task class.
+     * @return numTotalTasks
+     */
     public static int getNumTotalTasks() {
         return numTotalTasks;
     }
 
+    /**
+     * Returns string-formatted task, e.g. [✓]description.
+     * @return
+     */
     @Override
     public String toString(){
         return "[" + this.getStatusIcon() + "]" + this.getDescription();
     }
 
+    /**
+     * Parses the task information from the string.
+     * @param taskInString string to parse
+     * @param tasks TaskList where to append the parsed task
+     * @return false if the input syntax is wrong, else true
+     */
     public static boolean parseTask(String taskInString, TaskList tasks) {
         char type = taskInString.charAt(1);
         char status = taskInString.charAt(4);
@@ -72,6 +100,10 @@ public class Task {
         return true;
     }
 
+    /**
+     * Returns datetime of the task.
+     * @return this.datetime
+     */
     public LocalDate getDatetime() {
         return datetime;
     }

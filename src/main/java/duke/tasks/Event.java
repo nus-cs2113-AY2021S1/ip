@@ -5,15 +5,15 @@ import java.time.format.DateTimeFormatter;
 
 
 /**
- * Represents event, which has the datetime to happen.
+ * The class for event, the task that start at a specific time and ends at a specific time
  */
 public class Event extends Task{
 	private String period;
 
 	/**
-	 *
+	 * Constructs Event class
 	 * @param description
-	 * @param period when the event will occur
+	 * @param period the time when event occurs, in the exact form of yyyy-MM-dd
 	 */
 	public Event(String description, String period) {
 		super(description);
@@ -21,6 +21,9 @@ public class Event extends Task{
 		this.parseDate();
 	}
 
+	/**
+	 * @return period
+	 */
 	public String getPeriod() {
 		return period;
 	}
@@ -36,9 +39,15 @@ public class Event extends Task{
 	}
 
 
+	/**
+	 * Changes the event to string format, with [E] at the beginning and event-time at the end.
+	 * @return formattedString
+	 */
 	@Override
 	public String toString() {
+		String formattedString;
 		String at = (this.datetime != null) ? this.datetime.format(DateTimeFormatter.ofPattern("MMM-d-yyyy")) : this.getPeriod();
-		return "[E]" + super.toString() + String.format(" (at: %s)", at);
+		formattedString = "[E]" + super.toString() + String.format(" (at: %s)", at);
+		return formattedString;
 	}
 }

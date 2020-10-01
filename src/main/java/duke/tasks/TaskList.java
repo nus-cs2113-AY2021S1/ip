@@ -8,25 +8,34 @@ import java.util.Map;
 import java.util.HashMap;
 
 /**
- * The class handles the list of Tasks.
+ * The class represents the list of tasks.
  */
 public class TaskList {
 	protected ArrayList<Task> tasks;
 	private int tasksArrayLength;
 
+	/**
+	 * Constructs a TaskList object.
+	 */
 	public TaskList() {
 		this.tasks = new ArrayList<>();
 		this.tasksArrayLength = 0;
 	}
 
+	/**
+	 * Returns the tasks in the list.
+	 * The data structure is ArrayList<Task>.
+	 * @return this.tasks
+	 */
 	public ArrayList<Task> getTasks() {
 		return this.tasks;
 	}
 
 	/**
-	 * @param taskId, integer index of the task to delete, starting from 1.
-	 * @throws NoSuchTaskException, when the task with taskId not in the list.
-	 * @return deletedTask.
+	 * Deletes task based on index.
+	 * @param taskId, integer index of the task to delete, starting from 1
+	 * @throws NoSuchTaskException, when the task with taskId not in the list
+	 * @return deletedTask
 	 */
 	public Task DeleteTask(int taskId) throws NoSuchTaskException {
 		Task deletedTask;
@@ -41,8 +50,7 @@ public class TaskList {
 	}
 
 	/**
-	 * Prints all elements in this.tasks (an array list).
-	 * Return nothing.
+	 * Prints all elements in this.tasks.
 	 */
 	public void printTaskList() {
 		int taskId = 1;
@@ -64,6 +72,7 @@ public class TaskList {
 
 	/**
 	 * Sets the task to "done" status.
+	 * If the index is invalid, a message will be printed to show the nonexistence of the task.
 	 * @param setTaskId the id of task to set
 	 */
 	public void setTaskDone(Integer setTaskId) {
@@ -82,7 +91,8 @@ public class TaskList {
 	}
 
 	/**
-	 * Appends the task at the end of array list
+	 * Appends the task at the end of array list.
+	 * this.taskArrayLength will be incremented.
 	 * @param task new task to append
 	 */
 	public void add(Task task) {
@@ -90,6 +100,10 @@ public class TaskList {
 		this.tasksArrayLength += 1;
 	}
 
+	/**
+	 * Returns the length of task list.
+	 * @return this.tasksArrayLength
+	 */
 	public int getTasksArrayLength() {
 		return this.tasksArrayLength;
 	}
