@@ -1,11 +1,9 @@
 package duke;
 
 import duke.commands.Command;
-import duke.exceptions.EmptyContentForAddTaskCommandException;
 import duke.exceptions.UnknownCommandException;
-import duke.tasks.*;
-import duke.commands.CommandWords;
-
+import duke.tasks.Task;
+import duke.tasks.TaskList;
 import java.util.Scanner;
 
 

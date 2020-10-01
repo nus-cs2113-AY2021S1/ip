@@ -1,6 +1,7 @@
 package duke;
 
-import duke.tasks.*;
+import duke.tasks.Task;
+import duke.tasks.TaskList;
 import java.io.IOException;
 import java.io.File;
 import java.io.FileWriter;

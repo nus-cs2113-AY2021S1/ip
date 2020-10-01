@@ -1,8 +1,20 @@
 package duke;
 
-import duke.commands.*;
+import duke.commands.AddTaskCommand;
+import duke.commands.Command;
+import duke.commands.CommandWords;
+import duke.commands.DeleteTaskCommand;
+import duke.commands.ExitCommand;
+import duke.commands.FindTaskOnDateCommand;
+import duke.commands.PrintTaskListCommand;
+import duke.commands.SearchKeywordCommand;
+import duke.commands.SetTaskDoneCommand;
 import duke.exceptions.UnknownCommandException;
-import duke.tasks.*;
+import duke.tasks.Deadline;
+import duke.tasks.Event;
+import duke.tasks.Task;
+import duke.tasks.TaskList;
+import duke.tasks.Todo;
 
 
 /**
@@ -26,7 +38,6 @@ public class Parser {
      */
     public Command parseCommand(String userInput) throws UnknownCommandException {
         String commandWord = userInput.split(" ")[0];  // All command words are 1st word.
-        String commandArgument;
         int taskId;
         Task newTask;
         String[] commandArguments;

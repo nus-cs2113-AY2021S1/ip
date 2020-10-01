@@ -1,9 +1,12 @@
 package duke;
 
 
-/** Executes command-line based chat-bot.
- *  The command-line argument specifies the file path, where the task file is stored.
- *  The default path is <code>data/duke.txt</code>.
+/**
+ * The command-line-based chat-bot called Duke.
+ * <p>
+ *     
+ * </p>
+ * The default path is <code>data/duke.txt</code>.
  */
 public class Duke {
     private Ui ui;
