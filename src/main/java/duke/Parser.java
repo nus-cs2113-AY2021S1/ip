@@ -90,6 +90,12 @@ public class Parser {
             }
         } catch (StringIndexOutOfBoundsException e) {
             throw new EmptyContentForAddTaskCommandException();
+        } catch (IndexOutOfBoundsException e) {
+            System.out.println(Ui.SEPARATOR);
+            System.out.println("Please give the correct index.");
+            System.out.println(Ui.SEPARATOR);
+        } catch (EmptyContentForAddTaskCommandException e) {
+            throw new EmptyContentForAddTaskCommandException();
         }
         return returnCommand;
     }

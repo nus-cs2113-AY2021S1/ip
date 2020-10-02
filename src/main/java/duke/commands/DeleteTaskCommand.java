@@ -34,7 +34,9 @@ public class DeleteTaskCommand extends Command{
             Task deletedTask = this.tasks.DeleteTask(this.taskId);
             Ui.printSuccessDeleteMessage(deletedTask, this.tasks.getTasksArrayLength());
         } catch (NoSuchTaskException e) {
-            System.out.printf("There is no task with the index %d", this.taskId);
+            System.out.println(Ui.SEPARATOR);
+            System.out.printf("There is no task with the index %d\n", this.taskId);
+            System.out.println(Ui.SEPARATOR);
         }
     }
 

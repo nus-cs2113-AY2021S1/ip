@@ -1,5 +1,6 @@
 package duke.commands;
 
+import duke.Ui;
 import duke.tasks.TaskList;
 
 
@@ -25,6 +26,12 @@ public class SetTaskDoneCommand extends Command{
      */
     @Override
     public void execute() {
-        this.tasks.setTaskDone(taskIndex-1);
+        try {
+            this.tasks.setTaskDone(taskIndex - 1);
+        } catch (IndexOutOfBoundsException e) {
+            System.out.println(Ui.SEPARATOR);
+            System.out.printf("Task %d is not in the list.\n", this.taskIndex);
+            System.out.println(Ui.SEPARATOR);
+        }
     }
 }
