@@ -5,3 +5,82 @@ Hello from
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+------------------------------------------
+Hello! I'm Duke
+What can I do for you?
+------------------------------------------
+------------------------------------------
+Got it. I've added this task:
+[T][✘] read books
+Now you have 1 tasks in the list.
+------------------------------------------
+------------------------------------------
+Got it. I've added this task:
+[T][✘] another thing
+Now you have 2 tasks in the list.
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! The description of a todo cannot be empty.
+------------------------------------------
+------------------------------------------
+1. [T][✘] read books
+2. [T][✘] another thing
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! Not provided sufficient arguments to create an deadline.
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! Not provided sufficient arguments to create an deadline.
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! Not provided sufficient arguments to create an deadline.
+------------------------------------------
+------------------------------------------
+Got it. I've added this task:
+[D][✘] milestone 1 video (by: Friday)
+Now you have 3 tasks in the list.
+------------------------------------------
+------------------------------------------
+1. [T][✘] read books
+2. [T][✘] another thing
+3. [D][✘] milestone 1 video (by: Friday)
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! Not provided sufficient arguments to create an event.
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! Not provided sufficient arguments to create an event.
+------------------------------------------
+------------------------------------------
+☹ OOPS!!! Not provided sufficient arguments to create an event.
+------------------------------------------
+------------------------------------------
+Got it. I've added this task:
+[E][✘] birthday party (at: 31 Aug 4pm)
+Now you have 4 tasks in the list.
+------------------------------------------
+------------------------------------------
+1. [T][✘] read books
+2. [T][✘] another thing
+3. [D][✘] milestone 1 video (by: Friday)
+4. [E][✘] birthday party (at: 31 Aug 4pm)
+------------------------------------------
+------------------------------------------
+Nice! I've marked this task as done:
+[T][✓] another thing
+------------------------------------------
+------------------------------------------
+The index given is not a number.
+------------------------------------------
+------------------------------------------
+The index is out of range. You don't have a task at that number.
+------------------------------------------
+------------------------------------------
+1. [T][✘] read books
+2. [T][✓] another thing
+3. [D][✘] milestone 1 video (by: Friday)
+4. [E][✘] birthday party (at: 31 Aug 4pm)
+------------------------------------------
+------------------------------------------
+Bye. Hope to see you again soon!
+------------------------------------------
