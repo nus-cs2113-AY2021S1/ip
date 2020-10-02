@@ -1,5 +1,3 @@
-[TOC]
-
 # User Guide
 
 ## Quick Start
