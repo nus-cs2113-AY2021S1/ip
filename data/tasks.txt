@@ -1,0 +1,5 @@
+[T][✓] go
+[D][✘] French homework (by: next Tuesday)
+[E][✘] adf (at: fafea)
+[T][✘] afdef
+[E][✘] feaea (at: afea)
