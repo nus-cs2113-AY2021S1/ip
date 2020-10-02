@@ -1,7 +1,71 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+	 ____________________________________________________________
+	 Created data/duke.txt to store future tasks.
+	 ____________________________________________________________
+
+	 ____________________________________________________________
+	 Hello dude! I'm Duke
+	 How can I help you?
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Got it. I've added this task:
+	 [T][X] read book
+	 Now you have 1 task in the list.
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Got it. I've added this task:
+	 [D][X] return book (by: 10 October 2020, 8.00AM)
+	 Now you have 2 tasks in the list.
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Got it. I've added this task:
+	 [E][X] project meeting (at: Mon 2-4pm)
+	 Now you have 3 tasks in the list.
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Here is the list of your tasks:
+	 1. [T][X] read book
+	 2. [D][X] return book (by: 10 October 2020, 8.00AM)
+	 3. [E][X] project meeting (at: Mon 2-4pm)
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Nice! I've marked this task as done:
+	 [T][/] read book
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Nice! I've marked this task as done:
+	 [D][/] return book (by: 10 October 2020, 8.00AM)
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Nice! I've marked this task as done:
+	 [E][/] project meeting (at: Mon 2-4pm)
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Here is the list of matching tasks:
+	 1. [T][/] read book
+	 2. [D][/] return book (by: 10 October 2020, 8.00AM)
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Noted. I've removed this task:
+	 [E][/] project meeting (at: Mon 2-4pm)
+	 Now you have 2 tasks in the list.
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Here is the list of your tasks:
+	 1. [T][/] read book
+	 2. [D][/] return book (by: 10 October 2020, 8.00AM)
+	 ____________________________________________________________
+
+Enter your command: 	 ____________________________________________________________
+	 Bye buddy. Hope to see you again soon!
+	 ____________________________________________________________
 

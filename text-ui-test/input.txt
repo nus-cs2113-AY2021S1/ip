@@ -1,0 +1,11 @@
+todo read book
+deadline return book /by 10/10/2020 0800
+event project meeting /at Mon 2-4pm
+list
+done 1
+done 2
+done 3
+find book
+delete 3
+list
+bye

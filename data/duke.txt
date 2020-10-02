@@ -1,0 +1,4 @@
+T | 1 | read book
+D | 0 | CS2113T Individual Project | 2 October 2020, 11.59PM
+E | 0 | project meeting | 3 October 2020, 6.00PM
+T | 1 | join sports club
