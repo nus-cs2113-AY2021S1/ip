@@ -1,7 +1,127 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
+____________________________________________________________
+ ____        _
+|  _ \ _   _| | _____
 | | | | | | | |/ / _ \
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+Hello! I'm Duke!
+What can I do for you?
+
+____________________________________________________________
+____________________________________________________________
++ [T][✗] read book
+You a total of tasks remaining: 1
+____________________________________________________________
+____________________________________________________________
++ [D][✗] return book (by: June 6th)
+You a total of tasks remaining: 2
+____________________________________________________________
+____________________________________________________________
++ [E][✗] project meeting (at: Aug 6th 2-4pm)
+You a total of tasks remaining: 3
+____________________________________________________________
+____________________________________________________________
++ [T][✗] join sports club
+You a total of tasks remaining: 4
+____________________________________________________________
+'read book'
+marked as completed, well done!
+You a total of tasks remaining: 3
+____________________________________________________________
+'join sports club'
+marked as completed, well done!
+You a total of tasks remaining: 2
+____________________________________________________________
+____________________________________________________________
++ [T][✗] borrow book
+You a total of tasks remaining: 3
+____________________________________________________________
+1: [T][✓] read book
+2: [D][✗] return book (by: June 6th)
+3: [E][✗] project meeting (at: Aug 6th 2-4pm)
+4: [T][✓] join sports club
+5: [T][✗] borrow book
+____________________________________________________________
+____________________________________________________________
++ [D][✗] return book (by: Sunday)
+You a total of tasks remaining: 4
+____________________________________________________________
+____________________________________________________________
++ [E][✗] project meeting  (at: Mon 2-4pm)
+You a total of tasks remaining: 5
+____________________________________________________________
+____________________________________________________________
++ [D][✗] do homework  (by: no idea :-p)
+You a total of tasks remaining: 6
+____________________________________________________________
+1: [T][✓] read book
+2: [D][✗] return book (by: June 6th)
+3: [E][✗] project meeting (at: Aug 6th 2-4pm)
+4: [T][✓] join sports club
+5: [T][✗] borrow book
+6: [D][✗] return book (by: Sunday)
+7: [E][✗] project meeting  (at: Mon 2-4pm)
+8: [D][✗] do homework  (by: no idea :-p)
+____________________________________________________________
+That Task does not exist!
+____________________________________________________________
+'do homework'
+marked as completed, well done!
+You a total of tasks remaining: 5
+____________________________________________________________
+1: [T][✓] read book
+2: [D][✗] return book (by: June 6th)
+3: [E][✗] project meeting (at: Aug 6th 2-4pm)
+4: [T][✓] join sports club
+5: [T][✗] borrow book
+6: [D][✗] return book (by: Sunday)
+7: [E][✗] project meeting  (at: Mon 2-4pm)
+8: [D][✓] do homework  (by: no idea :-p)
+____________________________________________________________
+Error: Please provide more information!
+Invalid option, Try again!
+
+Error: Please provide more information!
+Invalid option, Try again!
+
+Error: Please provide more information!
+Invalid option, Try again!
+
+1: [T][✓] read book
+2: [D][✗] return book (by: June 6th)
+3: [E][✗] project meeting (at: Aug 6th 2-4pm)
+4: [T][✓] join sports club
+5: [T][✗] borrow book
+6: [D][✗] return book (by: Sunday)
+7: [E][✗] project meeting  (at: Mon 2-4pm)
+8: [D][✓] do homework  (by: no idea :-p)
+____________________________________________________________
+Noted! I have removed the task:
+[T][✓] read book
+____________________________________________________________
+1: [D][✗] return book (by: June 6th)
+2: [E][✗] project meeting (at: Aug 6th 2-4pm)
+3: [T][✓] join sports club
+4: [T][✗] borrow book
+5: [D][✗] return book (by: Sunday)
+6: [E][✗] project meeting  (at: Mon 2-4pm)
+7: [D][✓] do homework  (by: no idea :-p)
+____________________________________________________________
+That Task does not exist!
+Error: Please provide more information!
+Invalid option, Try again!
+
+Noted! I have removed the task:
+[D][✓] do homework  (by: no idea :-p)
+____________________________________________________________
+1: [D][✗] return book (by: June 6th)
+2: [E][✗] project meeting (at: Aug 6th 2-4pm)
+3: [T][✓] join sports club
+4: [T][✗] borrow book
+5: [D][✗] return book (by: Sunday)
+6: [E][✗] project meeting  (at: Mon 2-4pm)
+____________________________________________________________
+____________________________________________________________
+Bye! Hope to see you again soon!
+____________________________________________________________
