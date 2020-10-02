@@ -2,7 +2,7 @@ package duke.commands;
 
 
 /**
- * Represents the key word of each command.
+ * The class contains all command keywords in constant format.
  */
 public class CommandWords {
     public final static String TERMINATION_SIGNAL = "bye";

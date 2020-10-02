@@ -8,16 +8,16 @@ import java.util.Map;
 
 
 /**
- * The class represents command dealing with search function.
+ * The class represents the command to search tasks with keyword.
  */
 public class SearchKeywordCommand extends Command {
 	private String keyword;
 	private TaskList tasks;
 
 	/**
-	 *
-	 * @param keyword the keyword to search
-	 * @param tasks task list
+	 * Constructs SearchKeywordCommand.
+	 * @param keyword the keyword in string format to search
+	 * @param tasks task list to search
 	 */
 	public SearchKeywordCommand(String keyword, TaskList tasks) {
 		super();

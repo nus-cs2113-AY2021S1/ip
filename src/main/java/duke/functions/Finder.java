@@ -13,7 +13,7 @@ public class Finder {
 	private TaskList tasks;
 
 	/**
-	 *
+	 * Constructs new Finder object.
 	 * @param tasks task list
 	 */
 	public Finder(TaskList tasks) {

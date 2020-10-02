@@ -25,6 +25,7 @@ public class Parser {
     TaskList tasks;
 
     /**
+     * Constructs new Parser object.
      * @param tasks the task list of Duke
      */
     public Parser(TaskList tasks) {

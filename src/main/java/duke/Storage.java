@@ -8,7 +8,8 @@ import java.io.FileWriter;
 import java.util.Scanner;
 
 
-/** The class that handles read and write operations of the file that stores task list.
+/**
+ * The class that handles read and write operations of the file that stores task list.
  */
 public class Storage {
 	FileWriter fileWriter;
@@ -16,7 +17,8 @@ public class Storage {
 	TaskList readTaskList;
 
 	/**
- 	 * @param filePath the path of the file. If null, data/duke.txt will be used.
+	 * Constructs Storage object.
+ 	 * @param filePath the path of the file. If null, data/duke.txt will be used
 	 */
 	public Storage(String filePath) {
 		if (filePath == null) {
@@ -44,7 +46,7 @@ public class Storage {
 
 	/**
 	 * Imports the task list from the existent file, if any.
-	 * @return temporaryTaskList TaskList read from the file.
+	 * @return TaskList read from the file
 	 */
 	private TaskList ImportFile() {
 		String buffer;
@@ -64,7 +66,7 @@ public class Storage {
 
 	/**
 	 * Writes the current Duke task list to the file.
-	 * @param tasks TaskList to write to the specified file.
+	 * @param tasks TaskList to write to the specified file
 	 */
 	public void WriteTaskListToFile(TaskList tasks) {
 		try {

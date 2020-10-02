@@ -15,9 +15,6 @@ public class Ui {
 	public static final String SEPARATOR = "____________________________________________________________";
 	private Storage storage;
 	private TaskList tasks;
-	private enum TaskType {
-		TODO, TASK, EVENT, DEADLINE
-	}
 
 	protected static void printLogo(){
 		String logo = " ____        _        \n"
@@ -29,6 +26,7 @@ public class Ui {
 	}
 
 	/**
+	 * Constructs new Ui object.
 	 * @param filePath the path of storage file
 	 */
 	public Ui(String filePath) {
@@ -67,6 +65,9 @@ public class Ui {
 	}
 
 
+	/**
+	 * Prints farewell message, but it does not terminate the program.
+	 */
 	public static void sayGoodbye(){
 		String goodbyeWords = "Bye. Hope to see you again soon!";
 
@@ -76,6 +77,10 @@ public class Ui {
 	}
 
 
+	/**
+	 * Prints message showing the task is successfully added.
+	 * @param task new task that has been just added
+	 */
 	public static void printSuccessfulAddedMessage(Task task) {
 		System.out.println(SEPARATOR);
 		System.out.println("Got it. I've added this task: ");
@@ -85,6 +90,11 @@ public class Ui {
 	}
 
 
+	/**
+	 * Prints message showing the task is successfully deleted.
+	 * @param task the task just deleted
+	 * @param newSize the new size of the task list
+	 */
 	public static void printSuccessDeleteMessage(Task task, int newSize) {
 		System.out.println(Ui.SEPARATOR);
 		System.out.println("Noted. I've removed this task: ");
@@ -93,12 +103,18 @@ public class Ui {
 		System.out.println(Ui.SEPARATOR);
 	}
 
+	/**
+	 * Prints error message when the command is wrong.
+	 */
 	static void printWrongCommandErrorMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("☹ OOPS!!! I'm sorry, but I don't know what that means :-(");
 		System.out.println(SEPARATOR);
 	}
 
+	/**
+	 * Prints the error message when the description is empty.
+	 */
 	static void printEmptyContentErrorMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("oops, the content seems empty.");

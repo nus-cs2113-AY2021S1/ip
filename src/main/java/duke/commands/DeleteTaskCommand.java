@@ -7,14 +7,15 @@ import duke.tasks.TaskList;
 
 
 /**
- * The command object to delete task.
+ * The command to delete task.
  */
 public class DeleteTaskCommand extends Command{
     int taskId;
     TaskList tasks;
 
     /**
-     * @param tasks task list
+     * Constructs DeleteTaskCommand.
+     * @param tasks task list to manipulate
      * @param taskId index of the element to remove
      */
     public DeleteTaskCommand(TaskList tasks, int taskId) {
@@ -22,6 +23,11 @@ public class DeleteTaskCommand extends Command{
         this.tasks = tasks;
     }
 
+    /**
+     * Executes task deletion.
+     * <p>Successful deletion message will be printed if the operation is successful. If the
+     * task id is not found, error message will be printed.</p>
+     */
     @Override
     public void execute() {
         try {

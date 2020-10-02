@@ -6,21 +6,26 @@ import duke.Ui;
 
 
 /**
- * Executes task adding to task list.
+ * The command executes task adding.
  */
 public class AddTaskCommand extends Command{
     Task newTask;
     TaskList tasks;
 
     /**
+     * Constructs AddTaskCommand.
      * @param newTask the new task user created
-     * @param tasks task list
+     * @param tasks the task list to append the new task
      */
     public AddTaskCommand(Task newTask, TaskList tasks) {
         this.newTask = newTask;
         this.tasks = tasks;
     }
 
+    /**
+     * Executes task adding.
+     * The successful message will be printed after successful adding.
+     */
     @Override
     public void execute() {
         this.tasks.add(this.newTask);

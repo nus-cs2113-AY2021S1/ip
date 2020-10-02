@@ -3,9 +3,7 @@ package duke;
 
 /**
  * The command-line-based chat-bot called Duke.
- * <p>
- *     
- * </p>
+ * The storage file path can be specified through command-line argument.
  * The default path is <code>data/duke.txt</code>.
  */
 public class Duke {

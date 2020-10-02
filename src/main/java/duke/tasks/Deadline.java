@@ -5,7 +5,7 @@ import java.time.format.DateTimeFormatter;
 
 
 /**
- * Represents the deadline, the task that need to be done before a specific date/time
+ * Represents the deadline, the task that need to be done before a specific date/time.
  */
 public class Deadline extends Task{
 	private String by;
@@ -31,8 +31,8 @@ public class Deadline extends Task{
 	}
 
 	/**
-	 * Returns this.by
-	 * @return
+	 * Returns by attribute.
+	 * @return this.by
 	 */
 	public String getBy() {
 		return by;

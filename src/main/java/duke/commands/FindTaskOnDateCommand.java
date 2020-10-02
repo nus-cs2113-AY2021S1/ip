@@ -10,15 +10,26 @@ import java.time.format.DateTimeFormatter;
 import java.util.Map;
 
 
+/**
+ * The class represents command to find the task based on date.
+ */
 public class FindTaskOnDateCommand extends Command{
 	private LocalDate datetime;
 	private TaskList tasks;
 
+	/**
+	 * Constructs FindTaskOnDateCommand object.
+	 * @param datetimeString the date in string format
+	 * @param tasks task list to search
+	 */
 	public FindTaskOnDateCommand(String datetimeString, TaskList tasks) {
 		this.datetime = LocalDate.parse(datetimeString);
 		this.tasks = tasks;
 	}
 
+	/**
+	 * Executes the searching. The interested tasks will be printed.
+	 */
 	@Override
 	public void execute() {
 		Map<Integer, Task> results = this.tasks.findTasksOnDate(this.datetime);

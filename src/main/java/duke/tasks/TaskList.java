@@ -73,7 +73,7 @@ public class TaskList {
 	/**
 	 * Sets the task to "done" status.
 	 * If the index is invalid, a message will be printed to show the nonexistence of the task.
-	 * @param setTaskId the id of task to set
+	 * @param setTaskId the id of task to set, starting from 0
 	 */
 	public void setTaskDone(Integer setTaskId) {
 		try {

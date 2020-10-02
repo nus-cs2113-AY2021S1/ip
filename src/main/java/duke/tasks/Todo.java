@@ -6,7 +6,7 @@ package duke.tasks;
  */
 public class Todo extends Task {
 	/**
-	 * Constructs new Todo object
+	 * Constructs new Todo object.
 	 * @param description description of the task
 	 */
 	public Todo(String description) {
@@ -15,7 +15,7 @@ public class Todo extends Task {
 
 	/**
 	 * Returns formatted string of the todo class, with [T] at the beginning.
-	 * @return
+	 * @return formatted string
 	 */
 	@Override
 	public String toString() {

@@ -11,7 +11,7 @@ public class Event extends Task{
 	private String period;
 
 	/**
-	 * Constructs Event class
+	 * Constructs Event class.
 	 * @param description
 	 * @param period the time when event occurs, in the exact form of yyyy-MM-dd
 	 */
@@ -22,7 +22,8 @@ public class Event extends Task{
 	}
 
 	/**
-	 * @return period
+	 * Returns the period attribute.
+	 * @return this.period
 	 */
 	public String getPeriod() {
 		return period;

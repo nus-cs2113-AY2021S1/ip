@@ -4,7 +4,8 @@ import java.time.LocalDate;
 
 
 /**
- * The class of task. Some important attributes are description, isDone, datetime, and numTotalTasks (class-level).
+ * The class of task.
+ * Some important attributes are description, isDone, datetime, and numTotalTasks (class-level).
  */
 public class Task {
     protected String description;
@@ -20,7 +21,7 @@ public class Task {
 
     /**
      * Returns the icon that represents the status.
-     * @return statusIcon ✓ if done, ✘ if not done
+     * @return statusIcon, ✓ if done, ✘ if not done
      */
     public String getStatusIcon() {
         return (isDone ? "\u2713" : "\u2718"); //return tick or X symbols
@@ -43,7 +44,7 @@ public class Task {
 
     /**
      * Returns the number of tasks in the Task class.
-     * @return numTotalTasks
+     * @return Task.numTotalTasks
      */
     public static int getNumTotalTasks() {
         return numTotalTasks;
@@ -51,7 +52,7 @@ public class Task {
 
     /**
      * Returns string-formatted task, e.g. [✓]description.
-     * @return
+     * @return formatted string
      */
     @Override
     public String toString(){
