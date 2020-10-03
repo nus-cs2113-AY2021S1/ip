@@ -1,0 +1,19 @@
+todo eat
+todo sleep
+list
+deadline submit IP /by 16/09/2020 2359
+list
+event discuss TP /at 20/09/2020 1100
+list
+done 1
+done 2
+done 3
+done 4
+list
+delete 1
+list
+delete 4
+delete 3
+list
+find sleep
+bye
