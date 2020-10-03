@@ -1,0 +1,14 @@
+todo read book
+deadline
+deadline /by
+deadline /by r
+deadline return book /by
+list
+done 2
+list
+event
+event /by
+event /at
+event /at test
+todo
+bye
