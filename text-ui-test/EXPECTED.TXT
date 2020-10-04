@@ -1,7 +1,73 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+                    .==.
+                   ()''()-.
+        .---.       ;--; /
+      .'_:___". _..'.  __'.
+      |__ --==|'-''' \'...;
+      [  ]  :[|       |---\
+      |__| I=[|     .'    '.
+      / / ____|     :       '._
+     |-/.____.'      | :       :
+    /___\ /___\      '-'._----'
+Hello there General Kenobi. You are our last hope.
+♘ : 	Got it. I've added this task:
+	[T][✘]  read book
+	Now you have 1 tasks in the list
+♘ : 	Nice! I've marked this task as done: 
+	  [T][✓]  read book
+♘ : 	Got it. I've added this task:
+	[D][✘]  return book  (by: June 6th)
+	Now you have 2 tasks in the list
+♘ : 	Got it. I've added this task:
+	[E][✘]  project meeting  (at: Aug 6th 2-4pm)
+	Now you have 3 tasks in the list
+♘ : 	Got it. I've added this task:
+	[T][✘]  join sports club
+	Now you have 4 tasks in the list
+♘ : 	Nice! I've marked this task as done: 
+	  [T][✓]  join sports club
+♘ : 	Got it. I've added this task:
+	[T][✘]  borrow book
+	Now you have 5 tasks in the list
+♘ : 	Here are the tasks in your list:
+	1. [T][✓]  read book
+	2. [D][✘]  return book  (by: June 6th)
+	3. [E][✘]  project meeting  (at: Aug 6th 2-4pm)
+	4. [T][✓]  join sports club
+	5. [T][✘]  borrow book
+♘ : 	Got it. I've added this task:
+	[D][✘]  return book  (by: Sunday)
+	Now you have 6 tasks in the list
+♘ : 	Got it. I've added this task:
+	[E][✘]  project meeting  (at: Mon 2-4pm)
+	Now you have 7 tasks in the list
+♘ : 	Hmmm removed this task, I have:
+	  [D][✘]  return book  (by: June 6th)
+	 Only 6 tasks remain...
+♘ : 	Here are the tasks in your list:
+	1. [T][✓]  read book
+	2. [E][✘]  project meeting  (at: Aug 6th 2-4pm)
+	3. [T][✓]  join sports club
+	4. [T][✘]  borrow book
+	5. [D][✘]  return book  (by: Sunday)
+	6. [E][✘]  project meeting  (at: Mon 2-4pm)
+♘ : 	Nice! I've marked this task as done: 
+	  [T][✓]  read book
+♘ : 	Got it. I've added this task:
+	[D][✘]  submit iP  (by: 2020-10-02 at time 23:59)
+	Now you have 7 tasks in the list
+♘ : 	Got it. I've added this task:
+	[E][✘]  celebrate  (at: 2020-10-03 at 08:00)
+	Now you have 8 tasks in the list
+♘ : 	Got it. I've added this task:
+	[T][✘]  study really hard before 2020-12-01 10:15
+	Now you have 9 tasks in the list
+♘ : 	Here are tasks matching the description we found in your list:
+	1. [E][✘]  celebrate  (at: 2020-10-03 at 08:00)
+♘ : 	Here are tasks matching the description we found in your list:
+	1. [D][✘]  submit iP  (by: 2020-10-02 at time 23:59)
+♘ : 	Here are tasks matching the description we found in your list:
+	1. [E][✘]  celebrate  (at: 2020-10-03 at 08:00)
+♘ : 	Here are tasks matching the description we found in your list:
+	1. [D][✘]  submit iP  (by: 2020-10-02 at time 23:59)
+	2. [E][✘]  celebrate  (at: 2020-10-03 at 08:00)
+♘ : Goodbye. May the Force be with you.

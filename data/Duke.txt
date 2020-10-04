@@ -1,0 +1,4 @@
+T|1| stuff
+T|1| someetht 2020-01-01
+E|1| something |2010-01-01 time is 09:50
+E|0| celebrate |2020-10-02 23:50 on tatootine
