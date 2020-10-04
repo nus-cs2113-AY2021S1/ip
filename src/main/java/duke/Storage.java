@@ -33,6 +33,7 @@ public class Storage {
 			this.file.getParentFile().mkdirs();  // Java cannot mkdirs automatically.
 			try {
 				this.file.createNewFile();
+				this.readTaskList = new TaskList();
 			} catch (IOException e) {
 				System.out.println("Failure: the new file cannot be created.");
 			}
@@ -41,7 +42,7 @@ public class Storage {
 
 
 	public TaskList getReadTaskList() {
-		return readTaskList;
+		return this.readTaskList;
 	}
 
 	/**

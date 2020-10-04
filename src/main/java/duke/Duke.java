@@ -21,7 +21,7 @@ public class Duke {
 
     public static void main(String[] args) {
         try {
-            Duke app = new Duke(args[3]);  // e.g. java -jar duke.jar data/duke.txt
+            Duke app = new Duke(args[0]);  // e.g. java -jar duke.jar data/duke.txt
             app.run();
         } catch (ArrayIndexOutOfBoundsException e) {
             Duke app = new Duke("data/duke.txt");
