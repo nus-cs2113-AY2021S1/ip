@@ -1,0 +1,12 @@
+hello
+todo iP
+deadline tP /by 18/09/2020 1900
+list
+event CS2113T project meeting /at 08/12/2020 2200
+list
+done 1
+done 3
+find project
+delete 2
+list
+bye
