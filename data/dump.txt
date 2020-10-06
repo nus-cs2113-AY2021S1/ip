@@ -1,0 +1,17 @@
+|D|false|hair|9pm|
+|D|true|homework|2pm|
+|T|true|cs2113 tp repository|
+|D|false|cs2113 jar file|2 Oct 2359 hrs|
+|E|false|cs2113 tp meeting|Monday 6pm|
+|T|false|read book|
+|D|false|return book|June 6th|
+|T|false|join sports club|
+|D|false|return book|Sunday|
+|E|false|project meeting|Mon 2-4pm|
+|T|false|read book|
+|D|false|return book|June 6th|
+|E|false|project meeting|Aug 6th 2-4pm|
+|T|false|join sports club|
+|T|false|borrow book|
+|D|false|return book|Sunday|
+|E|false|project meeting|Mon 2-4pm|
