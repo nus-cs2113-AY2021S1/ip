@@ -1,0 +1,29 @@
+hahaaaha
+      done     0
+todo
+list
+todo read book
+list
+done 3e4
+deadLINE
+DeadLine submit assign /by Sunday
+deadline /by
+deadline create folder /by
+deadline create folder
+done         1
+list
+EvenT helloWorld
+event    /on
+event training /on
+done
+EvenT say hello /on 25th Sept @ 5PM
+list
+delete 2
+delete 7
+done 5.
+done 1
+
+done 2
+delete 1
+list
+bye
