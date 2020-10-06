@@ -1,0 +1,91 @@
+# automatically create new allTasks.txt file
+# test help function
+help
+help event
+help full
+# test unrecognised command
+blah
+list
+# test todo versions/ error handling
+todo
+todo t/
+todo t/clean turtle tank
+# test deadline versions/ error handling
+deadline
+deadline t/
+deadline t/write essay d/31-12-2020
+deadline t/do project d/30-01-2020 04:55
+# test event versions/ error handling
+event
+event t/
+event t/clean house s/31-12-2020 e/31-02-2020
+event t/clean house s/31-12-2020 e/05-02-2021
+event t/clean cupboard e/31-12-2020 s/05-02-2021
+event t/clean kitchen s/12-12-2020 e/31-12-2021
+event t/clean shoes s/01-02-2020 e/31-12-2021 05:45
+event t/clean socks s/01-02-2020 04:55 e/31-12-2020 05:45
+list
+# test done function
+done 11
+list
+done 3
+list
+done 2
+list
+done 4
+list
+done 0
+list
+# test undone function
+undone 11
+list
+undone 5
+list
+undone 1
+list
+undone 0
+list
+# test delete function
+delete 7
+list
+delete 3
+list
+delete 12
+list
+delete 0
+list
+# test divider function
+divider 3
+divider 2
+divider 4
+divider 1
+# test username function
+username Sophia
+# test filter function
+filter tt/event,todo
+filter tt/deadline
+filter st/clean
+filter st/Mop
+filter tt/event sb/13-03-2020
+filter tt/event sa/13-03-2020
+filter tt/event eb/13-01-2021
+filter tt/event ea/13-01-2021
+filter tt/deadline da/13-02-2020
+filter tt/deadline db/13-02-2020
+filter tt/deadline db/13-02-2000
+filter cs/done
+filter cs/undone
+# test load function
+load
+C:\Users\Amelia\Documents\GitHub\ip\data\allTasksTemplate.txt
+list
+load
+cancel
+list
+# test filepath function
+filepath
+filepaths
+# test save function
+save
+# test bye function
+bye

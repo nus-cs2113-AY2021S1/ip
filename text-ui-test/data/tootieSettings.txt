@@ -1,0 +1,14 @@
+INFORMATION
+Tootie - Version 1.6
+
+==============================
+FILE PATHS
++ Tootie settings: C:\Users\Amelia\Documents\GitHub\ip\text-ui-test\data\tootieSettings.txt
++ All Tasks: C:\Users\Amelia\Documents\GitHub\ip\text-ui-test\data\allTasks.txt
+
+==============================
+USER PREFERENCES
++ Divider choice: DOUBLE
++ Username: Ames
+
+==============================

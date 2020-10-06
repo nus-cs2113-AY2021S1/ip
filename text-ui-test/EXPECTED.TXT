@@ -1,7 +1,665 @@
 Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+  _____                    _        _
+ |_   _|   ___     ___    | |_     (_)     ___
+   | |    / _ \   / _ \   |  _|    | |    / -_)
+  _|_|_   \___/   \___/   _\__|   _|_|_   \___|
+_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|
+"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'
 
+Tootie - Version 1.5
+==============================================
+Loading tootieSettings.txt save file...
+==============================================
+Loading allTasks.txt save file...
+3 tasks expected from file.
+3 tasks read successfully!
+==============================================
+Hello Ames! I'm Tootie!
+What can I do for you?
+==============================================
+help
+==============================================
+Here is the list of commands I understand:
+
+help: displays a list of commands tootie understands
+filepath: Display file paths of save files
+save: manually save the list of tasks without closing
+bye: closes the program
+todo: add a todo task to the list
+deadline: add a task with a deadline to the list
+event: add a scheduled event task to the list
+load: add tasks from existing file
+done: marks indicated task done (choose number from list)
+undone: marks indicated task undone (choose number from list)
+delete: deletes indicated task (choose number from list)
+list: displays the complete list of tasks entered
+filter: filters out tasks from the list according to the parameters
+username: allows user to set username
+divider: select a divider for customisation
+
+-----
+  NOTE: search for a specific definition by typing help [COMMAND]
+    Example: help filter
+  NOTE: type "full" as the argument for a full list of commands
+    Example: help full
+==============================================
+help event
+==============================================
+event: add a scheduled event task to the list
+  Parameters:  event t/TASKNAME s/START_TIME e/END_TIME
+  Example:  event t/clean room s/31-12-2020 04:55 e/31-12-2020 05:45
+  Example:  event t/clean room s/31-12-2020 e/31-12-2020
+
+==============================================
+help full
+==============================================
+help: displays a list of commands tootie understands
+  or search for a specific command for the command description
+  Parameters:  help [COMMAND]
+  Example:  help
+  Example:  help filter
+
+filepath: Display file paths of save files
+  Example:  filepath
+  Example:  filepaths
+  Note: The command can be spelled with or without the 's' at the end
+
+save: manually save the list of tasks without closing the program
+  Example:  save
+
+bye: closes the program
+  Example:  bye
+
+todo: add a todo task to the list
+  Parameters:  todo t/TASKNAME
+  Example:  todo t/clean room
+
+deadline: add a task with a deadline to the list
+  Parameters:  deadline t/TASKNAME d/DUE_DATE
+  Example:  deadline t/write essay d/31-12-2020 04:55
+  Example:  deadline t/submit report d/30-10-2020
+
+event: add a scheduled event task to the list
+  Parameters:  event t/TASKNAME s/START_TIME e/END_TIME
+  Example:  event t/clean room s/31-12-2020 04:55 e/31-12-2020 05:45
+  Example:  event t/clean room s/31-12-2020 e/31-12-2020
+
+load: add tasks from existing file
+  Example:  load
+
+done: marks indicated task done (choose number from list)
+  Parameters:  done TASK_INDEX
+  Example:  done 1
+
+undone: marks indicated task undone (choose number from list)
+  Parameters:  undone TASK_INDEX
+  Example:  undone 1
+
+delete: deletes indicated task (choose number from list)
+  Parameters:  delete TASK_INDEX
+  Example:  delete 1
+
+list: displays the complete list of tasks entered
+  Example:  list
+
+filter: filters out tasks from the list according to the parameters
+  Parameters:  filter st/SEARCH_TERM sb/START_BEFORE sa/START_AFTER eb/END_BEFORE
+        ea/END_AFTER db/DUE_BEFORE da/DUE_AFTER tt/TASK_TYPES cs/COMPLETION_STATUS
+  Example:  filter tt/event sb/13-01-2019 ea/31-01-2020
+  Example:  filter tt/event todo st/homework
+  Example:  filter tt/deadline,todo db/14-04-2020 16:40
+  Note: Check user guide for more verbose description
+
+username: allows user to set username
+  Parameters:  username USERNAME
+  Example:  username Sophia
+
+divider: select a divider for customisation
+  dividers available:
+1) SPARKLY ─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+2) PLAIN ----------------------------------------------
+3) SIMPLE *---*---*---*---*---*---*---*---*---*---*---*
+4) DOUBLE ==============================================
+  Parameters:  divider DIVIDER_INDEX
+  Example:  divider 1
+
+-----
+NOTE: datetime entries can be of the format
+    "dd-MM-yyyy HH:mm" with time in 24-Hour format
+    OR "dd-MM-yyyy"
+
+==============================================
+blah
+==============================================
+Command not found? (・∧‐)ゞ
+Type "help" for a list of commands!
+==============================================
+list
+==============================================
+You have 3 tasks, 2 not done
+1. [T][✗] clean shoes
+2. [D][✗] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+todo
+==============================================
+Check todo input formatting!
+
+todo: add a todo task to the list
+  Parameters:  todo t/TASKNAME
+  Example:  todo t/clean room
+
+==============================================
+todo t/
+==============================================
+todo taskname is empty? (・∧‐)ゞ
+==============================================
+todo t/clean turtle tank
+==============================================
+added todo: clean turtle tank
+==============================================
+deadline
+==============================================
+Check deadline input formatting!
+
+deadline: add a task with a deadline to the list
+  Parameters:  deadline t/TASKNAME d/DUE_DATE
+  Example:  deadline t/write essay d/31-12-2020 04:55
+  Example:  deadline t/submit report d/30-10-2020
+
+==============================================
+deadline t/
+==============================================
+Check deadline input formatting!
+
+deadline: add a task with a deadline to the list
+  Parameters:  deadline t/TASKNAME d/DUE_DATE
+  Example:  deadline t/write essay d/31-12-2020 04:55
+  Example:  deadline t/submit report d/30-10-2020
+
+==============================================
+deadline t/write essay d/31-12-2020
+==============================================
+added deadline:
+write essay (by: Thu 31 Dec 2020 12:00 AM)
+==============================================
+deadline t/do project d/30-01-2020 04:55
+==============================================
+added deadline:
+do project (by: Thu 30 Jan 2020 04:55 AM)
+==============================================
+event
+==============================================
+Check event input formatting!
+
+event: add a scheduled event task to the list
+  Parameters:  event t/TASKNAME s/START_TIME e/END_TIME
+  Example:  event t/clean room s/31-12-2020 04:55 e/31-12-2020 05:45
+  Example:  event t/clean room s/31-12-2020 e/31-12-2020
+
+==============================================
+event t/
+==============================================
+Check event input formatting!
+
+event: add a scheduled event task to the list
+  Parameters:  event t/TASKNAME s/START_TIME e/END_TIME
+  Example:  event t/clean room s/31-12-2020 04:55 e/31-12-2020 05:45
+  Example:  event t/clean room s/31-12-2020 e/31-12-2020
+
+==============================================
+event t/clean house s/31-12-2020 e/31-02-2020
+==============================================
+Invalid end date
+==============================================
+event t/clean house s/31-12-2020 e/05-02-2021
+==============================================
+added event:
+clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+==============================================
+event t/clean cupboard e/31-12-2020 s/05-02-2021
+==============================================
+Error! End time cannot be before start time!
+==============================================
+event t/clean kitchen s/12-12-2020 e/31-12-2021
+==============================================
+added event:
+clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+==============================================
+event t/clean shoes s/01-02-2020 e/31-12-2021 05:45
+==============================================
+added event:
+clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+==============================================
+event t/clean socks s/01-02-2020 04:55 e/31-12-2020 05:45
+==============================================
+added event:
+clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+list
+==============================================
+You have 10 tasks, 9 not done
+1. [T][✗] clean shoes
+2. [D][✗] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✗] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+done 11
+==============================================
+No such task? (・∧‐)ゞ
+==============================================
+list
+==============================================
+You have 10 tasks, 9 not done
+1. [T][✗] clean shoes
+2. [D][✗] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✗] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+done 3
+==============================================
+Nice! I've marked this task as done:
+    [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+==============================================
+list
+==============================================
+You have 10 tasks, 9 not done
+1. [T][✗] clean shoes
+2. [D][✗] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✗] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+done 2
+==============================================
+Nice! I've marked this task as done:
+    [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+==============================================
+list
+==============================================
+You have 10 tasks, 8 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✗] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+done 4
+==============================================
+Nice! I've marked this task as done:
+    [T][✓] clean turtle tank
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+==============================================
+list
+==============================================
+You have 10 tasks, 7 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+done 0
+==============================================
+No such task? (・∧‐)ゞ
+==============================================
+list
+==============================================
+You have 10 tasks, 7 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+undone 11
+==============================================
+No such task? (・∧‐)ゞ
+==============================================
+list
+==============================================
+You have 10 tasks, 7 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+undone 5
+==============================================
+Aww... I've marked this task undone:
+    [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+(╥﹏╥)
+==============================================
+list
+==============================================
+You have 10 tasks, 7 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+undone 1
+==============================================
+Aww... I've marked this task undone:
+    [T][✗] clean shoes
+(╥﹏╥)
+==============================================
+list
+==============================================
+You have 10 tasks, 7 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+undone 0
+==============================================
+No such task? (・∧‐)ゞ
+==============================================
+list
+==============================================
+You have 10 tasks, 7 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+8. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+9. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+10. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+delete 7
+==============================================
+Yay! I have deleted this task:
+    [E][✗] clean house (from: Thu 31 Dec 2020 12:00 AM to Fri 5 Feb 2021 12:00 AM)
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+==============================================
+list
+==============================================
+You have 9 tasks, 6 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+4. [T][✓] clean turtle tank
+5. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+6. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+7. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+8. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+9. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+delete 3
+==============================================
+Yay! I have deleted this task:
+    [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+==============================================
+list
+==============================================
+You have 8 tasks, 6 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [T][✓] clean turtle tank
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+delete 12
+==============================================
+No such task? (・∧‐)ゞ
+==============================================
+list
+==============================================
+You have 8 tasks, 6 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [T][✓] clean turtle tank
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+delete 0
+==============================================
+No such task? (・∧‐)ゞ
+==============================================
+list
+==============================================
+You have 8 tasks, 6 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [T][✓] clean turtle tank
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+==============================================
+divider 3
+==============================================
+Divider changed! (◠‿◠✿)
+*---*---*---*---*---*---*---*---*---*---*---*
+divider 2
+*---*---*---*---*---*---*---*---*---*---*---*
+Divider changed! (◠‿◠✿)
+----------------------------------------------
+divider 4
+----------------------------------------------
+Divider changed! (◠‿◠✿)
+==============================================
+divider 1
+==============================================
+Divider changed! (◠‿◠✿)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+username Sophia
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+Hello Sophia! (◠‿◠✿)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/event,todo
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+1. [T][✗] clean shoes
+3. [T][✓] clean turtle tank
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+Filtered! 5 tasks found, 4 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/deadline
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+Filtered! 3 tasks found, 2 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter st/clean
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+1. [T][✗] clean shoes
+3. [T][✓] clean turtle tank
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+Filtered! 5 tasks found, 4 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter st/Mop
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+No tasks matching parameters found? (・∧‐)ゞ
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/event sb/13-03-2020
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+Filtered! 2 tasks found, 2 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/event sa/13-03-2020
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+Filtered! 1 task found, 1 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/event eb/13-01-2021
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+Filtered! 1 task found, 1 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/event ea/13-01-2021
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+Filtered! 2 tasks found, 2 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/deadline da/13-02-2020
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+Filtered! 1 task found, 1 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/deadline db/13-02-2020
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+Filtered! 2 tasks found, 1 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter tt/deadline db/13-02-2000
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+No tasks matching parameters found? (・∧‐)ゞ
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter cs/done
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [T][✓] clean turtle tank
+Filtered! 2 tasks found, all complete!
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filter cs/undone
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+1. [T][✗] clean shoes
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+Filtered! 6 tasks found, 6 incomplete.
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+load
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+Loading allTasks.txt save file...
+Enter the full path to existing file (type "cancel" to cancel):
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+3 tasks expected from file.
+3 tasks read successfully!
+Total tasks in list: 11
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+list
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+You have 11 tasks, 8 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [T][✓] clean turtle tank
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+9. [T][✗] clean shoes
+10. [D][✗] do project (by: Thu 30 Jan 2020 04:55 PM)
+11. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+load
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+Loading allTasks.txt save file...
+Enter the full path to existing file (type "cancel" to cancel):
+Cancelled "load save file" operation
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+list
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+You have 11 tasks, 8 not done
+1. [T][✗] clean shoes
+2. [D][✓] do project (by: Thu 30 Jan 2020 04:55 PM)
+3. [T][✓] clean turtle tank
+4. [D][✗] write essay (by: Thu 31 Dec 2020 12:00 AM)
+5. [D][✗] do project (by: Thu 30 Jan 2020 04:55 AM)
+6. [E][✗] clean kitchen (from: Sat 12 Dec 2020 12:00 AM to Fri 31 Dec 2021 12:00 AM)
+7. [E][✗] clean shoes (from: Sat 1 Feb 2020 12:00 AM to Fri 31 Dec 2021 05:45 AM)
+8. [E][✗] clean socks (from: Sat 1 Feb 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+9. [T][✗] clean shoes
+10. [D][✗] do project (by: Thu 30 Jan 2020 04:55 PM)
+11. [E][✓] clean kitchen (from: Thu 31 Dec 2020 04:55 AM to Thu 31 Dec 2020 05:45 AM)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filepath
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+The list of saved tasks can be found at:
+C:/Users/Amelia/Documents/GitHub/ip/text-ui-test/data/allTasks.txt
+The list of saved settings can be found at:
+C:/Users/Amelia/Documents/GitHub/ip/text-ui-test/data/tootieSettings.txt
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+filepaths
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+The list of saved tasks can be found at:
+C:/Users/Amelia/Documents/GitHub/ip/text-ui-test/data/allTasks.txt
+The list of saved settings can be found at:
+C:/Users/Amelia/Documents/GitHub/ip/text-ui-test/data/tootieSettings.txt
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+save
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+All tasks saved! (◠‿◠✿)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+bye
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+Bye Sophia! Hope to see you again soon! (◠‿◠✿)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
+All tasks saved! (◠‿◠✿)
+All settings saved! (◠‿◠✿)
+─────── ✱*.｡:｡✱*.:｡✧*.｡✰*.:｡✧*.｡:｡*.｡✱ ───────
