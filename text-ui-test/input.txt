@@ -1,0 +1,52 @@
+todo read book
+deadline do homework /by 2020-09-27 23:59
+event go to school /at 2020-09-29 07:30
+list
+done 1
+done 3
+list
+done 2
+done 2
+list
+todo
+blah
+deadline
+event
+deadline write user stories
+deadline write user stories /by
+deadline write user stories /by 2359
+deadline write user stories /by 2020-10-03 23:59
+deadline /by 2020-10-03 23:59
+event meet up with cs2113 group
+event meet up with cs2113 group /at
+event meet up with cs2113 group /at 11am
+event meet up with cs2113 group /at 2020-09-29 11:00
+event /at 2020-09-29 11:00
+hello world
+list
+done
+done 10
+done 6
+list
+done 5
+done 4
+list
+done x
+done 2x
+list
+delete 6
+delete 0
+delete 4
+delete 1
+list
+find
+find x
+find home
+find WORK
+find meet up
+find e
+date 2020-09-29
+date
+date 2020-09-29 a
+date 2020
+bye
