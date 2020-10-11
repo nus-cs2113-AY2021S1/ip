@@ -1,0 +1,11 @@
+LOG:
+deadline task /by time
+todo word
+done 2
+todo hellp
+todo here
+todo hepp
+deadline here /at sd
+todo hee
+deadline ssd /by sd
+event sd /at sds
