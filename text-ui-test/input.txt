@@ -1,0 +1,41 @@
+todo hello
+deadline walk the dog /by 2020-12-04 20:00:05
+todo goodbye
+deadline walk the cat /at 201205 2000
+event
+event party /at 201206
+event party /at 201206 2000 to 2300
+todo Eat the hotdog at the beach /pp
+done 2
+done 100
+done -1
+list /format datetime
+save /box
+save /name test1
+n
+done 1
+done 2
+remove 4
+list
+load /donkey
+load /name test1
+y
+save /name test2
+d
+d
+d
+d
+y
+todo hello
+deadline walk the dog /by 2020-12-04 20:00:05
+todo goodbye
+event party /at 201206 2000 to 2300
+save /name test2
+y
+saves
+list
+load /name test2
+n
+list
+command
+bye
