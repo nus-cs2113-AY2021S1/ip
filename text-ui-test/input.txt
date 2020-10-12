@@ -1,0 +1,47 @@
+todo borrow book
+deadline return book /by 19/01/2020 1700
+event project meeting /at 20/03/2019 1500-1530
+list
+done 2
+list
+
+add
+dsajkld
+todo
+todo abc
+list
+event
+event    /at 3pm
+event games /by 5pm
+event meeting /at TUE 4pm
+event meeting /at 20/03/2020 1700-1900
+lsit
+list
+dealine foo /by 8pm
+deadline
+deadline      /by 9pm
+deadline abba /at 6pm
+deadline Report /by 10pm
+deadline Report /by 20/09/2020 2200
+list
+done
+done two
+done 7423897482937489230461947238647218364781964423179347
+done 2
+done 100
+done 0
+done -1
+done 5
+list
+delete
+delete two
+delete 87329163232132173862178648932314723891647326472
+delete 0
+delete -1
+delete 4
+list
+delete 4
+list
+find vook
+find book
+bye
