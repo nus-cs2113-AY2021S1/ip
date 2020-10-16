@@ -1,0 +1,29 @@
+morning
+help
+list
+delete -1
+delete 3
+delete 2
+delete 1
+delete 1
+delete computer
+todo borrow book
+event lecture /at 29/9/20 0800
+deadline tutorial /by 30/9/20 1600
+todo
+event
+deadline
+event nodate
+deadline nodeadline
+list
+done
+done 1
+done 2
+done 3
+done -1
+done 4
+list
+find lecture
+find skip
+list
+bye
