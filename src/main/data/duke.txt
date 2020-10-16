@@ -1,0 +1,2 @@
+deadline [D][✘] finish homework (by:  today)
+event [E][✘] tut (at:  9pm)
