@@ -7,6 +7,7 @@ import duke.exceptions.NoSuchTaskException;
 import java.util.Map;
 import java.util.HashMap;
 
+
 /**
  * The class represents the list of tasks.
  */
@@ -118,9 +119,7 @@ public class TaskList {
 		Task buffer;
 		for (int i = 0; i < this.getTasksArrayLength(); i++) {
 			buffer = this.tasks.get(i);
-			if (buffer.getDatetime() == null) {
-				continue;
-			} else if (buffer.getDatetime().equals(date)) {
+			if (buffer.getDatetime() == null && buffer.getDatetime().equals(date)) {
 				results.put(i+1, this.tasks.get(i));
 			}
 		}

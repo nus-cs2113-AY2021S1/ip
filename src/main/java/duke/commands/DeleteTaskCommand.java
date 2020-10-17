@@ -18,7 +18,9 @@ public class DeleteTaskCommand extends Command{
     /**
      * Constructs DeleteTaskCommand.
      * @param tasks task list to manipulate
-     * @param taskId index of the element to remove
+     * @param taskId index of the element to remove in string
+     * @throws EmptyArgumentException if taskID is not specified
+     * @throws InvalidIndexException if taskID cannot be parsed to Integer
      */
     public DeleteTaskCommand(TaskList tasks, String taskId) throws EmptyArgumentException, InvalidIndexException {
         if (taskId.isEmpty() || taskId == null) {
@@ -36,7 +38,6 @@ public class DeleteTaskCommand extends Command{
      * Executes task deletion.
      * <p>Successful deletion message will be printed if the operation is successful. If the
      * task id is not found, error message will be printed.</p>
-	 * @return
 	 */
     @Override
     public int execute() {

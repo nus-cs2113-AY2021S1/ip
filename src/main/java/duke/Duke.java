@@ -19,6 +19,10 @@ public class Duke {
         ui.takeInput();
     }
 
+    /**
+     * The main function of Duke Application.
+     * @param args the path of the storage file in string
+     */
     public static void main(String[] args) {
         try {
             Duke app = new Duke(args[0]);  // e.g. java -jar duke.jar data/duke.txt

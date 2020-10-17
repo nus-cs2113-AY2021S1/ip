@@ -30,7 +30,6 @@ public class AddTaskCommand extends Command {
     /**
      * Executes task adding.
      * The successful message will be printed after successful adding.
-     * @return
      */
     @Override
     public int execute() {

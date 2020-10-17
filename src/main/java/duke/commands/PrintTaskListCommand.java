@@ -19,7 +19,6 @@ public class PrintTaskListCommand extends Command {
 
     /**
      * Executes the command to print the task list.
-	 * @return
 	 */
     @Override
     public int execute() {

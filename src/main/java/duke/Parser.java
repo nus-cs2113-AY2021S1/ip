@@ -36,6 +36,7 @@ public class Parser {
      * @param userInput the user's input string
      * @return returnCommand the target command
      * @throws UnknownCommandException if the command is undefined
+     * @throws EmptyContentForCommandException if the description of the command is empty
      */
     public Command parseCommand(String userInput) throws UnknownCommandException, EmptyContentForCommandException {
         String commandWord = userInput.split(" ")[0].toLowerCase();  // All command words are 1st word.
@@ -103,14 +104,12 @@ public class Parser {
                 default:
                     throw new UnknownCommandException();
             }
-        } catch (StringIndexOutOfBoundsException e) {
+        } catch (StringIndexOutOfBoundsException | EmptyContentForCommandException e) {
             throw new EmptyContentForCommandException();
         } catch (IndexOutOfBoundsException e) {
             System.out.println(Ui.SEPARATOR);
             System.out.println("Please give the correct index.");
             System.out.println(Ui.SEPARATOR);
-        } catch (EmptyContentForCommandException e) {
-            throw new EmptyContentForCommandException();
         } catch (InvalidIndexException e) {
             Ui.printInvalidIndexMessage();
         } catch (EmptyArgumentException e) {

@@ -26,8 +26,8 @@ public class SearchKeywordCommand extends Command {
 	}
 
 	/**
-	 * Prints all results line-by-line. The index matches with the one in original task list of duke.
-	 * @return
+	 * Prints all results line-by-line.
+	 * The index matches with the one in original task list of duke.
 	 */
 	@Override
 	public int execute() {

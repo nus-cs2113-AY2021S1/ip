@@ -34,7 +34,6 @@ public class Finder {
 			}
 			index++;
 		}
-
 		return results;
 	}
 }

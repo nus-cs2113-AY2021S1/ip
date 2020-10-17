@@ -123,24 +123,36 @@ public class Ui {
 		System.out.println(SEPARATOR);
 	}
 
+	/**
+	 * Prints the message showing the time is missing.
+	 */
 	static void printMissingTimeErrorMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("oops, please specify the time correctly.");
 		System.out.println(SEPARATOR);
 	}
 
+	/**
+	 * Prints the message showing the index is invalid.
+	 */
 	static void printInvalidIndexMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("oops, please provide the index correctly.");
 		System.out.println(SEPARATOR);
 	}
 
+	/**
+	 * Prints the message showing the argument is empty.
+	 */
 	static void printEmptyArgumentMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("oops, the arguments for this command cannot be empty.");
 		System.out.println(SEPARATOR);
 	}
 
+	/**
+	 * Prints the message showing the Date-time given is in wrong format.
+	 */
 	static void printInvalidDatetimeMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("oops, please give the date time in yyyy-mm-dd. (Two digits for day)");

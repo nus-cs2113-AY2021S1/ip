@@ -12,7 +12,7 @@ public class Event extends Task{
 
 	/**
 	 * Constructs Event class.
-	 * @param description
+	 * @param description the description of the event
 	 * @param period the time when event occurs, in the exact form of yyyy-MM-dd
 	 */
 	public Event(String description, String period) {

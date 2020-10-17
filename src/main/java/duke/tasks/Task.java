@@ -88,7 +88,7 @@ public class Task {
             splitCommands = taskInString.split("\\(by: ");
             description = splitCommands[0].strip();
             time = splitCommands[1].substring(0, splitCommands[1].length()-1).strip();
-            buffer = new Deadline(splitCommands[0], splitCommands[1]);
+            buffer = new Deadline(description, time);
             break;
         default:
             System.out.println("Error: Wrong input file syntax.");
