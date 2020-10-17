@@ -23,25 +23,20 @@ ____________________________________________________________
 
 5. Type the command and enjoy the app!
 
-## Features 
+---
 
 Notes:
 
 + All commands are case-insensitive
++ Duke supports date function, ensure the date is the format of `yyyy-MM-dd`, e.g. `2020-10-01`; otherwise the date will be treated as string only. 
 
-### Task Management
-
-#### Types of tasks support
+**Types of tasks support**
 
 + todo`[T]`: tasks without any date/time attached to it
 + deadline `[D]`: tasks that need to be done before a specific date/time
 + event `[E]`: tasks that start at a specific time and ends at a specific time
 
-Notes: Duke supports date function, ensure the date is the format of `yyyy-MM-dd`, e.g. `2020-10-01`; otherwise the date will be treated as string only. 
-
-#### Add Tasks
-
-##### `todo`: add todo 
+## Add todo: `todo DESCRIPTION`
 
 ```
 todo DESCRIPTION
@@ -63,11 +58,13 @@ Now you have 8 tasks in the list.
 ____________________________________________________________
 ```
 
-##### `deadline`
+## Add deadline: `deadline DESCRIPTION /by DUE_DATE`
 
 ```
 deadline DESCRIPTION /by DUE_DATE
 ```
+
+Note: only date-time in `yyyy-MM-dd` format will be parsed as datetime; otherwise, it will be treated as a string only. 
 
 Example input:
 
@@ -85,7 +82,7 @@ Now you have 9 tasks in the list.
 ____________________________________________________________
 ```
 
-##### `event`
+## Add event: `event DESCRITPION /at OCCURRING_DATE`
 
 ```
 event DESCRITPION /at OCCURRING_DATE
@@ -107,9 +104,7 @@ Now you have 10 tasks in the list.
 ____________________________________________________________
 ```
 
-
-
-#### `done`: mark the task as done
+## Mark the Task as Done: `done INDEX_OF_TASK`
 
 ```java
 done INDEX_OF_TASK
@@ -117,7 +112,7 @@ done INDEX_OF_TASK
 
 Note: 
 
-+ `INDEX_OF_TASK` corresponds to the output of `list` command shown below
++ `INDEX_OF_TASK` corresponds to the output of `list` command, e.g. it starts from 1. 
 
 Example input:
 
@@ -134,11 +129,13 @@ Nice! I've marked this task as done:
 ____________________________________________________________
 ```
 
-#### `delete`: delete certain task
+## Delete Task: `delete TASK_INDEX`
 
 ```
 delete TASK_INDEX
 ```
+
+Note: Index starts from 1 
 
 Example input:
 
@@ -156,13 +153,13 @@ Now you have 9 tasks in the list.
 ____________________________________________________________
 ```
 
-
-
-#### `list`: view the task list
+## Print `Task` lists: `list`
 
 ```java
 list
 ```
+
+Note: all arguments provided with `list` will be ignored. 
 
 Example output:
 
@@ -170,17 +167,20 @@ Example output:
 ____________________________________________________________
 Here are the tasks in your list:
 1.[T][✘]read book
-2.[D][✘]return book     (by: tmr))))
+2.[D][✘]return book     (by: tmr)
 3.[E][✓]project meeting (at: wednesday, 11:30)
 4.[T][✓]join club
 ____________________________________________________________
+
 ```
 
-#### `find`: find task based on keyword
+## Find Task Containing Keyword: `find KEYWORD`
 
 ```
 find KEYWORD
 ```
+
+Note: the command only accepts 1 keyword; extra keywords will be ignored. 
 
 Example input:
 
@@ -193,25 +193,50 @@ Example output:
 ```
 ____________________________________________________________
 Here are the matching tasks in your list:
-8.[D][✘]assignment 2    (by: Oct 6 2020))))
+8.[D][✘]assignment 2    (by: Oct 6 2020)
 ____________________________________________________________
 ```
 
-### Storage
+## Find Task based on Date: `date yyyy-mm-dd`
+
+```
+date yyyy-mm-dd
+```
+
+Note: `2020-10-6` is invalid, and it should be written as `2020-10-06`
+
+Example input:
+
+```
+date 2020-10-23
+```
+
+Example output:
+
+```
+____________________________________________________________
+Tasks on Oct 23 2020: 
+3.[E][✘]lecture (at: Oct-23-2020)
+____________________________________________________________
+```
+
+## Storage Function
 
 The storage file containing all tasks in task list will be updated each time the user gives the input.
 
-The user can specify the storage path in the command-line argument:
+The user can specify **the storage path (relative to the current working-path)**  in the command-line argument:
 
 ```
-java -jar ip.jar TEXT_DIRECTORY
+java -jar ip.jar TEXT_FILE_PATH
 ```
 
 e.g. `java -jar ip.jar data1/test.txt`
 
-If the file does not exist before, a new storage file will be created; otherwise, the file's task information will be loaded into the program. 
+If the file does not exist before, a new storage file will be created in the path; otherwise, the file's task information will be loaded into the program. 
 
-### `bye`: Exit
+Note: If you doesn't find the directory created in the location, please changing your current directory to be the same as the jar file's.
+
+## Exit Program: `bye`
 
 ```java
 bye
@@ -225,5 +250,14 @@ Bye. Hope to see you again soon!
 ____________________________________________________________
 ```
 
+# Command Summary 
 
-
++ Add todo: `todo DESCRIPTION`
++ Add deadline: `deadline DESCRIPTION /by DUE_DATE`
++ Add event: `event DESCRITPION /at OCCURRING_DATE`
++ Mark the Task as Done: `done INDEX_OF_TASK`
++ Delete Task: `delete TASK_INDEX`
++ Print `Task` lists: `list`
++ Find Task Containing Keyword: `find KEYWORD`
++ Find Task based on Date: `date yyyy-mm-dd`
++ Exit Program: `bye`
