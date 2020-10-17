@@ -1,0 +1,14 @@
+todo make cake
+deadline revise math /by 22 Jan 2020 10pm
+event countdown party /at 22/9/2020 23:59
+list
+find cake
+find cake /on today
+find /af 13 mar 2020
+done 1
+done 2
+done 3
+delete 1
+done 2
+list
+bye

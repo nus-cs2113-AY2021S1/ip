@@ -1,0 +1,7 @@
+hello
+todo
+deadline
+event
+delete
+find
+bye
