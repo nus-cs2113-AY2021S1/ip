@@ -1,7 +1,7 @@
 package duke;
 
 import duke.commands.Command;
-import duke.exceptions.EmptyContentForAddTaskCommandException;
+import duke.exceptions.EmptyContentForCommandException;
 import duke.exceptions.UnknownCommandException;
 import duke.tasks.Task;
 import duke.tasks.TaskList;
@@ -57,8 +57,10 @@ public class Ui {
 				parsedCommand.execute();
 			} catch (UnknownCommandException e) {
 				printWrongCommandErrorMessage();
-			} catch (EmptyContentForAddTaskCommandException e) {
+			} catch (EmptyContentForCommandException e) {
 				printEmptyContentErrorMessage();
+			} catch (NullPointerException e) {  // when parser returns null
+				continue;
 			}
 			this.storage.WriteTaskListToFile(this.tasks);
 		}
@@ -118,6 +120,30 @@ public class Ui {
 	static void printEmptyContentErrorMessage() {
 		System.out.println(SEPARATOR);
 		System.out.println("oops, the content seems empty.");
+		System.out.println(SEPARATOR);
+	}
+
+	static void printMissingTimeErrorMessage() {
+		System.out.println(SEPARATOR);
+		System.out.println("oops, please specify the time correctly.");
+		System.out.println(SEPARATOR);
+	}
+
+	static void printInvalidIndexMessage() {
+		System.out.println(SEPARATOR);
+		System.out.println("oops, please provide the index correctly.");
+		System.out.println(SEPARATOR);
+	}
+
+	static void printEmptyArgumentMessage() {
+		System.out.println(SEPARATOR);
+		System.out.println("oops, the arguments for this command cannot be empty.");
+		System.out.println(SEPARATOR);
+	}
+
+	static void printInvalidDatetimeMessage() {
+		System.out.println(SEPARATOR);
+		System.out.println("oops, please give the date time in yyyy-mm-dd. (Two digits for day)");
 		System.out.println(SEPARATOR);
 	}
 }

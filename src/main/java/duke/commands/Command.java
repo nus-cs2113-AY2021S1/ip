@@ -5,5 +5,5 @@ package duke.commands;
  * <code>this.execute()</code> performs the execution function.
  */
 public abstract class Command {
-	public abstract void execute();
+	public abstract int execute();
 }

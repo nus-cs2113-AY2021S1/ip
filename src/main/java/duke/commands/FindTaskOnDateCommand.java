@@ -1,12 +1,14 @@
 package duke.commands;
 
 import duke.Ui;
+import duke.exceptions.InvalidDatetimeException;
 import duke.tasks.TaskList;
 
 import java.time.LocalDate;
 import duke.tasks.Task;
 
 import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
 import java.util.Map;
 
 
@@ -22,16 +24,21 @@ public class FindTaskOnDateCommand extends Command{
 	 * @param datetimeString the date in string format
 	 * @param tasks task list to search
 	 */
-	public FindTaskOnDateCommand(String datetimeString, TaskList tasks) {
-		this.datetime = LocalDate.parse(datetimeString);
-		this.tasks = tasks;
+	public FindTaskOnDateCommand(String datetimeString, TaskList tasks) throws InvalidDatetimeException{
+		try {
+			this.datetime = LocalDate.parse(datetimeString);
+			this.tasks = tasks;
+		} catch (DateTimeParseException e){
+			throw new InvalidDatetimeException();
+		}
 	}
 
 	/**
 	 * Executes the searching. The interested tasks will be printed.
+	 * @return
 	 */
 	@Override
-	public void execute() {
+	public int execute() {
 		Map<Integer, Task> results = this.tasks.findTasksOnDate(this.datetime);
 
 		System.out.println(Ui.SEPARATOR);
@@ -40,5 +47,7 @@ public class FindTaskOnDateCommand extends Command{
 			System.out.printf("%d.%s\n", entry.getKey(), entry.getValue());
 		}
 		System.out.println(Ui.SEPARATOR);
+
+		return 1;
 	}
 }

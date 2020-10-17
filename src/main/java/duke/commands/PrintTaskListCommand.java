@@ -19,9 +19,11 @@ public class PrintTaskListCommand extends Command {
 
     /**
      * Executes the command to print the task list.
-     */
+	 * @return
+	 */
     @Override
-    public void execute() {
+    public int execute() {
         this.tasks.printTaskList();
+        return 1;
     }
 }

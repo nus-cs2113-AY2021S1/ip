@@ -9,8 +9,7 @@ import duke.commands.FindTaskOnDateCommand;
 import duke.commands.PrintTaskListCommand;
 import duke.commands.SearchKeywordCommand;
 import duke.commands.SetTaskDoneCommand;
-import duke.exceptions.UnknownCommandException;
-import duke.exceptions.EmptyContentForAddTaskCommandException;
+import duke.exceptions.*;
 import duke.tasks.Deadline;
 import duke.tasks.Event;
 import duke.tasks.Task;
@@ -38,9 +37,9 @@ public class Parser {
      * @return returnCommand the target command
      * @throws UnknownCommandException if the command is undefined
      */
-    public Command parseCommand(String userInput) throws UnknownCommandException, EmptyContentForAddTaskCommandException {
+    public Command parseCommand(String userInput) throws UnknownCommandException, EmptyContentForCommandException {
         String commandWord = userInput.split(" ")[0].toLowerCase();  // All command words are 1st word.
-        int taskId;
+        String taskId;
         Task newTask;
         String[] commandArguments;
         String commandArgument;  // for single argument
@@ -56,11 +55,19 @@ public class Parser {
                     returnCommand = new PrintTaskListCommand(this.tasks);
                     break;
                 case CommandWords.SET_TASK_DONE_COMMAND:
-                    taskId = Integer.parseInt(userInput.split(" ")[1]); // e.g. done 5
+                    try {
+                        taskId = userInput.split(" ")[1];  // e.g. done 5
+                    } catch (IndexOutOfBoundsException e) {
+                        throw new EmptyArgumentException();
+                    }
                     returnCommand = new SetTaskDoneCommand(this.tasks, taskId);
                     break;
                 case CommandWords.DELETE_COMMAND:
-                    taskId = Integer.parseInt(userInput.split(" ")[1]);  // e.g. delete 5
+                    try {
+                        taskId = userInput.split(" ")[1];  // e.g. delete 5
+                    } catch (IndexOutOfBoundsException e) {
+                        throw new EmptyArgumentException();
+                    }
                     returnCommand = new DeleteTaskCommand(this.tasks, taskId);
                     break;
                 case CommandWords.ADD_TODO_COMMAND:
@@ -69,11 +76,19 @@ public class Parser {
                     break;
                 case CommandWords.ADD_DEADLINE_COMMAND:
                     commandArguments = userInput.substring(9).split("/by");   // e.g. deadline do assignment /by tmr
+                    if (commandArguments.length != 2) {
+                        Ui.printMissingTimeErrorMessage();
+                        return null;
+                    }
                     newTask = new Deadline(commandArguments[0].strip(), commandArguments[1].strip());
                     returnCommand = new AddTaskCommand(newTask, this.tasks);
                     break;
                 case CommandWords.ADD_EVENT_COMMAND:
                     commandArguments = userInput.substring(6).split("/at");   // e.g. event do assignment /at tmr
+                    if (commandArguments.length != 2) {
+                        Ui.printMissingTimeErrorMessage();
+                        return null;
+                    }
                     newTask = new Event(commandArguments[0].strip(), commandArguments[1].strip());
                     returnCommand = new AddTaskCommand(newTask, this.tasks);
                     break;
@@ -81,7 +96,7 @@ public class Parser {
                     commandArgument = userInput.substring(5);  // e.g. find homework
                     returnCommand = new SearchKeywordCommand(commandArgument, this.tasks);
                     break;
-                case CommandWords.SEARCH_TASK_ON_DATE_COMMAND:  // e.g. date 2020-10-3
+                case CommandWords.SEARCH_TASK_ON_DATE_COMMAND:  // e.g. date 2020-10-03
                     commandArgument = userInput.substring(5);
                     returnCommand = new FindTaskOnDateCommand(commandArgument, this.tasks);
                     break;
@@ -89,13 +104,19 @@ public class Parser {
                     throw new UnknownCommandException();
             }
         } catch (StringIndexOutOfBoundsException e) {
-            throw new EmptyContentForAddTaskCommandException();
+            throw new EmptyContentForCommandException();
         } catch (IndexOutOfBoundsException e) {
             System.out.println(Ui.SEPARATOR);
             System.out.println("Please give the correct index.");
             System.out.println(Ui.SEPARATOR);
-        } catch (EmptyContentForAddTaskCommandException e) {
-            throw new EmptyContentForAddTaskCommandException();
+        } catch (EmptyContentForCommandException e) {
+            throw new EmptyContentForCommandException();
+        } catch (InvalidIndexException e) {
+            Ui.printInvalidIndexMessage();
+        } catch (EmptyArgumentException e) {
+            Ui.printEmptyArgumentMessage();
+        } catch (InvalidDatetimeException e) {
+            Ui.printInvalidDatetimeMessage();
         }
         return returnCommand;
     }

@@ -1,6 +1,8 @@
 package duke.commands;
 
 import duke.Ui;
+import duke.exceptions.EmptyArgumentException;
+import duke.exceptions.InvalidIndexException;
 import duke.tasks.TaskList;
 
 
@@ -9,29 +11,37 @@ import duke.tasks.TaskList;
  */
 public class SetTaskDoneCommand extends Command{
     TaskList tasks;
-    int taskIndex;
+    int taskId;
 
     /**
      * Constructs new SetTaskDoneCommand object.
      * @param tasks task list to manipulate
-     * @param taskIndex index of element to set (starting from 1)
      */
-    public SetTaskDoneCommand(TaskList tasks, int taskIndex) {
+    public SetTaskDoneCommand(TaskList tasks, String taskId) throws EmptyArgumentException, InvalidIndexException{
+        if (taskId.isEmpty() || taskId == null) {
+            throw new EmptyArgumentException();
+        }
+        try {
+            this.taskId = Integer.parseInt(taskId);
+        } catch (Exception e) {
+            throw new InvalidIndexException();
+        }
         this.tasks = tasks;
-        this.taskIndex = taskIndex;
     }
 
     /**
      * Executes the command.
-     */
+	 */
     @Override
-    public void execute() {
+    public int execute() {
         try {
-            this.tasks.setTaskDone(taskIndex - 1);
+            this.tasks.setTaskDone(taskId - 1);
         } catch (IndexOutOfBoundsException e) {
             System.out.println(Ui.SEPARATOR);
-            System.out.printf("Task %d is not in the list.\n", this.taskIndex);
+            System.out.printf("Task %d is not in the list.\n", this.taskId);
             System.out.println(Ui.SEPARATOR);
+            return 0;
         }
+        return 1;
     }
 }

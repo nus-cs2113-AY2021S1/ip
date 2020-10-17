@@ -11,10 +11,12 @@ public class ExitCommand extends Command{
     /**
      * Executes the exit command.
      * The program will be terminated.
-     */
+	 * @return
+	 */
     @Override
-    public void execute() {
+    public int execute() {
         Ui.sayGoodbye();
         System.exit(0);
+        return 1; // dummy return
     }
 }

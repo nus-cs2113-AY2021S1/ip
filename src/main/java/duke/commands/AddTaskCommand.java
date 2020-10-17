@@ -1,6 +1,6 @@
 package duke.commands;
 
-import duke.exceptions.EmptyContentForAddTaskCommandException;
+import duke.exceptions.EmptyContentForCommandException;
 import duke.tasks.Task;
 import duke.tasks.TaskList;
 import duke.Ui;
@@ -17,23 +17,25 @@ public class AddTaskCommand extends Command {
      * Constructs AddTaskCommand.
      * @param newTask the new task user created
      * @param tasks the task list to append the new task
-     * @throws EmptyContentForAddTaskCommandException if the task description is empty
+     * @throws EmptyContentForCommandException if the task description is empty
      */
-    public AddTaskCommand(Task newTask, TaskList tasks) throws EmptyContentForAddTaskCommandException {
+    public AddTaskCommand(Task newTask, TaskList tasks) throws EmptyContentForCommandException {
         this.newTask = newTask;
         this.tasks = tasks;
         if (this.newTask.getDescription().isEmpty() || this.newTask.getDescription() == null) {
-            throw new EmptyContentForAddTaskCommandException();
+            throw new EmptyContentForCommandException();
         }
     }
 
     /**
      * Executes task adding.
      * The successful message will be printed after successful adding.
+     * @return
      */
     @Override
-    public void execute() {
+    public int execute() {
         this.tasks.add(this.newTask);
         Ui.printSuccessfulAddedMessage(this.newTask);
+        return 1;
     }
 }

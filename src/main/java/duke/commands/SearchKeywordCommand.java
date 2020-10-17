@@ -27,9 +27,10 @@ public class SearchKeywordCommand extends Command {
 
 	/**
 	 * Prints all results line-by-line. The index matches with the one in original task list of duke.
+	 * @return
 	 */
 	@Override
-	public void execute() {
+	public int execute() {
 		Finder finder = new Finder(this.tasks);
 		Map<Integer, Task> results = finder.find(this.keyword);
 
@@ -39,5 +40,7 @@ public class SearchKeywordCommand extends Command {
 			System.out.printf("%d.%s\n", entry.getKey(), entry.getValue());
 		}
 		System.out.println(Ui.SEPARATOR);
+
+		return 1;
 	}
 }
