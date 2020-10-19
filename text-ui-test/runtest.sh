@@ -1,9 +1,12 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
-# create bin directory if it doesn't exist
-if [ ! -d "../bin" ]
+# This script is for testing Duck.class
+
+# Compile all classes
+if ! javac ../src/main/java/*.java
 then
-    mkdir ../bin
+  echo "********** BUILD FAILURE **********"
+  exit 1
 fi
 
 # delete output from previous run
@@ -12,22 +15,18 @@ then
     rm ACTUAL.TXT
 fi
 
-# compile the code into the bin folder, terminates if error occurred
-if ! javac -cp ../src -Xlint:none -d ../bin ../src/main/java/Duke.java
-then
-    echo "********** BUILD FAILURE **********"
-    exit 1
-fi
+# Run java program and feed the program with input.txt and record output to ACTUAL.txt
+java -classpath ../src/main/java Duke < input.txt > ACTUAL.txt
 
-# run the program, feed commands from input.txt file and redirect the output to the ACTUAL.TXT
-java -classpath ../bin Duke < input.txt > ACTUAL.TXT
+# Change encoding of ACTUAL.txt
+iconv -f ascii -t utf-8  ACTUAL.txt -o ACTUAL.txt
 
-# convert to UNIX format
-cp EXPECTED.TXT EXPECTED-UNIX.TXT
-dos2unix ACTUAL.TXT EXPECTED-UNIX.TXT
+# Remove white spaces from the files
+#tr -d " \t\n\r" < ACTUAL.txt > ACTUAL_WITHOUT_WHITESPACE.txt
+#tr -d " \t\n\r" < EXPECTED.txt > EXPECTED_WITHOUT_WHITESPACE.txt
 
-# compare the output to the expected output
-diff ACTUAL.TXT EXPECTED-UNIX.TXT
+diff ACTUAL.txt EXPECTED.txt
+
 if [ $? -eq 0 ]
 then
     echo "Test result: PASSED"
