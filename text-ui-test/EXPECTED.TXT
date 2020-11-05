@@ -1,7 +1,63 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+Hello! I'm Duke
+What can I do for you?
+OOPS!!! No such task exists in the list.
+OOPS!!! Looks like this is an invalid input.
+Please key in your input in the format:
+done 1
+OOPS!!! The description of a done cannot be empty.
+Please enter your command again!
+OOPS!!! No such task exists in the list.
+OOPS!!! Looks like this is an invalid input.
+Please key in your input in the format:
+delete 1
+OOPS!!! The description of a delete cannot be empty.
+Please enter your command again!
+OOPS!!! No task added yet.
+OOPS!!! The description of a todo cannot be empty.
+Please enter your command again!
+OOPS!!! The description of an event cannot be empty.
+Please enter your command again!
+OOPS!!! The description of a deadline cannot be empty.
+Please enter your command again!
+OOPS!!! The time of your event is invalid.
+Please enter your command again!
+OOPS!!! The time of your deadline is invalid.
+Please enter your command again!
+Got it. I've added this task:
+  [T][?] borrow book
+Now you have 1 task in the list.
+Got it. I've added this task:
+  [E][?] project meeting ( Mon 2-4pm)
+Now you have 2 tasks in the list.
+Got it. I've added this task:
+  [D][?] return book ( Sunday)
+Now you have 3 tasks in the list.
+Here are the tasks in your list:
+1.[T][?] borrow book
+2.[E][?] project meeting ( Mon 2-4pm)
+3.[D][?] return book ( Sunday)
+Nice! I've marked this task as done:
+[T][?] borrow book
+Nice! I've marked this task as done:
+[E][?] project meeting ( Mon 2-4pm)
+Nice! I've marked this task as done:
+[D][?] return book ( Sunday)
+OOPS!!! Looks like this task is done.
+Please try another task.
+Here are the tasks in your list:
+1.[T][?] borrow book
+2.[E][?] project meeting ( Mon 2-4pm)
+3.[D][?] return book ( Sunday)
+Noted. I've removed this task:
+  [D][?] return book ( Sunday)
+Now you have 2 tasks in the list.
+Noted. I've removed this task:
+  [E][?] project meeting ( Mon 2-4pm)
+Now you have 1 task in the list.
+Noted. I've removed this task:
+  [T][?] borrow book
+Now you have 0 task in the list.
+OOPS!!! No such task exists in the list.
+OOPS!!! No task added yet.
+OOPS!! I'm sorry, but I don't know what that means :-(
+Bye! Hope to see you soon!
