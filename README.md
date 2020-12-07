@@ -1,26 +1,32 @@
-# Duke project template
+<h1 align="center">Duck</h1>
+<h3 align="center">Task manager app powered by JavaFX</h3>
+<p align="center"><em>Qin Wang</em>
+<p align="center"><img src="docs/ui.gif" width="100%"/></p>
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
 
-## Setting up in Intellij
+## About Duck
+Duck is a task manage system. 嘎嘎
+This application was written for CS2113T Software Engineering as part of its Individual Project. In this project, we
+are expected to learn more about SE principles and practices and apply them on a medium-sized Team Project.
 
-Prerequisites: JDK 11, update Intellij to the most recent version.
+<a name="quick-start"></a>
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project dialog first)
-1. Set up the correct JDK version, as follows:
-   1. Click `Configure` > `Structure for New Projects` and then `Project Settings` > `Project` > `Project SDK`
-   1. If JDK 11 is listed in the drop down, select it. If it is not, click `New...` and select the directory where you installed JDK 11
-   1. Click `OK`
-1. Import the project into Intellij as follows:
-   1. Click `Open or Import`.
-   1. Select the project directory, and click `OK`
-   1. If there are any further prompts, accept the defaults.
-1. After the importing is complete, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()`. If the setup is correct, you should see something like the below:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+## Quick Start
+
+*    Ensure that `Java 11` or above is installed in your Computer.
+1.   Download the latest `Duck.jar` [_here_](https://github.com/wangqinNick/ip/releases/download/v0.2/duck.jar).
+2.   Double click the jar file
+3.   Enter the correct `username` and `password` (default username is `duck` default password is `123`) ,
+     then press `ENTER` key (or the login button)
+     
+*    Please refer [_here_](https://wangqinnick.github.io/ip/) for more detailed user guide.
+
+  ![Alt Text](./docs/duck.jpg)
+  
+  
+  
+Wanna be a sponsor?
+     Ehhh... Next time!
+
+
+
