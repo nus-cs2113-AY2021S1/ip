@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="IP:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="944e3822-5dd0-44b9-b14a-06d2eb424e12" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/src/main/java/Task/DukeHelper/Ui.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Task/DukeHelper/Ui.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="branch-Level-7" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="1gV8BR1F83bop4irQVLgkm2aO3C" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="extract.method.default.visibility" value="private" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../tp" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="project.structure.last.edited" value="Artifacts" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+    <property name="settings.editor.selected.configurable" value="preferences.lookFeel" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveMembersDialog.RECENTS_KEY">
+      <recent name="Task.DukeHelper.Ui" />
+      <recent name="Task.DukeHelper.TaskList" />
+      <recent name="Task.DukeHelper.Parser" />
+      <recent name="Task.DukeHelper.Routine" />
+      <recent name="Task.DukeHelper.Storage" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Duke" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Task.Duke" />
+      <module name="IP" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Duke" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="944e3822-5dd0-44b9-b14a-06d2eb424e12" name="Default Changelist" comment="" />
+      <created>1598188264380</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1598188264380</updated>
+      <workItem from="1598188266130" duration="636000" />
+      <workItem from="1598226886695" duration="5805000" />
+      <workItem from="1598369271890" duration="558000" />
+      <workItem from="1598369903729" duration="8410000" />
+      <workItem from="1598421373378" duration="457000" />
+      <workItem from="1598506139238" duration="2438000" />
+      <workItem from="1598605542709" duration="785000" />
+      <workItem from="1598712367743" duration="12511000" />
+      <workItem from="1598750530206" duration="3690000" />
+      <workItem from="1598759412181" duration="1910000" />
+      <workItem from="1599109599322" duration="1324000" />
+      <workItem from="1599207067888" duration="790000" />
+      <workItem from="1599391289371" duration="5114000" />
+      <workItem from="1599453092990" duration="7089000" />
+      <workItem from="1599467401145" duration="595000" />
+      <workItem from="1599811324125" duration="605000" />
+      <workItem from="1599815190555" duration="718000" />
+      <workItem from="1600007752757" duration="1402000" />
+      <workItem from="1600014383503" duration="2716000" />
+      <workItem from="1600324998700" duration="596000" />
+      <workItem from="1600416008919" duration="40000" />
+      <workItem from="1600462448243" duration="15751000" />
+      <workItem from="1600522564317" duration="3446000" />
+      <workItem from="1600578613201" duration="5819000" />
+      <workItem from="1600757908053" duration="3810000" />
+      <workItem from="1600911870998" duration="4028000" />
+      <workItem from="1600927591157" duration="1850000" />
+      <workItem from="1600993481017" duration="6326000" />
+      <workItem from="1601017964407" duration="794000" />
+      <workItem from="1601024735157" duration="126000" />
+      <workItem from="1601115718355" duration="1082000" />
+      <workItem from="1601631864385" duration="1870000" />
+      <workItem from="1601737040579" duration="4508000" />
+    </task>
+    <task id="LOCAL-00001" summary="Level 3">
+      <created>1598227365775</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1598227365775</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Level 3">
+      <created>1598230036414</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1598230036414</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Level 3: Mark As Done">
+      <created>1598382901929</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1598382901929</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Level 3: Mark As Done">
+      <created>1598383531495</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1598383531495</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Level 3: Mark As Done">
+      <created>1598506748513</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1598506748513</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Level 3: Mark As Done">
+      <created>1598507395537</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1598507395537</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Level 3: Mark As Done">
+      <created>1598605559210</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1598605559210</updated>
+    </task>
+    <task id="LOCAL-00008" summary="A-CodingStandard">
+      <created>1598712528498</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1598712528498</updated>
+    </task>
+    <task id="LOCAL-00009" summary="A-CodingStandard">
+      <created>1598713236072</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1598713236072</updated>
+    </task>
+    <task id="LOCAL-00010" summary="A-CodingStandard">
+      <created>1598713374215</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1598713374215</updated>
+    </task>
+    <task id="LOCAL-00011" summary="A-CodingStandard">
+      <created>1598741654147</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1598741654147</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Level-4. ToDos, Events, Deadlines">
+      <created>1598742127010</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1598742127010</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Level-4. ToDos, Events, Deadlines">
+      <created>1598743026709</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1598743026709</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Level-4. ToDos, Events, Deadlines">
+      <created>1598747427816</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1598747427816</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Level-4. ToDos, Events, Deadlines">
+      <created>1598750545017</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1598750545017</updated>
+    </task>
+    <task id="LOCAL-00016" summary="Level-5. Handle Errors">
+      <created>1599459788322</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1599459788322</updated>
+    </task>
+    <task id="LOCAL-00017" summary="Level-7. Add create and read file method.">
+      <created>1600023915745</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1600023915745</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Level-7. Created new methods">
+      <created>1600025029138</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1600025029138</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Level-7. new passes methods for todo, event, deadline from saved files">
+      <created>1600025800880</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1600025800880</updated>
+    </task>
+    <task id="LOCAL-00020" summary="Level-7. add check isDone method for saved file">
+      <created>1600026670948</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1600026670948</updated>
+    </task>
+    <task id="LOCAL-00021" summary="Level-7. Add insert existing file to task method">
+      <created>1600028286104</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1600028286104</updated>
+    </task>
+    <task id="LOCAL-00022" summary="Level-7. fixed minor output issue">
+      <created>1600029220196</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1600029220196</updated>
+    </task>
+    <task id="LOCAL-00023" summary="Level-7. Renamed some variables">
+      <created>1600029388827</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1600029388827</updated>
+    </task>
+    <task id="LOCAL-00024" summary="Level-7. Reformatted with ArrayList for better writing file method">
+      <created>1600031331099</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1600031331099</updated>
+    </task>
+    <task id="LOCAL-00025" summary="Level-7. Added the finished create method">
+      <created>1600032575545</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1600032575545</updated>
+    </task>
+    <task id="LOCAL-00026" summary="Level-7. Made updatable">
+      <created>1600033193234</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1600033193234</updated>
+    </task>
+    <task id="LOCAL-00027" summary="Level-7. Add checking method isTaskDone for each task in saved files">
+      <created>1600033717561</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1600033717561</updated>
+    </task>
+    <task id="LOCAL-00028" summary="Level-7. Added newly added task message method">
+      <created>1600034518205</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1600034518205</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Level-7. Add import class">
+      <created>1600034753755</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1600034753755</updated>
+    </task>
+    <task id="LOCAL-00030" summary="Level-7. Hardcoded paths">
+      <created>1600034925563</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1600034925563</updated>
+    </task>
+    <task id="LOCAL-00031" summary="Level-7. Introduced new private path variable and implemented relative path">
+      <created>1600035574759</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1600035574759</updated>
+    </task>
+    <task id="LOCAL-00032" summary="Level-7. Added some comments in methods">
+      <created>1600035746661</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1600035746661</updated>
+    </task>
+    <task id="LOCAL-00033" summary="Level-7. Added isFolderExisted method">
+      <created>1600038329175</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1600038329175</updated>
+    </task>
+    <task id="LOCAL-00034" summary="Level-7. Added isFolderExisted method">
+      <created>1600038927160</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1600038927160</updated>
+    </task>
+    <task id="LOCAL-00035" summary="Level-7. Merged All increments">
+      <created>1600040324311</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1600040324311</updated>
+    </task>
+    <task id="LOCAL-00036" summary="A-Jar. Created A JAR file">
+      <created>1600042113211</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1600042113211</updated>
+    </task>
+    <task id="LOCAL-00037" summary="A-MoreOOP.">
+      <created>1600479735302</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1600479735302</updated>
+    </task>
+    <task id="LOCAL-00038" summary="Level-8. Add convertDate and convertTime methods">
+      <created>1600529007342</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1600529007342</updated>
+    </task>
+    <option name="localTasksCounter" value="39" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="Level 3: Mark As Done" />
+    <MESSAGE value="A-CodingStandard" />
+    <MESSAGE value="Level-4. ToDos, Events, Deadlines" />
+    <MESSAGE value="Level-5. Handle Errors" />
+    <MESSAGE value="Level-7. Add create and read file method." />
+    <MESSAGE value="Level-7. Created new methods" />
+    <MESSAGE value="Level-7. new passes methods for todo, event, deadline from saved files" />
+    <MESSAGE value="Level-7. add check isDone method for saved file" />
+    <MESSAGE value="Level-7. Add insert existing file to task method" />
+    <MESSAGE value="Level-7. fixed minor output issue" />
+    <MESSAGE value="Level-7. Renamed some variables" />
+    <MESSAGE value="Level-7. Reformatted with ArrayList for better writing file method" />
+    <MESSAGE value="Level-7. Added the finished create method" />
+    <MESSAGE value="Level-7. Made updatable" />
+    <MESSAGE value="Level-7. Add checking method isTaskDone for each task in saved files" />
+    <MESSAGE value="Level-7. Added newly added task message method" />
+    <MESSAGE value="Level-7. Add import class" />
+    <MESSAGE value="Level-7. Hardcoded paths" />
+    <MESSAGE value="Level-7. Introduced new private path variable and implemented relative path" />
+    <MESSAGE value="Level-7. Added some comments in methods" />
+    <MESSAGE value="Level-7. Added isFolderExisted method" />
+    <MESSAGE value="Level-7. Merged All increments" />
+    <MESSAGE value="A-Jar. Created A JAR file" />
+    <MESSAGE value="A-MoreOOP." />
+    <MESSAGE value="Level-8. Add convertDate and convertTime methods" />
+    <option name="LAST_COMMIT_MESSAGE" value="Level-8. Add convertDate and convertTime methods" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="552" y="183" width="816" height="729" key="#Intentions" timestamp="1600031249572">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="552" y="183" width="816" height="729" key="#Intentions/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600031249572" />
+    <state x="414" y="180" width="1092" height="714" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1598381398657">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="414" y="180" width="1092" height="714" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598381398657" />
+    <state x="722" y="226" key="#com.intellij.ide.util.MemberChooser" timestamp="1598738377420">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="722" y="226" key="#com.intellij.ide.util.MemberChooser/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598738377420" />
+    <state x="689" y="327" key="#com.intellij.ide.util.TreeClassChooserDialog" timestamp="1600999555936">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="689" y="327" key="#com.intellij.ide.util.TreeClassChooserDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600999555936" />
+    <state x="640" y="261" key="#com.intellij.openapi.updateSettings.impl.PluginUpdateInfoDialog" timestamp="1598369548204">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="640" y="261" key="#com.intellij.openapi.updateSettings.impl.PluginUpdateInfoDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598369548204" />
+    <state x="671" y="236" key="#com.intellij.refactoring.move.moveMembers.MoveMembersDialog" timestamp="1600999557382">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="671" y="236" key="#com.intellij.refactoring.move.moveMembers.MoveMembersDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600999557382" />
+    <state x="690" y="272" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1600466896008">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="690" y="272" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600466896008" />
+    <state x="585" y="93" key="CommitChangelistDialog2" timestamp="1600529006492">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="585" y="93" key="CommitChangelistDialog2/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600529006492" />
+    <state x="740" y="280" key="FileChooserDialogImpl" timestamp="1600846590196">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="740" y="280" key="FileChooserDialogImpl/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600846590196" />
+    <state width="1877" height="236" key="GridCell.Tab.0.bottom" timestamp="1601749673514">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="236" key="GridCell.Tab.0.bottom/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1601749673514" />
+    <state width="1877" height="435" key="GridCell.Tab.0.bottom/0.0.1920.1050/1920.3.1920.1050@1920.3.1920.1050" timestamp="1600922237784" />
+    <state width="1877" height="236" key="GridCell.Tab.0.center" timestamp="1601749673514">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="236" key="GridCell.Tab.0.center/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1601749673514" />
+    <state width="1877" height="435" key="GridCell.Tab.0.center/0.0.1920.1050/1920.3.1920.1050@1920.3.1920.1050" timestamp="1600922237784" />
+    <state width="1877" height="236" key="GridCell.Tab.0.left" timestamp="1601749673514">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="236" key="GridCell.Tab.0.left/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1601749673514" />
+    <state width="1877" height="435" key="GridCell.Tab.0.left/0.0.1920.1050/1920.3.1920.1050@1920.3.1920.1050" timestamp="1600922237784" />
+    <state width="1877" height="236" key="GridCell.Tab.0.right" timestamp="1601749673514">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="236" key="GridCell.Tab.0.right/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1601749673514" />
+    <state width="1877" height="435" key="GridCell.Tab.0.right/0.0.1920.1050/1920.3.1920.1050@1920.3.1920.1050" timestamp="1600922237784" />
+    <state width="1877" height="352" key="GridCell.Tab.1.bottom" timestamp="1598383858166">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="352" key="GridCell.Tab.1.bottom/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598383858166" />
+    <state width="1877" height="352" key="GridCell.Tab.1.center" timestamp="1598383858166">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="352" key="GridCell.Tab.1.center/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598383858166" />
+    <state width="1877" height="352" key="GridCell.Tab.1.left" timestamp="1598383858166">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="352" key="GridCell.Tab.1.left/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598383858166" />
+    <state width="1877" height="352" key="GridCell.Tab.1.right" timestamp="1598383858166">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state width="1877" height="352" key="GridCell.Tab.1.right/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598383858166" />
+    <state x="184" y="87" key="MergeDialog" timestamp="1598383480488">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="184" y="87" key="MergeDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598383480488" />
+    <state x="598" y="286" key="MultipleFileMergeDialog" timestamp="1598383480496">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="598" y="286" key="MultipleFileMergeDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598383480496" />
+    <state x="775" y="459" key="ReplaceDuplicatesPrompt" timestamp="1600473193360">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="775" y="459" key="ReplaceDuplicatesPrompt/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600473193360" />
+    <state x="749" y="245" key="RollbackChangesDialog" timestamp="1600584274052">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="749" y="245" key="RollbackChangesDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600584274052" />
+    <state x="461" y="170" key="SettingsEditor" timestamp="1600040658458">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="461" y="170" key="SettingsEditor/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600040658458" />
+    <state x="552" y="258" key="Vcs.Push.Dialog.v2" timestamp="1600479741708">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="552" y="258" key="Vcs.Push.Dialog.v2/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600479741708" />
+    <state x="777" y="439" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1599462155197">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="777" y="439" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1599462155197" />
+    <state x="499" y="261" width="922" height="629" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1600037529802">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="499" y="261" width="922" height="629" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600037529802" />
+    <state x="1165" y="298" key="extract.method.dialog" timestamp="1600474842881">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="1165" y="298" key="extract.method.dialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1600474842881" />
+    <state x="774" y="369" key="git4idea.ui.GitTagDialog" timestamp="1598605714401">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="774" y="369" key="git4idea.ui.GitTagDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598605714401" />
+    <state x="551" y="145" key="new project wizard" timestamp="1599207080551">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="551" y="145" key="new project wizard/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1599207080551" />
+    <state x="660" y="272" key="refactoring.ChangeSignatureDialog" timestamp="1598751770239">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="660" y="272" key="refactoring.ChangeSignatureDialog/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1598751770239" />
+    <state x="623" y="227" width="672" height="678" key="search.everywhere.popup" timestamp="1601008080263">
+      <screen x="0" y="0" width="1920" height="1050" />
+    </state>
+    <state x="623" y="227" width="672" height="678" key="search.everywhere.popup/0.0.1920.1050/1920.3.1920.1050@0.0.1920.1050" timestamp="1601008080263" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.nio.file.NoSuchFileException" package="java.nio.file" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
