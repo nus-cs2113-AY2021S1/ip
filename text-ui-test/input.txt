@@ -1,0 +1,10 @@
+event CS2113 Tutorial /at 2020-10-01 13:00
+deadline complete ip /by Friday
+todo read Java coding standards
+list
+done 3
+list
+delete 1
+list
+find read
+bye
