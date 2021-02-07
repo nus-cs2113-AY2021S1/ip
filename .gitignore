@@ -15,3 +15,7 @@ bin/
 
 /text-ui-test/ACTUAL.txt
 text-ui-test/EXPECTED-UNIX.TXT
+
+/walter.txt
+/artifacts/ip_jar/walter.jar
+/artifacts/ip_jar/walter.txt
