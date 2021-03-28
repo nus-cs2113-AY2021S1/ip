@@ -1,2 +1,3 @@
-[T][✘]eat beans
+[T][✓]eat beans
 [E][✘]eat apples (at: 090620 10am)
+[T][✘]fdsf
