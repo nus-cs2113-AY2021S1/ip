@@ -1,5 +1,5 @@
 # Duke project template
-
+![here](Architecture Diagram.PNG)
 This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
 
 ## Setting up in Intellij
@@ -24,3 +24,7 @@ Prerequisites: JDK 11, update Intellij to the most recent version.
    | |_| | |_| |   <  __/
    |____/ \__,_|_|\_\___|
    ```
+<!--stackedit_data:
+eyJoaXN0b3J5IjpbLTU4MTI2MjQ2MiwtMTMzMDMyMDk3NSw5OT
+QwMzU1NjgsLTU4MTI2MjQ2MiwtNzQ2NjIzMTE0XX0=
+-->
