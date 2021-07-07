@@ -1,7 +1,16 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+Hello! I'm Duke
+What can I do for you?
+There you go I've added it to the list
+[T][✘] finish work
+There you go I've added it to the list
+[D][✘] cut hair (by: tonight)
+There you go I've added it to the list
+[D][✘] orientation (at: 27th aug 2-4pm)
+Here is your List of Tasks: 
+1. [T][✘] finish work
+2. [D][✘] cut hair (by: tonight)
+3. [D][✘] orientation (at: 27th aug 2-4pm)
+Now you have 3 Tasks in the list
+Good Job completing your task! I have marked it as done.
+[T][✓] finish work
+Bye. Hope to see you again soon!
