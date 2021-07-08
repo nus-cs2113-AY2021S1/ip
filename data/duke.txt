@@ -1,0 +1,4 @@
+[D][X] math exam (by: Oct 15 2020 10:30)
+[D][X] CS exam (by: Oct 18 2020 15:00)
+[E][X] exam review session (at: Oct 01 2020 08:00)
+[T][X] class

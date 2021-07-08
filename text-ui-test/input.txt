@@ -1,0 +1,9 @@
+clear
+deadline ddl /by Jan 1 2020 18:00
+event test /at Oct 13 2020 0
+list date desc
+done 1
+list date asc
+undone 2
+list
+bye
