@@ -1,0 +1,14 @@
+deadline /name frogs /time 2020-10-09-2000
+event /name happy /time 2020-09-30-2359
+todo /name sloppy /time 2020-09-30-2359
+event /name sad /time 2030-09-30-0800
+
+delete /number 3
+done /number 4
+
+save /name saving
+load /name loading
+
+list-by-date /time 2020-09-30-0800
+
+find /name frogs
