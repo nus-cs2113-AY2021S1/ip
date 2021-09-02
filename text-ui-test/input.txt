@@ -1,0 +1,12 @@
+todo read books
+todo
+deadline return the book /by 2020-09-22 18:00
+deadline
+event things /at 2020-09-22 18:00-19:00
+event project meeting
+test invalid command
+deadline submit the code /by 2020-9-20 18:00
+event project meeting /at 2020-10-02
+done 2
+list
+bye

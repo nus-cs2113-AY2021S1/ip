@@ -1,26 +1,62 @@
-# Duke project template
+# User Guide
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+DUKE is a desktop app allows users to record tasks to schedule their work better. The task list will be stored under the same file path as the executable file.
 
-## Setting up in Intellij
+## Quick Start
 
-Prerequisites: JDK 11, update Intellij to the most recent version.
+1. Ensure you have Java 11 or above installed in your Computer.
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project dialog first)
-1. Set up the correct JDK version, as follows:
-   1. Click `Configure` > `Structure for New Projects` and then `Project Settings` > `Project` > `Project SDK`
-   1. If JDK 11 is listed in the drop down, select it. If it is not, click `New...` and select the directory where you installed JDK 11
-   1. Click `OK`
-1. Import the project into Intellij as follows:
-   1. Click `Open or Import`.
-   1. Select the project directory, and click `OK`
-   1. If there are any further prompts, accept the defaults.
-1. After the importing is complete, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()`. If the setup is correct, you should see something like the below:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+2. Download the latest DUKE.jar from [here](https://github.com/judowha/ip/releases/tag/A-Release).
+
+3. Copy the file to the folder you want to use as the home folder for your DUKE.
+
+## Features:
+
+* ##### View Help: `help`
+    Show a help message which will explain all commands in detail.  
+    Format: `help`  
+    
+* ##### Add a ToDO task: `todo`
+    Add a task which you want to do but has no specific date or time.  
+    Format: `todo TASK`  
+    Example:`todo read a book`
+  
+* ##### Add a Deadline task: `deadline`
+    Add a task which need to be done before the deadline. Deadline tasks will be indicated by `[D]` in the task list.  
+    Format: `deadline TASK /by  YYYY-MM-DD  HOUR:MINUTE`  
+    * the '/' is needed to indicate that the following parts include date and time  
+    * the format of date and time is not flexible  
+    Example: `deadline return the book /by 2020-10-01 19:00`
+
+* ##### Add an Event task: `event`
+    Add a task which need to be done in a specific duration.  
+    Format: `event TASK /at  YYYY-MM-DD  STARTHOUR:STARTMINUTE-ENDHOUR:ENDMINUTE`  
+    * the '/' is needed to indicate that the following parts include date and time  
+    * the format of date and time is not flexible  
+    Example: `event return the book /by 2020-10-01 19:00-20:00`
+    
+* #### Mark a task as done: `done`
+    Mark a task as done when the task is completed.  
+    Format: `done INDEX`      
+    Example: `done 1`  
+
+* #### Delete a task: `delete`
+    Delete a task when you want to remove it from the task list.  
+    Format: `delete INDEX`     
+    Example: `delete 1`  
+    
+* #### Find a task: `find`
+    Find a task in the list.  
+    Format: `find KEYWORDS`  
+    Example: `find book`  
+    
+##Command Summary
+Action |Format
+------ |------
+help| `help`
+add todo task| `todo TASK`
+add deadline task| `deadline TASK /by  YYYY-MM-DD  HOUR:MINUTE`
+add event task| `event TASK /at  YYYY-MM-DD  STARTHOUR:STARTMINUTE-ENDHOUR:ENDMINUTE`
+done | `done INDEX`
+delete | `delete INDEX`
+find | `find KEYWORDS`
