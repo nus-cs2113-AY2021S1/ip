@@ -1,0 +1,7 @@
+todo say hi
+deadline hwk /by 2020-11-20
+event party /at home
+done 3
+find party
+date /by 2020-11-20
+delete 3
