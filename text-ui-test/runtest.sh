@@ -13,7 +13,13 @@ then
 fi
 
 # compile the code into the bin folder, terminates if error occurred
-if ! javac -cp ../src -Xlint:none -d ../bin ../src/main/java/Duke.java
+if  ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/Duke.java ||
+    ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/tasks/Task.java ||
+    ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/tasks/Deadline.java ||
+    ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/tasks/Event.java ||
+    ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/formats/Validity.java ||
+    ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/tasks/Todo.java ||
+    ! javac -cp ../src/main/java -Xlint:none -d ../bin ../src/main/java/formats/TaskFormatException.java
 then
     echo "********** BUILD FAILURE **********"
     exit 1

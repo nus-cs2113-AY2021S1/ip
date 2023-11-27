@@ -7,7 +7,17 @@ REM delete output from previous run
 del ACTUAL.TXT
 
 REM compile the code into the bin folder
-javac  -cp ..\src -Xlint:none -d ..\bin ..\src\main\java\Duke.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\Duke.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\tasks\Task.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\tasks\Deadline.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\tasks\Event.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\tasks\Todo.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\userInterface\Storage.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\userInterface\Ui.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\formats\Validity.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\formats\TaskFormatException.java
+javac -cp ..\src\main\java -Xlint:none -d ..\bin ..\src\main\java\formats\DateAndTime.java
+
 IF ERRORLEVEL 1 (
     echo ********** BUILD FAILURE **********
     exit /b 1
