@@ -1,0 +1,14 @@
+testing
+list
+todo testing1
+deadline testing2 /by now
+event testing3 /at later
+list
+find testing1
+find legend of the sky
+done 6
+delete 6
+delete 5
+delete 4
+list
+bye

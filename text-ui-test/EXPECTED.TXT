@@ -1,7 +1,47 @@
 Hello from
- ____        _        
-|  _ \ _   _| | _____ 
+ ____        _
+|  _ \ _   _| | _____
 | | | | | | | |/ / _ \
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+Hello! I'm Duke!
+What can I do for you?
+
+Invalid command.
+Here are the tasks in your list:
+1.[T][✘] some task1
+2.[D][✓] some task2 (by: tuesday)
+3.[E][✓] some task3 (at: sunday night)
+Got it. I've added this task:
+	[T][✘] testing1
+Now you have 4 tasks in the list.
+Got it. I've added this task:
+	[D][✘] testing2 (by: now)
+Now you have 5 tasks in the list.
+Got it. I've added this task:
+	[E][✘] testing3 (at: later)
+Now you have 6 tasks in the list.
+Here are the tasks in your list:
+1.[T][✘] some task1
+2.[D][✓] some task2 (by: tuesday)
+3.[E][✓] some task3 (at: sunday night)
+4.[T][✘] testing1
+5.[D][✘] testing2 (by: now)
+6.[E][✘] testing3 (at: later)
+Here are the matching tasks in your list:
+1.[T][✘] testing1
+No matching tasks found.
+Nice! I've marked this task as done:
+	[E][✓] testing3 (at: later)
+Noted. I've removed this task:
+	[E][✓] testing3 (at: later)
+Noted. I've removed this task:
+	[D][✘] testing2 (by: now)
+Noted. I've removed this task:
+	[T][✘] testing1
+Here are the tasks in your list:
+1.[T][✘] some task1
+2.[D][✓] some task2 (by: tuesday)
+3.[E][✓] some task3 (at: sunday night)
+Bye. Hope to see you again soon!

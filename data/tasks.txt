@@ -1,0 +1,4 @@
+E | true | hellotest3 | night
+T | false | moretest
+T | false | testafteroop
+D | true | tell me how u feel | tonight
