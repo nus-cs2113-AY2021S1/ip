@@ -1,0 +1,41 @@
+todo exercise
+deadline sign up class /by June 7th
+event conference /at June 8th
+done 1
+done 2
+done 3
+find exercise
+find class
+find conference
+delete 3
+delete 2
+delete 1
+list
+todo
+todo
+event
+event
+event /at 1pm
+event /by 1pm
+event presentation /by 1pm
+deadline
+deadline
+deadline /by 1pm
+deadline /at 1pm
+deadline homework /at 1pm
+delete
+delete
+delete 5
+done
+done
+blah
+done 5
+deadline homework /by 2020-1-1 1300
+deadline homework /by 2020-2-2
+event presentation /at 2020-3-3 1300
+event presentation /at 2020-4-4
+delete 1
+delete 1
+delete 1
+delete 1
+bye
