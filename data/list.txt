@@ -1,0 +1,5 @@
+T | 0 | wje
+D | 1 | w | 20190202 1200
+E | 0 | jsbjd | 20201111 1111
+T | 0 | is this real or not
+D | 0 | real shit | 20190202 1200
