@@ -1,0 +1,27 @@
+todo finish presentation
+deadline submit lab report /by 2020-10-10 23:59
+list
+event party /at 2020-09-08 20:00
+list
+done 1
+done 2
+list
+done 3
+list
+deadline
+deadline do ip
+deadline /by 2020-10-05
+event
+event party
+event /at 2020-08-08
+random-command
+todo buy detergent
+todo finish up orbital poster
+event supper /at 2020-10-02 10:00
+list
+delete 3
+delete 2
+list
+delete 100
+done 101
+bye

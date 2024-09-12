@@ -5,3 +5,79 @@ Hello from
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+Hello! I'm Duke
+What can I do for you?
+You have no deadlines or events today!
+____________________________________________________________
+>> Added: [T] ✘ finish presentation
+____________________________________________________________
+>> Added: [D] ✘ submit lab report (by: 2020-10-10 23:59)
+____________________________________________________________
+>> 1. [T] ✘ finish presentation
+2. [D] ✘ submit lab report (by: 2020-10-10 23:59)
+____________________________________________________________
+>> Added: [E] ✘ party (at: 2020-09-08 20:00)
+____________________________________________________________
+>> 1. [T] ✘ finish presentation
+2. [D] ✘ submit lab report (by: 2020-10-10 23:59)
+3. [E] ✘ party (at: 2020-09-08 20:00)
+____________________________________________________________
+>> Ok! "finish presentation" is marked as done!
+____________________________________________________________
+>> Ok! "submit lab report" is marked as done!
+____________________________________________________________
+>> 1. [T] ✓ finish presentation
+2. [D] ✓ submit lab report (by: 2020-10-10 23:59)
+3. [E] ✘ party (at: 2020-09-08 20:00)
+____________________________________________________________
+>> Ok! "party" is marked as done!
+____________________________________________________________
+>> 1. [T] ✓ finish presentation
+2. [D] ✓ submit lab report (by: 2020-10-10 23:59)
+3. [E] ✓ party (at: 2020-09-08 20:00)
+____________________________________________________________
+>> ERROR: The description of a deadline cannot be empty.
+____________________________________________________________
+>> ERROR: Please provide /by
+____________________________________________________________
+>> ERROR: The description of a deadline cannot be empty.
+____________________________________________________________
+>> ERROR: The description of a event cannot be empty.
+____________________________________________________________
+>> ERROR: Please provide /at
+____________________________________________________________
+>> ERROR: The description of a event cannot be empty.
+____________________________________________________________
+>> Hmm, I'm not sure what that means...
+____________________________________________________________
+>> Added: [T] ✘ buy detergent
+____________________________________________________________
+>> Added: [T] ✘ finish up orbital poster
+____________________________________________________________
+>> Added: [E] ✘ supper (at: 2020-10-02 10:00)
+____________________________________________________________
+>> 1. [T] ✓ finish presentation
+2. [D] ✓ submit lab report (by: 2020-10-10 23:59)
+3. [E] ✓ party (at: 2020-09-08 20:00)
+4. [T] ✘ buy detergent
+5. [T] ✘ finish up orbital poster
+6. [E] ✘ supper (at: 2020-10-02 10:00)
+____________________________________________________________
+>> Ok! I have deleted this task:
+[E] ✓ party (at: 2020-09-08 20:00)
+You now have 5 task(s) left.
+____________________________________________________________
+>> Ok! I have deleted this task:
+[D] ✓ submit lab report (by: 2020-10-10 23:59)
+You now have 4 task(s) left.
+____________________________________________________________
+>> 1. [T] ✓ finish presentation
+2. [T] ✘ buy detergent
+3. [T] ✘ finish up orbital poster
+4. [E] ✘ supper (at: 2020-10-02 10:00)
+____________________________________________________________
+>> ERROR: Index for task number should be within the range from 1 to 4
+____________________________________________________________
+>> ERROR: Index for task number should be within the range from 1 to 4
+____________________________________________________________
+>> Good bye!
