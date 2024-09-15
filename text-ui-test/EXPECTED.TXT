@@ -1,7 +1,215 @@
-Hello from
+(No previously loaded task from duke.txt)
  ____        _        
 |  _ \ _   _| | _____ 
 | | | | | | | |/ / _ \
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+    ____________________________________________________________
+    Hello! I'm Duke.
+    What can I do for you?
+    ____________________________________________________________
+
+    ____________________________________________________________
+    There is currently no task.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Got it. I've added this task:
+      [T][✘] CS2113T revision
+    Now you have 1 task(s) in the list.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Got it. I've added this task:
+      [D][✘] CS2113T assignment (by: Oct 2 2020 23:59)
+    Now you have 2 task(s) in the list.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Got it. I've added this task:
+      [E][✘] project meeting (at: Oct 1 2020 17:00)
+    Now you have 3 task(s) in the list.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The task already exists.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The description of todo cannot be empty.
+    todo: Adds a todo task.
+      Parameters: TASK_DESCRIPTION
+      Example: todo CS2113T revision
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The description of deadline cannot be empty.
+    deadline: Adds a deadline task.
+      Parameters: TASK_DESCRIPTION /by DATE(YYYY-MM-DD) TIME(HH:mm)
+      Example: deadline CS2113T assignment /by 2020-10-02 23:59
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The description of event cannot be empty.
+    event: Adds an event task.
+      Parameters: TASK_DESCRIPTION /at DATE(YYYY-MM-DD) TIME(HH:mm)
+      Example: event project meeting /at 2020-10-02 17:00
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! There should be no description after list.
+    list: Display all tasks entered by user.
+      Example: list
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Here are the task(s) in your list:
+    1.[T][✘] CS2113T revision
+    2.[D][✘] CS2113T assignment (by: Oct 2 2020 23:59)
+    3.[E][✘] project meeting (at: Oct 1 2020 17:00)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The due date cannot be missing.
+    due: Lists deadlines and events due.
+     Parameters: DUE_DATE(YYYY-MM-DD)
+     Example: due 2020-10-02
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The due date specified is in a wrong format.
+    due: Lists deadlines and events due.
+     Parameters: DUE_DATE(YYYY-MM-DD)
+     Example: due 2020-10-02
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The due date specified is in a wrong format.
+    due: Lists deadlines and events due.
+     Parameters: DUE_DATE(YYYY-MM-DD)
+     Example: due 2020-10-02
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Here are the tasks due:
+    1.[D][✘] CS2113T assignment (by: Oct 2 2020 23:59)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The keyword for find is missing.
+    find: Finds tasks containing related keyword.
+      Parameters: KEYWORD [MORE_KEYWORDS]
+      Example: find book
+    ____________________________________________________________
+
+    ____________________________________________________________
+    There are no task(s) which match the given keyword.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Here are the matching task(s) in your list:
+    1.[T][✘] CS2113T revision
+    2.[D][✘] CS2113T assignment (by: Oct 2 2020 23:59)
+    3.[E][✘] project meeting (at: Oct 1 2020 17:00)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! This command is invalid, please try again.
+    list: Display all tasks entered by user.
+      Example: list
+    todo: Adds a todo task.
+      Parameters: TASK_DESCRIPTION
+      Example: todo CS2113T revision
+    deadline: Adds a deadline task.
+      Parameters: TASK_DESCRIPTION /by DATE(YYYY-MM-DD) TIME(HH:mm)
+      Example: deadline CS2113T assignment /by 2020-10-02 23:59
+    event: Adds an event task.
+      Parameters: TASK_DESCRIPTION /at DATE(YYYY-MM-DD) TIME(HH:mm)
+      Example: event project meeting /at 2020-10-02 17:00
+    delete: Deletes a task from the list.
+      Parameters: INDEX_OF_TASK_TO_DELETE
+      Example: delete 2
+    done: Marks a completed task as done.
+      Parameters: INDEX_OF_COMPLETED_TASK
+      Example: done 2
+    find: Finds tasks containing related keyword.
+      Parameters: KEYWORD [MORE_KEYWORDS]
+      Example: find book
+    due: Lists deadlines and events due.
+     Parameters: DUE_DATE(YYYY-MM-DD)
+     Example: due 2020-10-02
+    bye: Exits the program.
+      Example: bye
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The index for a task is missing.
+    done: Marks a completed task as done.
+      Parameters: INDEX_OF_COMPLETED_TASK
+      Example: done 2
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! This task is not found.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The index provided must be an integer.
+    done: Marks a completed task as done.
+      Parameters: INDEX_OF_COMPLETED_TASK
+      Example: done 2
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Nice! I've marked this task as done:
+      [D][✓] CS2113T assignment (by: Oct 2 2020 23:59)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Nice! I've marked this task as done:
+      [E][✓] project meeting (at: Oct 1 2020 17:00)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Here are the task(s) in your list:
+    1.[T][✘] CS2113T revision
+    2.[D][✓] CS2113T assignment (by: Oct 2 2020 23:59)
+    3.[E][✓] project meeting (at: Oct 1 2020 17:00)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The index for a task is missing.
+    delete: Deletes a task from the list.
+      Parameters: INDEX_OF_TASK_TO_DELETE
+      Example: delete 2
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! This task is not found.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Oh no! The index provided must be an integer.
+    delete: Deletes a task from the list.
+      Parameters: INDEX_OF_TASK_TO_DELETE
+      Example: delete 2
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Noted. I've removed this task:
+     [D][✓] CS2113T assignment (by: Oct 2 2020 23:59)
+    Now you have 2 task(s) in the list.
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Here are the task(s) in your list:
+    1.[T][✘] CS2113T revision
+    2.[E][✓] project meeting (at: Oct 1 2020 17:00)
+    ____________________________________________________________
+
+    ____________________________________________________________
+    Bye. Hope to see you again soon!
+    ____________________________________________________________
+
+(Changes have been saved to duke.txt)
