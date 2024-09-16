@@ -1,0 +1,63 @@
+todo read book
+done 1
+deadline return book /by June 6th
+event project meeting /at Aug 6th 2-4pm
+todo join sports club
+list
+done 4
+todo borrow book
+deadline return book /by Sunday
+event project meeting /at Mon 2-4pm
+deadline do homework /by no idea :p
+list
+done 6
+done 7
+list
+wrong command
+todo
+event
+event /at
+event /at Fri 2pm
+event testA /at
+deadline
+deadline /by
+deadline /by tmr 2pm
+deadline testB /by
+done
+done -1
+done 50
+done a
+list
+delete
+delete -1
+delete 50
+delete a
+delete 5
+delete 2
+list
+delete 1
+list
+find hi
+find why
+find homework
+find work
+find book
+find project
+find o
+find
+list
+deadline test parse date OK /by 2020-09-24 10pm
+deadline test parse date /by 2020-09-224 10pm
+deadline test parse date /by no Date 10pm
+event test parse date OK /at 2020-12-24 11pm
+event test parse date /at 2020-09-00
+event test parse date /at no Date
+list
+done 6
+done 9
+done 10
+list
+deadline test parse date OK /by 2020-10-10
+done 12
+delete 12
+bye
