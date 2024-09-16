@@ -5,3 +5,81 @@ Hello from
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+Hello! I'm Duke
+Importing data from previous record
+.
+.
+.
+.
+please wait :)
+-----------------------------------------------------------------------------
+Done loading past record onto your task list!
+Updating task status based on past record
+updating...
+.
+.
+.
+.
+Done updating! Please type "List" to check!
+-----------------------------------------------------------------------------
+Type [help] to view available commands!
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+☹ OOPS!!! I'm sorry, but I don't know what that means :-(
+-----------------------------------------------------------------------------
+Got it. I've added this task:
+  [T][✘] reading
+Number of available tasks stored in the list: 1
+-----------------------------------------------------------------------------
+Got it. I've added this task:
+  [T][✘] watching drama
+Number of available tasks stored in the list: 2
+-----------------------------------------------------------------------------
+☹ OOPS!!! Wrong input format. Please type HELP to see command examples
+-----------------------------------------------------------------------------
+☹ OOPS!!! Wrong input format. Please type HELP to see command examples
+-----------------------------------------------------------------------------
+1.[T][✘] reading
+2.[T][✘] watching drama
+-----------------------------------------------------------------------------
+Nice! I've marked this task as done:
+  [T][✓] reading
+-----------------------------------------------------------------------------
+Got it. I've removed this task:
+  [T][✘] watching drama
+Number of available tasks stored in the list: 1
+-----------------------------------------------------------------------------
+1.[T][✓] reading
+-----------------------------------------------------------------------------
+Got it. I've added this task:
+  [T][✘] againah?
+Number of available tasks stored in the list: 2
+-----------------------------------------------------------------------------
+file saved
+-----------------------------------------------------------------------------
+Got it. I've removed this task:
+  [T][✓] reading
+Number of available tasks stored in the list: 1
+-----------------------------------------------------------------------------
+Got it. I've removed this task:
+  [T][✘] againah?
+Number of available tasks stored in the list: 0
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+The list is empty
+-----------------------------------------------------------------------------
+file closed without saving as there is nothing to save!
+-----------------------------------------------------------------------------
+Bye. Hope to see you again soon!
+-----------------------------------------------------------------------------
+-----------------------------------------------------------------------------

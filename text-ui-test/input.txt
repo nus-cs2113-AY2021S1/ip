@@ -1,0 +1,21 @@
+list
+done
+delete
+asdhaksdhj
+todo reading
+todo watching drama
+event win toto/tmr
+deadline win toto/tmr
+list
+done 1
+delete 2
+list
+todo againah?
+save
+delete 1
+delete 1
+delete 1
+delete 1
+delete 1
+delete 1
+bye
