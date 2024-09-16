@@ -1,0 +1,21 @@
+todo Answer CS2113 tutorial questions
+list
+event CS2113 tutorial /at Wed 11am
+list
+deadline Submit TP direction on teammates /by 4 Sept
+list
+todo Complete code review
+list
+todo
+event
+deadline
+event /at 1
+deadline /by 2
+event Look at that /at
+deadline Look at this /by
+done 1
+done 2
+list
+done 9
+list
+bye
