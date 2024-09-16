@@ -1,0 +1,27 @@
+todo everything
+deadline submit increments /by tonight
+event party /at everyday
+list
+done 1
+list
+done 2
+done 3
+list
+delete 2
+list
+todo error tests
+done 4
+delete 5
+done
+delete
+todotaskwithnospace
+todo
+deadline
+deadline /by
+deadline test /by
+event
+event /at
+event /at sometime
+event phase 3 /by
+
+bye
