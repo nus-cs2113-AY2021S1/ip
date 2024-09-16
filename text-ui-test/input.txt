@@ -1,0 +1,10 @@
+todo borrow book
+todo buy food
+list
+deadline return book /by 2-02-2019 1800
+event project meeting /at 2-02-2019 2000
+find food
+done 2
+delete 2
+list
+bye
