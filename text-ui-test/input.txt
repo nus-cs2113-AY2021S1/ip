@@ -1,0 +1,54 @@
+list
+todo
+event
+deadline
+delete
+list
+todo Task 123456789 YEY
+list
+event CLASS for CS2113T /at 11 Sept 20
+list
+event CLASS for CS2113T /at 2020/09/19 10:10:10
+list
+deadline CS2113T iP /by 2359 Sunday
+list
+deadline CS2113T iP /by 2020/13/13 25:25:25
+deadline CS2113T iP FINAL /by 2020/09/15 0:13:17
+list
+todo nothing
+list
+done -1
+done 0
+done 100
+done 1
+list
+done 2
+list
+delete 1
+list
+delete 2
+list
+done 2
+list
+deadline Play Dota2 /by Tonight
+event Apple iOS 14 /at 15 Sept 2020
+event Tik-tok US Ban /at 2020/09/20 00:00:00
+event Yosemite explosion /at 2021/09/20 12:34:56
+deadline Aliens invasion /by 2021/09/20 13:20:40
+list
+done 3
+list
+schedule 2021/09/20
+deadline Time travel /by 2021/09/20 15:33:44
+done 6
+schedule 2021/09/20
+list
+deadline Aliens deciphering /by 2021/09/20 17:20:40
+list
+find Aliens
+find Apple
+event Apple iOS 16 /at 2022/09/21 10:10:13
+find Apple
+find Play
+list
+bye
