@@ -1,0 +1,19 @@
+todo
+deadline wrongcommand
+find
+event
+done
+delete
+wrongcommand
+done1
+delete1
+find no such keyword
+todo read book
+event project meeting /at July 6th 2-4pm
+deadline return book /by June 6th
+find book
+list
+done 3
+delete 2
+list
+bye
