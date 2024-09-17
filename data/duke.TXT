@@ -1,0 +1,8 @@
+
+T | 1 | read book
+E | 1 | project meeting | Aug 6th 2-4pm
+T | 1 | join sports club
+T | 1 | finish landry
+T | 0 | finish ip
+E | 1 | date | friday
+T | 0 | work
