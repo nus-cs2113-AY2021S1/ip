@@ -1,7 +1,294 @@
 Hello from
- ____        _        
-|  _ \ _   _| | _____ 
+ ____        _
+|  _ \ _   _| | _____
 | | | | | | | |/ / _ \
 | |_| | |_| |   <  __/
 |____/ \__,_|_|\_\___|
 
+_____________________________________________________________________________________________
+Hello! I'm Duke
+What can I do for you?
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task list is empty.
+
+Please add a task to the task list.
+  To add a todo: todo <description of todo>
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task list is empty.
+
+Please add a task to the task list.
+  To add a todo: todo <description of todo>
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task list is empty.
+
+Please add a task to the task list.
+  To add a todo: todo <description of todo>
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to mark as done is not found.
+
+Please input in the following format:
+Range of valid task number: none
+  To mark a task as done: done <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to delete is not found.
+
+Please input in the following format:
+Range of valid task number: none
+  To delete a task: delete <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! I'm sorry, but I don't know what that means :-(
+
+Please input in the following format:
+Range of valid task number: none
+  To add a todo: todo <description of todo>
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+  To add an event: event <description of event> /at <the event time>
+  To list all tasks: list
+  To mark a task as done: done <task number>
+  To delete a task: delete <task number>
+  To clear task list: clear
+  To find task(s): find <keyword>
+  To exit Duke: bye
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [T][N] read book
+Now you have 1 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [D][N] return book (by: June 6th)
+Now you have 2 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [E][N] project meeting (at: Aug 6th 2-4pm)
+Now you have 3 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Nice! I've marked this task as done:
+  [T][Y] read book
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Here are the tasks in your list:
+  1.[T][Y] read book
+  2.[D][N] return book (by: June 6th)
+  3.[E][N] project meeting (at: Aug 6th 2-4pm)
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to mark as done is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 3
+  To mark a task as done: done <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+All previous data has been deleted...
+The task list is now empty.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+The task list is empty.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The description of a todo cannot be empty.
+
+Please input in the following format:
+  To add a todo: todo <description of todo>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The description of a deadline cannot be empty.
+
+Please input in the following format:
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The time the deadline is due is not found as none or too many timings were given.
+
+Please input in the following format:
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The description of an event cannot be empty.
+
+Please input in the following format:
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The event timing is not found as none or too many timings were given.
+
+Please input in the following format:
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [T][N] buybread
+Now you have 1 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [T][N] clean     room
+Now you have 2 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [D][N] cs2113homework (by: Wednesday2359)
+Now you have 3 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [D][N] lab report (by: Tuesday 12pm)
+Now you have 4 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [E][N] careertalk (at: Monday2pm-3pm)
+Now you have 5 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Got it. I've added this task:
+  [E][N] interview (at: Sunday     3-4pm)
+Now you have 6 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to mark as done is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 6
+  To mark a task as done: done <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to mark as done is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 6
+  To mark a task as done: done <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Nice! I've marked this task as done:
+  [T][Y] clean     room
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to mark as done is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 6
+  To mark a task as done: done <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The time the deadline is due is not found as none or too many timings were given.
+
+Please input in the following format:
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The time the deadline is due is not found as none or too many timings were given.
+
+Please input in the following format:
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The event timing is not found as none or too many timings were given.
+
+Please input in the following format:
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The event timing is not found as none or too many timings were given.
+
+Please input in the following format:
+  To add an event: event <description of event> /at <the event time>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! I'm sorry, but I don't know what that means :-(
+
+Please input in the following format:
+Range of valid task number: 1 to 6
+  To add a todo: todo <description of todo>
+  To add a deadline: deadline <description of deadline> /by <time it is due>
+  To add an event: event <description of event> /at <the event time>
+  To list all tasks: list
+  To mark a task as done: done <task number>
+  To delete a task: delete <task number>
+  To clear task list: clear
+  To find task(s): find <keyword>
+  To exit Duke: bye
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Noted. I've removed this task:
+  [D][N] cs2113homework (by: Wednesday2359)
+Now you have 5 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Noted. I've removed this task:
+  [T][Y] clean     room
+Now you have 4 task(s) in the list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to delete is not found.
+
+Please input in the following format:
+Range of valid task number: 1 to 4
+  To delete a task: delete <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to delete is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 4
+  To delete a task: delete <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to delete is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 4
+  To delete a task: delete <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The task to delete is invalid.
+
+Please input in the following format:
+Range of valid task number: 1 to 4
+  To delete a task: delete <task number>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Here are the tasks in your list:
+  1.[T][N] buybread
+  2.[D][N] lab report (by: Tuesday 12pm)
+  3.[E][N] careertalk (at: Monday2pm-3pm)
+  4.[E][N] interview (at: Sunday     3-4pm)
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Here is(are) the 3 matching task(s) in your list:
+  1.[T][N] buybread
+  2.[D][N] lab report (by: Tuesday 12pm)
+  3.[E][N] careertalk (at: Monday2pm-3pm)
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+:( OOPS!!! The keyword to search for is not found.
+
+Please input in the following format:
+  To find task(s): find <keyword>
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Here is(are) the 1 matching task(s) in your list:
+  3.[E][N] careertalk (at: Monday2pm-3pm)
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+There are no matching task(s) in your list.
+_____________________________________________________________________________________________
+_____________________________________________________________________________________________
+Bye. Hope to see you again soon!
+_____________________________________________________________________________________________
