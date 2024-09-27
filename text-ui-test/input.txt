@@ -1,0 +1,20 @@
+todo read books
+todoo
+deadline return books /by Monday
+event have meeting /at Friday
+deadline assignment 2
+event /at tuesday
+list
+done 1
+done 3
+list
+event group study /at Friday
+done 2
+find  friday
+done 1
+delete 4
+delete 3
+delete 2
+delete 1
+list
+bye
