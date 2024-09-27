@@ -1,0 +1,5 @@
+E | 1 |  asd | 2020-02-02
+E | 0 |  afds | 2020-04-04
+T | 0 |  adsfgas
+D | 0 |  asdf | 2019-03-04
+E | 0 |  adgf | by asg
