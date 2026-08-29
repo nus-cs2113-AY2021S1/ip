@@ -8,11 +8,15 @@ public class Task {
     }
 
     public String getStatusIcon() {
-        return (isDone ? "\u2713" : "\u2718"); //return tick or X symbols
+        return (isDone ? "X" : " "); // mark done task with X
     }
 
     public void markAsDone() {
         this.isDone = true;
+    }
+
+    public void unmarkAsDone() {
+        this.isDone = false;
     }
 
     public String getDescription() {

@@ -16,11 +16,17 @@ public class Duke {
                 for (int i = 0; i < tasks.size(); i++) {
                     System.out.println((i + 1) + "." + tasks.get(i));
                 }
-            } else if (input.startsWith("done ")) {
+            } else if (input.startsWith("mark ")) {
                 int taskNumber = Integer.parseInt(input.substring(5));
                 Task t = tasks.get(taskNumber - 1);
                 t.markAsDone();
                 System.out.println("Nice! I've marked this task as done: ");
+                System.out.println("  " + t);
+            } else if (input.startsWith("unmark ")) {
+                int taskNumber = Integer.parseInt(input.substring(7));
+                Task t = tasks.get(taskNumber - 1);
+                t.unmarkAsDone();
+                System.out.println("OK, I've marked this task as not done yet:");
                 System.out.println("  " + t);
             } else {
                 tasks.add(new Task(input));
